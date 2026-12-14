@@ -134,6 +134,7 @@ def build(orig, out, tl=None, log=print):
         secs = {v: iso.sector(f, vbase + v, 1) for v in voice_jobs}
     done, bad = 0, []
     for v, en in sorted(voice_jobs.items()):
+        if secs[v][:4] != b'SX9"': continue  # the debug menu (GAME00) points into the middle of some clips
         try:
             _, old = vox.parse(secs[v])
             vt = ' / '.join(vox.decode(e['text'], T) for e in old)

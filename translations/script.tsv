@@ -3,9 +3,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2	初めから	New game		fixed	8	1	1/GAME00.SZ#3		
 3	続きから	Continue		fixed	8	1	1/GAME00.SZ#4		
 4	記録装置選択	Save device		fixed	12	2	1/GAME00.SZ#5		
-5	デバッグ			fixed	8	1	1/GAME00.SZ#6		
-6	サッカ―ゲ―ム			fixed	14	1	1/GAME00.SZ#7		
-7	アルバム			fixed	8	1	1/GAME00.SZ#8		
+5	デバッグ	Debug		fixed	8	1	1/GAME00.SZ#6		
+6	サッカ―ゲ―ム	Soccer game		fixed	14	1	1/GAME00.SZ#7		
+7	アルバム	Album		fixed	8	1	1/GAME00.SZ#8		
 8	ロ―ドするデ―タファイルを選んでください。	Choose a data file to load.		fixed	42	1	1/GAME00.SZ#9		
 9	ロ―ド中にエラ―が発生しました。デ―タが正しくない可能性があります。このデ―タを消して下さい。	An error occurred while loading. The data may be corrupt. Please delete this data.		fixed	94	1	1/GAME00.SZ#10		
 10	キャンセル	Cancel		fixed	10	1	1/GAME00.SZ#11		
@@ -22,33 +22,33 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 21	ボタン配置	Buttons		fixed	10	1	1/GAME00.SZ#22		
 22	右利きモ―ド	Right-hand		fixed	12	1	1/GAME00.SZ#23		
 23	左利きモ―ド	Left-hand		fixed	12	1	1/GAME00.SZ#24		
-24	新画面			fixed	6	1	1/GAME00.SZ#25		
-25	ゆびきり			fixed	8	1	1/GAME00.SZ#26		
+24	新画面	New		fixed	6	1	1/GAME00.SZ#25		
+25	ゆびきり	Pinky		fixed	8	1	1/GAME00.SZ#26		
 26	約束…だよ?	It's a... promise, okay?	Saki	dialogue		1	1/GAME00.SZ#27		
-27	図書室如月			fixed	10	1	1/GAME00.SZ#28		
+27	図書室如月	Lib Mio		fixed	10	1	1/GAME00.SZ#28		
 28	どうなさったんですか?	Is something the matter?	Mio	dialogue		1	1/GAME00.SZ#29		
-29	廊下みのり			fixed	10	1	1/GAME00.SZ#30		
+29	廊下みのり	Hall Mino		fixed	10	1	1/GAME00.SZ#30		
 30	先輩!…虹野先輩知りませんか?	Senpai! ...Have you seen Nijino-senpai?	Minori	dialogue		1	1/GAME00.SZ#31		
-31	体育館優美			fixed	10	1	1/GAME00.SZ#32		
+31	体育館優美	Gym Yumi		fixed	10	1	1/GAME00.SZ#32		
 32	わ―ん、優美のせいだ。わ―ん!	Waaah, it's Yumi's fault. Waaah!	Yumi	dialogue		1	1/GAME00.SZ#33		
-33	喫茶店虹野			fixed	10	1	1/GAME00.SZ#34		
+33	喫茶店虹野	Cafe Saki		fixed	10	1	1/GAME00.SZ#34		
 34	ケ―キセットにしようかな…	I'll get the cake set...		fixed	26	1	1/GAME00.SZ#35		
-35	。。。			fixed	6	1	1/GAME00.SZ#36		
+35	。。。	...		fixed	6	1	1/GAME00.SZ#36		
 36	虹野さんと同じものを…	Same as Nijino-san...		fixed	22	1	1/GAME00.SZ#37		
 37	水でいいよ	Just water		fixed	10	1	1/GAME00.SZ#38		
-38	遊園地前			fixed	8	1	1/GAME00.SZ#39		
+38	遊園地前	Park Ent		fixed	8	1	1/GAME00.SZ#39		
 39	早乙女くん、遅いね…。何かあったのかな?	Saotome-kun is late... I wonder if something happened.	Saki	dialogue		1	1/GAME00.SZ#40		
-40	教室藤崎			fixed	8	1	1/GAME00.SZ#41		
+40	教室藤崎	Cls Shio		fixed	8	1	1/GAME00.SZ#41		
 41	うん、何だか見守ってくれてるみたい…。	Yes, it's like it's watching over us...	Shiori	dialogue		2	1/GAME00.SZ#42	何だか見守ってくれてるみたい…。	
-42	廊下鏡			fixed	6	1	1/GAME00.SZ#43		
+42	廊下鏡	Mirror		fixed	6	1	1/GAME00.SZ#43		
 43	並の上ってところかしら。	A bit above average, I'd say.	???,Mira	dialogue		2	1/GAME00.SZ#44	並の上ってところかしら。	
 44	何しに来たの!	What are you doing here?!	Yuina	dialogue		1	1/GAME00.SZ#45		
-45	画面撮影用1			fixed	12	1	1/GAME00.SZ#46		
-46	夕焼け			fixed	6	1	1/GAME00.SZ#47		
-47	（解説:虹野のみクリックできます。「話す」「練習のこと」のみ会話があります。」）			fixed	80	1	1/GAME00.SZ#48		
-48	スタンド			fixed	8	1	1/GAME00.SZ#49		
+45	画面撮影用1	Screenshot 1		fixed	12	1	1/GAME00.SZ#46		
+46	夕焼け	Dusk		fixed	6	1	1/GAME00.SZ#47		
+47	（解説:虹野のみクリックできます。「話す」「練習のこと」のみ会話があります。」）	(Note: Only Nijino can be clicked. Only "Talk" and "Practice" have dialogue.)		fixed	80	1	1/GAME00.SZ#48		
+48	スタンド	Stands		fixed	8	1	1/GAME00.SZ#49		
 49	…。	...	Minori,Mio,Mira,Saki,Shiori,Yoshio,You,Yuina,Yumi	dialogue		37	1/GAME00.SZ#50	あ…。	
-50	校門前			fixed	6	1	1/GAME00.SZ#51		
+50	校門前	Gate		fixed	6	1	1/GAME00.SZ#51		
 51	#虹野さん#…。	#虹野さん#...	You	dialogue		19	1/GAME00.SZ#52		
 52	あの!…今から昼ごはん?	Um! ...Are you about to have lunch?	Saki	dialogue		1	1/GAME00.SZ#53		
 53	ん?ああ、そう。購買部でパンでも買おうかと思って。	Hm? Oh, yeah. I was going to buy some bread at the school store.	You	dialogue		2	1/GAME00.SZ#54		
@@ -59,48 +59,48 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 58	…もしよかったら…だけど。	...If you want to, that is.	Saki	dialogue		1	1/GAME00.SZ#59		
 59	ホントに? うわ―助かる!ありがとう。	Really? Wow, that's a lifesaver! Thanks.	You	dialogue		1	1/GAME00.SZ#60		
 60	ううん、よかったぁ。	No problem. I'm so glad.	Saki	dialogue		1	1/GAME00.SZ#61		
-61	街			fixed	2	1	1/GAME00.SZ#62		
-62	画面撮影用2			fixed	12	1	1/GAME00.SZ#63		
-63	夕焼け2			fixed	8	1	1/GAME00.SZ#64		
+61	街	Tn		fixed	2	1	1/GAME00.SZ#62		
+62	画面撮影用2	Screenshot 2		fixed	12	1	1/GAME00.SZ#63		
+63	夕焼け2	Dusk 2		fixed	8	1	1/GAME00.SZ#64		
 64	きれいな夕日ね。	What a beautiful sunset.	Saki	dialogue		1	1/GAME00.SZ#65		
 65	中庭	Yard		fixed	4	7	1/GAME00.SZ#66		
 66	二人とも仲いいね。	You two are close.		fixed	18	1	1/GAME00.SZ#67		
 67	なんで腕組んでるの?	Why arm in arm?		fixed	20	1	1/GAME00.SZ#68		
 68	#俺#と腕組もうよ。	Take my arm instead.		fixed	20	1	1/GAME00.SZ#69		
-69	部員集合			fixed	8	1	1/GAME00.SZ#70		
-70	用具室			fixed	6	1	1/GAME00.SZ#71		
+69	部員集合	Team met		fixed	8	1	1/GAME00.SZ#70		
+70	用具室	Storer		fixed	6	1	1/GAME00.SZ#71		
 71	みのりちゃんはどうしてサッカ―部に?	Minori-chan, why did you join the soccer team?	You	dialogue		1	1/GAME00.SZ#72		
-72	画面撮影用3			fixed	12	1	1/GAME00.SZ#73		
+72	画面撮影用3	Screenshot 3		fixed	12	1	1/GAME00.SZ#73		
 73	グラウンド	Field		fixed	10	8	1/GAME00.SZ#74		
-74	（解説:みのりのみクリックできます。ただしメニュ―しかでません）			fixed	64	1	1/GAME00.SZ#75		
-75	スタンド2			fixed	10	1	1/GAME00.SZ#76		
+74	（解説:みのりのみクリックできます。ただしメニュ―しかでません）	(Note: Only Minori can be clicked, but only a menu shows up.)		fixed	64	1	1/GAME00.SZ#75		
+75	スタンド2	Stands 2		fixed	10	1	1/GAME00.SZ#76		
 76	あ、みのりちゃんだ。	Oh, Minori-chan.	You	dialogue		2	1/GAME00.SZ#77		
-77	映画館内			fixed	8	1	1/GAME00.SZ#78		
+77	映画館内	Theater		fixed	8	1	1/GAME00.SZ#78		
 78	虹野さんを見てる方が楽しいなぁ…。	Watching Nijino-san is more fun...	You	dialogue		1	1/GAME00.SZ#79		
-79	映画館前			fixed	8	1	1/GAME00.SZ#80		
+79	映画館前	Cinema		fixed	8	1	1/GAME00.SZ#80		
 80	アクション映画を見ようか?	Watch an action film?		fixed	26	1	1/GAME00.SZ#81		
 81	恋愛物の映画がいいな。	I'd like a romance.		fixed	22	1	1/GAME00.SZ#82		
 82	虹野さんは何が見たい?	What'd you like?		fixed	22	1	1/GAME00.SZ#83		
-83	中庭2			fixed	6	1	1/GAME00.SZ#84		
-84	（解説:クリックするものはありません。Bボタンで戻ります）			fixed	58	1	1/GAME00.SZ#85		
-85	虹野UP			fixed	8	1	1/GAME00.SZ#86		
+83	中庭2	Court2		fixed	6	1	1/GAME00.SZ#84		
+84	（解説:クリックするものはありません。Bボタンで戻ります）	(Note: Nothing can be clicked. Press B to go back.)		fixed	58	1	1/GAME00.SZ#85		
+85	虹野UP	Saki UP		fixed	8	1	1/GAME00.SZ#86		
 86	大丈夫。きっとレギュラ―になれるよ!	Don't worry. You'll make the starting lineup for sure!	Saki	dialogue		1	1/GAME00.SZ#87		
-87	画面撮影用4			fixed	12	1	1/GAME00.SZ#88		
+87	画面撮影用4	Screenshot 4		fixed	12	1	1/GAME00.SZ#88		
 88	屋上	Roof		fixed	4	8	1/GAME00.SZ#89		
 89	いい天気だね。	Nice weather, huh?	Saki,You	dialogue		9	1/GAME00.SZ#90		
-90	教室			fixed	4	1	1/GAME00.SZ#91		
+90	教室	Room		fixed	4	1	1/GAME00.SZ#91		
 91	ダブルデ―ト?誰と?	Double date? Who?		fixed	20	1	1/GAME00.SZ#92		
-92	…		Mio,Mira,Shiori,Yoshio,You,Yuina,Yumi	fixed	2	13	1/GAME00.SZ#93	…。 + …。 + …。 + …。 + …。 + …。 + …。	
+92	…	..	Mio,Mira,Shiori,Yoshio,You,Yuina,Yumi	fixed	2	13	1/GAME00.SZ#93	…。 + …。 + …。 + …。 + …。 + …。 + …。	
 93	ダブルデ―ト!行く、行く!	Double date! I'm in!		fixed	26	1	1/GAME00.SZ#94		
 94	俺、練習があるから…	I've got practice...		fixed	20	1	1/GAME00.SZ#95		
-95	神社			fixed	4	2	1/GAME00.SZ#96		
+95	神社	Fane		fixed	4	2	1/GAME00.SZ#96		
 96	本当にがんばってるんだね…。	You're really working hard...	Saki	dialogue		1	1/GAME00.SZ#97		
 97	戻る	Back		fixed	4	2	1/GAME00.SZ#98		
 98	見る	Look		fixed	4	41	1/GAME00.SZ#99		
 99	聞く	Ask		fixed	4	3	1/GAME00.SZ#100		
 100	あやまる	Sorry		fixed	8	1	1/GAME00.SZ#101		
 101	わかった、わかった…。気をつけるよ。	Okay, okay... I'll be careful.	You	dialogue		1	1/GAME00.SZ#102		
-102	（解説:後ろの109っぽい建物のみクリックできます。その後「見る」で三択がでます）			fixed	82	1	1/GAME00.SZ#103		
+102	（解説:後ろの109っぽい建物のみクリックできます。その後「見る」で三択がでます）	(Note: Only the 109-ish building can be clicked; "Look" gives 3 choices.)		fixed	82	1	1/GAME00.SZ#103		
 103	待ち合わせまで…後15分か。よしよし。ちょっと早く来すぎたかな。	Fifteen minutes till we meet... Good, good. Maybe I came a little too early.	You	dialogue		3	1/GAME00.SZ#104		
 104	お―い!ここだよ!	Hey! Over here!	Saki	dialogue		3	1/GAME00.SZ#105	お―い!ここだよ!	
 105	おはよう!	Good morning!	Saki	dialogue		4	1/GAME00.SZ#106	おはよう! / おはようございます。	clip also speaks the next 1 line(s)
@@ -133,14 +133,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 132	学校のこと	School		fixed	10	1	1/GAME00.SZ#133		
 133	今度の休みのこと	Next day off		fixed	16	1	1/GAME00.SZ#134		
 134	ゲ―ムを始める	Start game		fixed	14	1	1/GAME00.SZ#135		
-135	ごめんなさい。サッカ―本手に入れたフラグ最初から立ってます。			fixed	60	1	1/GAME00.SZ#136		
-136	デバッグ中			fixed	10	1	1/GAME00.SZ#137		
-137	サンプルラスト			fixed	14	1	1/GAME00.SZ#138		
-138	22日バグ			fixed	10	1	1/GAME00.SZ#139		
-139	冒頭			fixed	4	1	1/GAME00.SZ#140		
-140	最良			fixed	4	1	1/GAME00.SZ#141		
-141	最良でない			fixed	10	1	1/GAME00.SZ#142		
-142	チェック			fixed	8	1	1/GAME00.SZ#143		
+135	ごめんなさい。サッカ―本手に入れたフラグ最初から立ってます。	Sorry. The soccer book flag is set from the start.		fixed	60	1	1/GAME00.SZ#136		
+136	デバッグ中	Debugging		fixed	10	1	1/GAME00.SZ#137		
+137	サンプルラスト	Sample last		fixed	14	1	1/GAME00.SZ#138		
+138	22日バグ	22nd bug		fixed	10	1	1/GAME00.SZ#139		
+139	冒頭	Open		fixed	4	1	1/GAME00.SZ#140		
+140	最良	Best		fixed	4	1	1/GAME00.SZ#141		
+141	最良でない	Not best		fixed	10	1	1/GAME00.SZ#142		
+142	チェック	Check		fixed	8	1	1/GAME00.SZ#143		
 143	#虹野さん#。	#虹野さん#.	You	dialogue		2	1/GAME00.SZ#144		
 144	昨日は神社行かなくてごめんなさい…。	Sorry I didn't go to the shrine yesterday...	Saki	dialogue		2	1/GAME00.SZ#145	昨日は、神社行かなくてごめんなさい。	
 145	いいよ。俺が悪いんだし。	It's fine. It was my fault.	You	dialogue		2	1/GAME00.SZ#146		
@@ -153,65 +153,65 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 152	虹野レベル2	Nijino Lv2		fixed	12	3	1/GAME00.SZ#153		
 153	虹野レベル3	Nijino Lv3		fixed	12	3	1/GAME00.SZ#154		
 154	虹野レベル4	Nijino Lv4		fixed	12	3	1/GAME00.SZ#155		
-155	放課後イベント			fixed	14	1	1/GAME00.SZ#156		
-156	買い物のお誘い			fixed	14	1	1/GAME00.SZ#157		
-157	詩織イベント			fixed	12	1	1/GAME00.SZ#158		
-158	テスト用のためイベント以降の挙動については保証できません。			fixed	58	1	1/GAME00.SZ#159		
-159	発生条件。2回目の詩織との中庭で発生。			fixed	38	1	1/GAME00.SZ#160		
-160	如月イベント			fixed	12	1	1/GAME00.SZ#161		
-161	発生条件。如月との友好度を33以上にした状態で中庭で7カウント過ごす。			fixed	70	1	1/GAME00.SZ#162		
-162	優美イベント			fixed	12	1	1/GAME00.SZ#163		
-163	発生条件。優美との友好度を25以上にすると次の休みにプロレスに見に行く話をする。			fixed	80	1	1/GAME00.SZ#164		
-164	その話が出た後休みの日が明けると発生			fixed	36	1	1/GAME00.SZ#165		
-165	紐緒イベント			fixed	12	1	1/GAME00.SZ#166		
-166	テ―ブルにある手紙を読んだ後中庭に移動し右側にあるベンチの下を見て、ボタンを押してください			fixed	90	1	1/GAME00.SZ#167		
-167	発生条件。実験室でロボの設計図を見た塑日、実験室を訪れ手紙を読んだ後中庭で発生。			fixed	80	1	1/GAME00.SZ#168		
-168	鏡イベント			fixed	10	1	1/GAME00.SZ#169		
-169	発生条件。詩織、如月、優美、紐緒との友好度の合計が基準価以上で28日を埋えた場合教室から移動する際発生。			fixed	104	1	1/GAME00.SZ#170		
-170	放課後のみ			fixed	10	1	1/GAME00.SZ#171		
-171	アルバムチェック			fixed	16	1	1/GAME00.SZ#172		
-172	上達法チェック			fixed	14	1	1/GAME00.SZ#173		
-173	注意!!!			fixed	10	1	1/GAME00.SZ#174		
-174	このモ―ドでは昼練習の結果がちゃんと反映されてるかどうかは分からない!			fixed	70	1	1/GAME00.SZ#175		
-175	実際にプレイして調べよ!!			fixed	26	1	1/GAME00.SZ#176		
-176	レベル1			fixed	8	1	1/GAME00.SZ#177		
-177	レベル2			fixed	8	1	1/GAME00.SZ#178		
-178	レベル3			fixed	8	1	1/GAME00.SZ#179		
-179	レベル4			fixed	8	1	1/GAME00.SZ#180		
-180	レベル5			fixed	7	1	1/GAME00.SZ#181		
-181	レベル6			fixed	8	1	1/GAME00.SZ#182		
-182	レベル7			fixed	8	1	1/GAME00.SZ#183		
-183	レベル8			fixed	8	1	1/GAME00.SZ#184		
-184	レベル9			fixed	8	1	1/GAME00.SZ#185		
-185	レベル10			fixed	10	1	1/GAME00.SZ#186		
-186	レベル11			fixed	10	1	1/GAME00.SZ#187		
-187	レベル12			fixed	10	1	1/GAME00.SZ#188		
-188	レベル13			fixed	10	1	1/GAME00.SZ#189		
-189	レベル14			fixed	10	1	1/GAME00.SZ#190		
-190	レベル15			fixed	10	1	1/GAME00.SZ#191		
-191	レベル16			fixed	10	1	1/GAME00.SZ#192		
-192	レベル17			fixed	10	1	1/GAME00.SZ#193		
-193	レベル18			fixed	10	1	1/GAME00.SZ#194		
-194	レベル19			fixed	10	1	1/GAME00.SZ#195		
-195	レベル20			fixed	10	1	1/GAME00.SZ#196		
-196	レベル21			fixed	10	1	1/GAME00.SZ#197		
-197	上達法文字			fixed	10	1	1/GAME00.SZ#198		
+155	放課後イベント	After-school		fixed	14	1	1/GAME00.SZ#156		
+156	買い物のお誘い	Shopping ask		fixed	14	1	1/GAME00.SZ#157		
+157	詩織イベント	Shiori ev		fixed	12	1	1/GAME00.SZ#158		
+158	テスト用のためイベント以降の挙動については保証できません。	Test only; behavior after the event isn't guaranteed.		fixed	58	1	1/GAME00.SZ#159		
+159	発生条件。2回目の詩織との中庭で発生。	Trigger: 2nd courtyard w/ Shiori.		fixed	38	1	1/GAME00.SZ#160		
+160	如月イベント	Mio event		fixed	12	1	1/GAME00.SZ#161		
+161	発生条件。如月との友好度を33以上にした状態で中庭で7カウント過ごす。	Trigger: Mio friendship 33+, spend 7 counts in the courtyard.		fixed	70	1	1/GAME00.SZ#162		
+162	優美イベント	Yumi event		fixed	12	1	1/GAME00.SZ#163		
+163	発生条件。優美との友好度を25以上にすると次の休みにプロレスに見に行く話をする。	Trigger: Yumi friendship 25+; she talks about pro wrestling next holiday.		fixed	80	1	1/GAME00.SZ#164		
+164	その話が出た後休みの日が明けると発生	Occurs the day after that holiday		fixed	36	1	1/GAME00.SZ#165		
+165	紐緒イベント	Himo event		fixed	12	1	1/GAME00.SZ#166		
+166	テ―ブルにある手紙を読んだ後中庭に移動し右側にあるベンチの下を見て、ボタンを押してください	Read the letter on the table, go to the courtyard, look under the right bench, press one.		fixed	90	1	1/GAME00.SZ#167		
+167	発生条件。実験室でロボの設計図を見た塑日、実験室を訪れ手紙を読んだ後中庭で発生。	Trigger: day after seeing robot plans in the lab, visit, read letter, courtyard.		fixed	80	1	1/GAME00.SZ#168		
+168	鏡イベント	Kagami ev		fixed	10	1	1/GAME00.SZ#169		
+169	発生条件。詩織、如月、優美、紐緒との友好度の合計が基準価以上で28日を埋えた場合教室から移動する際発生。	Trigger: Shiori+Mio+Yumi+Himeko friendship above the bar past the 28th; leaving the classroom.		fixed	104	1	1/GAME00.SZ#170		
+170	放課後のみ	Aft. only		fixed	10	1	1/GAME00.SZ#171		
+171	アルバムチェック	Album check		fixed	16	1	1/GAME00.SZ#172		
+172	上達法チェック	Book check		fixed	14	1	1/GAME00.SZ#173		
+173	注意!!!	Warning!!!		fixed	10	1	1/GAME00.SZ#174		
+174	このモ―ドでは昼練習の結果がちゃんと反映されてるかどうかは分からない!	This mode may not reflect lunch practice results correctly!		fixed	70	1	1/GAME00.SZ#175		
+175	実際にプレイして調べよ!!	Play it for real to check!		fixed	26	1	1/GAME00.SZ#176		
+176	レベル1	Level 1		fixed	8	1	1/GAME00.SZ#177		
+177	レベル2	Level 2		fixed	8	1	1/GAME00.SZ#178		
+178	レベル3	Level 3		fixed	8	1	1/GAME00.SZ#179		
+179	レベル4	Level 4		fixed	8	1	1/GAME00.SZ#180		
+180	レベル5	Level 5		fixed	7	1	1/GAME00.SZ#181		
+181	レベル6	Level 6		fixed	8	1	1/GAME00.SZ#182		
+182	レベル7	Level 7		fixed	8	1	1/GAME00.SZ#183		
+183	レベル8	Level 8		fixed	8	1	1/GAME00.SZ#184		
+184	レベル9	Level 9		fixed	8	1	1/GAME00.SZ#185		
+185	レベル10	Level 10		fixed	10	1	1/GAME00.SZ#186		
+186	レベル11	Level 11		fixed	10	1	1/GAME00.SZ#187		
+187	レベル12	Level 12		fixed	10	1	1/GAME00.SZ#188		
+188	レベル13	Level 13		fixed	10	1	1/GAME00.SZ#189		
+189	レベル14	Level 14		fixed	10	1	1/GAME00.SZ#190		
+190	レベル15	Level 15		fixed	10	1	1/GAME00.SZ#191		
+191	レベル16	Level 16		fixed	10	1	1/GAME00.SZ#192		
+192	レベル17	Level 17		fixed	10	1	1/GAME00.SZ#193		
+193	レベル18	Level 18		fixed	10	1	1/GAME00.SZ#194		
+194	レベル19	Level 19		fixed	10	1	1/GAME00.SZ#195		
+195	レベル20	Level 20		fixed	10	1	1/GAME00.SZ#196		
+196	レベル21	Level 21		fixed	10	1	1/GAME00.SZ#197		
+197	上達法文字	Book text		fixed	10	1	1/GAME00.SZ#198		
 198	そうだ。如月さんが教えてくれた「サッカ―の上達法」を読んでみよう…。	Oh, right. I'll read the "How to Get Better at Soccer" Kisaragi-san gave me...	You	dialogue		2	1/GAME00.SZ#199		
 199	え―と、このレベルでの注意点は、と…。	Let's see, the key points at this level are...	You	dialogue		2	1/GAME00.SZ#200		
 200	「サッカ―の上達法」を読んでみよう…。	I'll read "How to Get Better at Soccer"...	You	dialogue		2	1/GAME00.SZ#201		
 201	このレベルでの注意点は、と…。	The key points at this level are...	You	dialogue		2	1/GAME00.SZ#202		
 202	「もはや教えることは何もない…	"Nothing left to teach...		fixed	30	1	1/GAME00.SZ#203		
 203	これまでの技術を応用せよ」	Use what you've learned."		fixed	26	1	1/GAME00.SZ#204		
-204	音声テスト			fixed	10	1	1/GAME00.SZ#205		
-205	効果音チェック			fixed	14	1	1/GAME00.SZ#208		
-206	カン開ける			fixed	10	1	1/GAME00.SZ#209		
+204	音声テスト	Voice test		fixed	10	1	1/GAME00.SZ#205		
+205	効果音チェック	Sound effects		fixed	14	1	1/GAME00.SZ#208		
+206	カン開ける	Can open		fixed	10	1	1/GAME00.SZ#209		
 207	…。はい。どうぞ。	... Here. Go ahead.	Saki	dialogue		2	1/GAME00.SZ#210	…はい、どうぞ。	
 208	あ、ありがとう。	Oh, thanks.	You	dialogue		4	1/GAME00.SZ#211		
 209	ごくごくごく。	Gulp, gulp, gulp.	You	dialogue		2	1/GAME00.SZ#212		
 210	ああ!いいなぁ!	Aw! Lucky!	Yoshio	dialogue		2	1/GAME00.SZ#213	ああ!いいなぁ!	
-211	バッティング空振り			fixed	18	1	1/GAME00.SZ#214		
-212	バッティング当たり			fixed	18	1	1/GAME00.SZ#215		
-213	優美ボンバ―			fixed	12	1	1/GAME00.SZ#216		
+211	バッティング空振り	Batting miss		fixed	18	1	1/GAME00.SZ#214		
+212	バッティング当たり	Batting hit		fixed	18	1	1/GAME00.SZ#215		
+213	優美ボンバ―	Yumi Bomber		fixed	12	1	1/GAME00.SZ#216		
 214	こ、これでいいのかな?	L-Like this?	You	dialogue		2	1/GAME00.SZ#217		
 215	うん、それでいいですよ。あ、もう少し顎を上げてくれますか?あ、それでいいです。それじゃあ行きますよ。	Yep, that's good. Oh, could you lift your chin a little more? Okay, perfect. Here goes!	Yumi	dialogue		2	1/GAME00.SZ#218	あ―、もう少しアゴを上げてくれますか?あ、それでいいです。それじゃあ、いきますよ?	
 216	ゴクリ。（なんか恐くなってきたぞ）	Gulp. (I'm starting to get scared...)	You	dialogue		2	1/GAME00.SZ#219		
@@ -232,25 +232,25 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 231	（困ったな…。力ずくで戻るかな…）	(This is bad... Maybe I can force it back...)	You	dialogue		2	1/GAME00.SZ#235		
 232	う、うう…。	Ugh, uhh...	You	dialogue		2	1/GAME00.SZ#236		
 233	あ、治った!	Oh, it's fixed!	You	dialogue		2	1/GAME00.SZ#237		
-234	中庭爆発			fixed	8	1	1/GAME00.SZ#238		
+234	中庭爆発	Explode		fixed	8	1	1/GAME00.SZ#238		
 235	え―い、こっちだ!	Hyaah, this way!	You	dialogue		2	1/GAME00.SZ#239		
-236	……			fixed	4	8	1/GAME00.SZ#240		
-237	………			fixed	6	8	1/GAME00.SZ#241		
+236	……	...		fixed	4	8	1/GAME00.SZ#240		
+237	………	....		fixed	6	8	1/GAME00.SZ#241		
 238	まだまだ威力が足りないわね。	It still lacks power.	???,speaker 1007	dialogue		3	1/GAME00.SZ#242	まだまだ威力が足りないわね。	
-239	紐緒作業			fixed	8	1	1/GAME00.SZ#243		
-240	藤崎登場ノ―マル			fixed	16	1	1/GAME00.SZ#244		
+239	紐緒作業	Himo wk		fixed	8	1	1/GAME00.SZ#243		
+240	藤崎登場ノ―マル	Shiori normal		fixed	16	1	1/GAME00.SZ#244		
 241	お―い、詩織。	Hey, Shiori.	You	dialogue		2	1/GAME00.SZ#245		
-242	藤崎登場ヘアバンド替え			fixed	22	1	1/GAME00.SZ#246		
-243	遊園地トイレ			fixed	12	1	1/GAME00.SZ#247		
+242	藤崎登場ヘアバンド替え	Shiori new headband		fixed	22	1	1/GAME00.SZ#246		
+243	遊園地トイレ	Park toilet		fixed	12	1	1/GAME00.SZ#247		
 244	ふう、生き返ったぁ…	Phew, I feel alive again...	You	dialogue		1	1/GAME00.SZ#248		
-245	受話器音			fixed	8	1	1/GAME00.SZ#249		
-246	記憶消す			fixed	8	1	1/GAME00.SZ#250		
+245	受話器音	Phone		fixed	8	1	1/GAME00.SZ#249		
+246	記憶消す	Mem wipe		fixed	8	1	1/GAME00.SZ#250		
 247	これでもくらいなさい!	Take this!	???,Yuina	dialogue		3	1/GAME00.SZ#251	これでもくらいなさい!	spoken inside the clip of: 悪いけど、あなたの記憶消させてもらうわよ。
 248	は!俺はここで何をしてるんだろう?	Huh! What am I doing here?	You	dialogue		3	1/GAME00.SZ#252		
-249	意識失わす			fixed	10	1	1/GAME00.SZ#253		
+249	意識失わす	Knock out		fixed	10	1	1/GAME00.SZ#253		
 250	警告を無視したわね。これでも食らいなさい!	You ignored my warning. Take this!	???,Yuina	dialogue		2	1/GAME00.SZ#254	警告を無視したわね。これでもくらいなさい!	
 251	は!なぜ、こんなところに?	Huh! Why am I here?	You	dialogue		2	1/GAME00.SZ#256		
-252	が―ん			fixed	6	1	1/GAME00.SZ#257		
+252	が―ん	Gah!		fixed	6	1	1/GAME00.SZ#257		
 253	さっき如月さんからこれ預かってきたぞ。	Kisaragi-san asked me to give you this.	Yoshio	dialogue		2	1/GAME00.SZ#258	さっき、如月さんからこれあずかってきたぞ。	
 254	お、「サッカ―の上達法」じゃないか。如月さん探してくれたんだな。	Oh, "How to Get Better at Soccer"! Kisaragi-san found it for me.	You	dialogue		2	1/GAME00.SZ#259		
 255	そういえば何か如月さんがお前のこと探してたぞ…	By the way, Kisaragi-san was looking for you...	Yoshio	dialogue		2	1/GAME00.SZ#260	そういえば、何か、如月さんがお前のこと探してたぞ。	
@@ -274,7 +274,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 273	早乙女さんが、どうかなさいましたか?	What about Saotome-san?	Mio	dialogue		2	1/GAME00.SZ#278	早乙女さんが、どうかなさいましたか?	
 274	…いや、何でもないよ。あはあはあは…（好雄の奴!どう聞き違えばああいう情報になるんだよ!!）	...Oh, nothing. Ahahaha... (Yoshio! How do you mishear THAT?!)	You	dialogue		1	1/GAME00.SZ#279		
 275	あら、こんな時間ですよ。部活に行かなくてもよろしいんですか?	Oh my, look at the time. Shouldn't you be going to practice?	Mio	dialogue		2	1/GAME00.SZ#280	あら、こんな時間ですよ。部活に行かなくてもよろしいんですか?	
-276	如月倒れる			fixed	10	1	1/GAME00.SZ#281		
+276	如月倒れる	Mio faints		fixed	10	1	1/GAME00.SZ#281		
 277	なんだか、天気が良すぎて…暑いくらいですね…?	The weather is so nice... it's almost hot, isn't it...?	Mio	dialogue		2	1/GAME00.SZ#282	なんだか、天気がよすぎて…あ、暑いくらいですね?	
 278	そうだね。（何か様子がおかしいぞ…）	Yeah. (Something seems off...)	You	dialogue		2	1/GAME00.SZ#283		
 279	ちょっと…気分が…	I feel... a little...	Mio	dialogue		2	1/GAME00.SZ#284	ちょっと…気分が…。	
@@ -284,82 +284,82 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 283	如月さん!如月さん!	Kisaragi-san! Kisaragi-san!	You	dialogue		2	1/GAME00.SZ#288		
 284	た、大変だ。如月さんが倒れちゃった。	Oh no. Kisaragi-san fainted.	You	dialogue		2	1/GAME00.SZ#289		
 285	早く保健室に運ばなきゃ!	I've got to get her to the nurse's office!	You	dialogue		2	1/GAME00.SZ#290		
-286	デッドボ―ル			fixed	12	1	1/GAME00.SZ#291		
+286	デッドボ―ル	Hit by pitch		fixed	12	1	1/GAME00.SZ#291		
 287	がんばるよ―。	I'll do my best!	You	dialogue		1	1/GAME00.SZ#292		
 288	うっ…。	Ugh...	You	dialogue		2	1/GAME00.SZ#293		
-289	効果チェック			fixed	12	1	1/GAME00.SZ#294		
-290	水面きらきら			fixed	12	1	1/GAME00.SZ#295		
+289	効果チェック	Effect check		fixed	12	1	1/GAME00.SZ#294		
+290	水面きらきら	Water glint		fixed	12	1	1/GAME00.SZ#295		
 291	このス{40}{81}ケ{40}{81}ベさん。	You p-e-r-v.	Saki	dialogue		1	1/GAME00.SZ#297		
-292	日差し			fixed	6	1	1/GAME00.SZ#298		
-293	遊園地エントランスい			fixed	20	1	1/GAME00.SZ#299		
+292	日差し	Sunny		fixed	6	1	1/GAME00.SZ#298		
+293	遊園地エントランスい	Park entrance A		fixed	20	1	1/GAME00.SZ#299		
 294	どう?	Well?	Saki	dialogue		2	1/GAME00.SZ#301	どう? + どう?	
-295	遊園地エントランスろ			fixed	20	1	1/GAME00.SZ#302		
-296	ジェットコ―スタ―前			fixed	20	1	1/GAME00.SZ#303		
-297	ム―ビ―			fixed	8	1	1/GAME00.SZ#304		
-298	オ―プニング			fixed	12	1	1/GAME00.SZ#305		
-299	エンディング			fixed	12	1	1/GAME00.SZ#306		
-300	PKゲ―ム			fixed	10	1	1/GAME00.SZ#307		
-301	スタッフロ―ル			fixed	14	1	1/GAME00.SZ#308		
-302	着せ替え			fixed	8	1	1/GAME00.SZ#310		
-303	クラブ以降			fixed	10	1	1/GAME00.SZ#311		
-304	クラブ中			fixed	8	1	1/GAME00.SZ#312		
-305	ノ―マル			fixed	8	1	1/GAME00.SZ#313		
-306	みのり見直す			fixed	12	1	1/GAME00.SZ#314		
-307	最初の日			fixed	8	1	1/GAME00.SZ#315		
-308	みのり怒る			fixed	10	1	1/GAME00.SZ#316		
-309	みのりと			fixed	8	1	1/GAME00.SZ#317		
-310	神社一人			fixed	8	1	1/GAME00.SZ#318		
-311	神社虹野1回目			fixed	14	1	1/GAME00.SZ#319		
-312	神社虹野2回目以降			fixed	18	1	1/GAME00.SZ#320		
-313	神社虹野2回目以降パン			fixed	22	1	1/GAME00.SZ#321		
-314	クライマックス			fixed	14	2	1/GAME00.SZ#322		
-315	自宅			fixed	4	1	1/GAME00.SZ#323		
-316	ラスト			fixed	6	1	1/GAME00.SZ#324		
-317	みのりと仲いい			fixed	14	1	1/GAME00.SZ#325		
-318	みのりと仲よくない			fixed	18	1	1/GAME00.SZ#326		
-319	スト―リ―一部			fixed	14	1	1/GAME00.SZ#327		
-320	如月をさがせ			fixed	12	1	1/GAME00.SZ#328		
-321	如月を探せグラウンド			fixed	20	1	1/GAME00.SZ#329		
-322	遊園地終了			fixed	10	1	1/GAME00.SZ#330		
-323	誤解			fixed	4	1	1/GAME00.SZ#331		
-324	約束したじゃない			fixed	16	1	1/GAME00.SZ#332		
-325	好雄の部屋			fixed	10	1	1/GAME00.SZ#333		
-326	テスト			fixed	6	1	1/GAME00.SZ#334		
-327	虹野の部屋			fixed	10	1	1/GAME00.SZ#335		
-328	留守電ラスト			fixed	12	1	1/GAME00.SZ#336		
-329	創練習ラスト			fixed	12	1	1/GAME00.SZ#337		
-330	対校試合最良			fixed	12	1	1/GAME00.SZ#338		
-331	対校試合みのりと仲良くない			fixed	26	1	1/GAME00.SZ#339		
-332	バッドエンディング			fixed	18	1	1/GAME00.SZ#340		
-333	BGMチェック			fixed	14	1	1/GAME00.SZ#341		
-334	謎の女チェック			fixed	14	1	1/GAME00.SZ#342		
-335	謎の女		???	dialogue		1	1/GAME00.SZ#344	…よくも顔が出せたわね! + この天才科学者、紐緒さまの命令を無視するなんて、信じられないわ。 + あら、ちょうど良かったわ。この前の爆薬を改良したの。また試させてくれない? + そう、残念ね。破壊力が3倍になったのに。 + 私は、紐緒結奈。近い将来、世界征服の野望を成しとげる予定よ。 + 何しに来たの。出て行きなさい! + 戀りない男ね。 + じゃまよ。あっちに行ってなさい! + 気が散るじゃないの! + いい加減にしなさい! + 今度やったら、ただではすまないわよ。 + 同じ過ちをくりかえすのは、愚か者の証よ。これでも喰らいなさい! + 警告を無視したわね。これでも喰らいなさい! + …はっ! + あなた、見たわね!? + ロボの設計図を見たかって聞いてるのよ! + プ、プラモデルですって!?あなた本気で言ってるの! + フン、あなたのような浅知恵しか持たない、運動バカには理解できないわね。 + でも万が一ってこともあるわ。世界征服の野望のためには、一切の妥協はゆるされないのよ。 + 悪いけど、あなたの記憶、消させてもらうわよ。 / これでもくらいなさい!	
-336	片桐告知			fixed	8	1	1/GAME00.SZ#364		
-337	休日			fixed	4	1	1/GAME00.SZ#365		
-338	遊園地			fixed	6	1	1/GAME00.SZ#366		
-339	遊園地最初			fixed	10	1	1/GAME00.SZ#367		
-340	くりみえチェック			fixed	16	1	1/GAME00.SZ#368		
+295	遊園地エントランスろ	Park entrance B		fixed	20	1	1/GAME00.SZ#302		
+296	ジェットコ―スタ―前	Coaster front		fixed	20	1	1/GAME00.SZ#303		
+297	ム―ビ―	Movie		fixed	8	1	1/GAME00.SZ#304		
+298	オ―プニング	Opening		fixed	12	1	1/GAME00.SZ#305		
+299	エンディング	Ending		fixed	12	1	1/GAME00.SZ#306		
+300	PKゲ―ム	PK game		fixed	10	1	1/GAME00.SZ#307		
+301	スタッフロ―ル	Staff credits		fixed	14	1	1/GAME00.SZ#308		
+302	着せ替え	Outfits		fixed	8	1	1/GAME00.SZ#310		
+303	クラブ以降	After club		fixed	10	1	1/GAME00.SZ#311		
+304	クラブ中	In club		fixed	8	1	1/GAME00.SZ#312		
+305	ノ―マル	Normal		fixed	8	1	1/GAME00.SZ#313		
+306	みのり見直す	Minori warms		fixed	12	1	1/GAME00.SZ#314		
+307	最初の日	Day one		fixed	8	1	1/GAME00.SZ#315		
+308	みのり怒る	Minori mad		fixed	10	1	1/GAME00.SZ#316		
+309	みのりと	W/Minori		fixed	8	1	1/GAME00.SZ#317		
+310	神社一人	Shrine 1		fixed	8	1	1/GAME00.SZ#318		
+311	神社虹野1回目	Shrine Saki 1		fixed	14	1	1/GAME00.SZ#319		
+312	神社虹野2回目以降	Shrine Saki 2nd+		fixed	18	1	1/GAME00.SZ#320		
+313	神社虹野2回目以降パン	Shrine Saki 2nd+ pan		fixed	22	1	1/GAME00.SZ#321		
+314	クライマックス	Climax		fixed	14	2	1/GAME00.SZ#322		
+315	自宅	Home		fixed	4	1	1/GAME00.SZ#323		
+316	ラスト	Last		fixed	6	1	1/GAME00.SZ#324		
+317	みのりと仲いい	Minori close		fixed	14	1	1/GAME00.SZ#325		
+318	みのりと仲よくない	Minori not close		fixed	18	1	1/GAME00.SZ#326		
+319	スト―リ―一部	Story part		fixed	14	1	1/GAME00.SZ#327		
+320	如月をさがせ	Find Mio		fixed	12	1	1/GAME00.SZ#328		
+321	如月を探せグラウンド	Find Mio: field		fixed	20	1	1/GAME00.SZ#329		
+322	遊園地終了	Park end		fixed	10	1	1/GAME00.SZ#330		
+323	誤解	Mix		fixed	4	1	1/GAME00.SZ#331		
+324	約束したじゃない	You promised!		fixed	16	1	1/GAME00.SZ#332		
+325	好雄の部屋	Yoshio rm		fixed	10	1	1/GAME00.SZ#333		
+326	テスト	Test		fixed	6	1	1/GAME00.SZ#334		
+327	虹野の部屋	Saki room		fixed	10	1	1/GAME00.SZ#335		
+328	留守電ラスト	Machine end		fixed	12	1	1/GAME00.SZ#336		
+329	創練習ラスト	Night end		fixed	12	1	1/GAME00.SZ#337		
+330	対校試合最良	Match best		fixed	12	1	1/GAME00.SZ#338		
+331	対校試合みのりと仲良くない	Match, not close Minori		fixed	26	1	1/GAME00.SZ#339		
+332	バッドエンディング	Bad ending		fixed	18	1	1/GAME00.SZ#340		
+333	BGMチェック	BGM check		fixed	14	1	1/GAME00.SZ#341		
+334	謎の女チェック	Mystery check		fixed	14	1	1/GAME00.SZ#342		
+335	謎の女	Mystery woman	???	dialogue		1	1/GAME00.SZ#344	…よくも顔が出せたわね! + この天才科学者、紐緒さまの命令を無視するなんて、信じられないわ。 + あら、ちょうど良かったわ。この前の爆薬を改良したの。また試させてくれない? + そう、残念ね。破壊力が3倍になったのに。 + 私は、紐緒結奈。近い将来、世界征服の野望を成しとげる予定よ。 + 何しに来たの。出て行きなさい! + 戀りない男ね。 + じゃまよ。あっちに行ってなさい! + 気が散るじゃないの! + いい加減にしなさい! + 今度やったら、ただではすまないわよ。 + 同じ過ちをくりかえすのは、愚か者の証よ。これでも喰らいなさい! + 警告を無視したわね。これでも喰らいなさい! + …はっ! + あなた、見たわね!? + ロボの設計図を見たかって聞いてるのよ! + プ、プラモデルですって!?あなた本気で言ってるの! + フン、あなたのような浅知恵しか持たない、運動バカには理解できないわね。 + でも万が一ってこともあるわ。世界征服の野望のためには、一切の妥協はゆるされないのよ。 + 悪いけど、あなたの記憶、消させてもらうわよ。 / これでもくらいなさい!	
+336	片桐告知	Ayako ad		fixed	8	1	1/GAME00.SZ#364		
+337	休日	Off		fixed	4	1	1/GAME00.SZ#365		
+338	遊園地	Park		fixed	6	1	1/GAME00.SZ#366		
+339	遊園地最初	Park start		fixed	10	1	1/GAME00.SZ#367		
+340	くりみえチェック	Kurimie check		fixed	16	1	1/GAME00.SZ#368		
 341	観覧車	Wheel		fixed	6	5	1/GAME00.SZ#369		
-342	虹野と			fixed	6	1	1/GAME00.SZ#370		
-343	如月と			fixed	6	1	1/GAME00.SZ#371		
-344	好雄と			fixed	6	1	1/GAME00.SZ#372		
-345	スポ―ツセンタ―			fixed	16	2	1/GAME00.SZ#373		
-346	虹野バッティングテスト			fixed	22	1	1/GAME00.SZ#374		
-347	エントリ―			fixed	10	1	1/GAME00.SZ#375		
-348	街デ―ト			fixed	8	1	1/GAME00.SZ#376		
-349	始まり			fixed	6	1	1/GAME00.SZ#377		
+342	虹野と	W/Saki		fixed	6	1	1/GAME00.SZ#370		
+343	如月と	W/Mio		fixed	6	1	1/GAME00.SZ#371		
+344	好雄と	W/Yosh		fixed	6	1	1/GAME00.SZ#372		
+345	スポ―ツセンタ―	Sports center		fixed	16	2	1/GAME00.SZ#373		
+346	虹野バッティングテスト	Saki batting test		fixed	22	1	1/GAME00.SZ#374		
+347	エントリ―	Entry		fixed	10	1	1/GAME00.SZ#375		
+348	街デ―ト	Town dt		fixed	8	1	1/GAME00.SZ#376		
+349	始まり	Start		fixed	6	1	1/GAME00.SZ#377		
 350	公園	Park		fixed	4	4	1/GAME00.SZ#378		
-351	表示			fixed	4	1	1/GAME00.SZ#379		
-352	ほか			fixed	4	1	1/GAME00.SZ#380		
+351	表示	Show		fixed	4	1	1/GAME00.SZ#379		
+352	ほか	Etc		fixed	4	1	1/GAME00.SZ#380		
 353	あ!…そうそう!	Oh! ...That's right!	Minori	dialogue		2	1/GAME00.SZ#381	あ、そうそう!虹野先輩それでね、昨日また電話があったんですけど / 私おフロ入るから、また後でっていってるのに / メンタルなサポ―トするのもマネ―ジャ―の仕事とかなんとかいって…。 / あ、あの…。	clip also speaks the next 3 line(s)
-354	ディゾルブ			fixed	10	1	1/GAME00.SZ#382		
-355	フェ―ドイン			fixed	12	1	1/GAME00.SZ#383		
+354	ディゾルブ	Dissolve		fixed	10	1	1/GAME00.SZ#382		
+355	フェ―ドイン	Fade in		fixed	12	1	1/GAME00.SZ#383		
 356	似合う?	Does it suit me?	Shiori	dialogue		1	1/GAME00.SZ#384		
-357	切り替え			fixed	8	1	1/GAME00.SZ#385		
-358	ほげ◆			fixed	6	1	1/GAME00.SZ#386		
-359	ほげ			fixed	4	1	1/GAME00.SZ#387		
+357	切り替え	Switch		fixed	8	1	1/GAME00.SZ#385		
+358	ほげ◆	Hoge*		fixed	6	1	1/GAME00.SZ#386		
+359	ほげ	Hoge		fixed	4	1	1/GAME00.SZ#387		
 360	#虹野さん#!	#虹野さん#!	You	dialogue		7	1/GAME00.SZ#389		
-361	虹野登場			fixed	8	1	1/GAME00.SZ#390		
+361	虹野登場	Saki in		fixed	8	1	1/GAME00.SZ#390		
 362	おはよう。	Good morning.	Saki	dialogue		1	1/GAME00.SZ#391		
 363	おはよう。#虹野さん#、早いね。	Morning. You're early, #虹野さん#.	You	dialogue		2	1/GAME00.SZ#392		
 364	ほら、前遅れちゃったじゃない。だから、今日は気を付けようと思って。	Well, I was late last time. So I made sure to be careful today.	Saki	dialogue		1	1/GAME00.SZ#393		
@@ -488,13 +488,13 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 487	さ、ついた。	Here we are.	You	dialogue		1	1/GAME00.SZ#516		
 488	え―と、時間は…あ、丁度始まるところみたいよ。急ごう?	Let's see, the time... Oh, it's just about to start. Let's hurry.	Saki	dialogue		1	1/GAME00.SZ#517		
 489	ぶ―	Bzz		fixed	4	2	1/GAME00.SZ#518		
-490	座席のカット。#虹野さん#、夢中で映画を見ている。ときおり表情変わる。			fixed	70	2	1/GAME00.SZ#519		
+490	座席のカット。#虹野さん#、夢中で映画を見ている。ときおり表情変わる。	Seat cut. Nijino-san watches the film intently. Expression changes.		fixed	70	2	1/GAME00.SZ#519		
 491	…#虹野さん#、かわいいなあ…。	...#虹野さん# is so cute...	You	dialogue		3	1/GAME00.SZ#520		
 492	え?何?	Huh? What?	Saki	dialogue		2	1/GAME00.SZ#521		
 493	え!いや、別に。	Oh! Nothing.	You	dialogue		2	1/GAME00.SZ#522		
 494	…。う―ん。やっぱり最初見てないと話がよくわからないぞ。	... Hmm. I can't follow the story since I missed the beginning.	You	dialogue		2	1/GAME00.SZ#523		
 495	…映画より#虹野さん#見てる方が楽しいなあ…。	...Watching #虹野さん# is more fun than the movie...	You	dialogue		3	1/GAME00.SZ#524		
-496	劇場、明るくなる。			fixed	18	2	1/GAME00.SZ#525		
+496	劇場、明るくなる。	Theater lights up.		fixed	18	2	1/GAME00.SZ#525		
 497	あれ?	Huh?	You	dialogue		3	1/GAME00.SZ#526		
 498	どうしたの?もう映画終わっちゃったよ?	What's wrong? The movie's already over.	Saki	dialogue		3	1/GAME00.SZ#527	どうしたの?もう映画終わっちゃったよ?	
 499	面白かったね、映画?	The movie was fun, wasn't it?	Saki	dialogue		1	1/GAME00.SZ#528		
@@ -705,7 +705,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 704	懐中時計	Watch		fixed	8	1	1/GAME00.SZ#733		
 705	そうそう、これこれ。まさかこれが小型時限爆弾だとはねえ。	Yes, that's it. Who'd have guessed it was a tiny time bomb?	Saki	dialogue		1	1/GAME00.SZ#734		
 706	（曲始まる）だろ?そうなんだよ。俺も改造しようかと思ってさ。ははは。…ふう、助かった。	(Music starts) Right? Exactly. I was thinking of modding mine. Hahaha. ...Phew, saved.	You	dialogue		1	1/GAME00.SZ#735		
-707	夕日の公園（デモカット）			fixed	24	1	1/GAME00.SZ#736		
+707	夕日の公園（デモカット）	Sunset park (demo cut)		fixed	24	1	1/GAME00.SZ#736		
 708	綺麗な夕日…。	What a beautiful sunset...	Saki	dialogue		1	1/GAME00.SZ#737		
 709	今日、楽しかったね。なんか、一日があっという間に過ぎちゃった気がする。	Today was fun. The day just flew by.	Saki	dialogue		1	1/GAME00.SZ#738		
 710	私ね、本当言うと今日ちょっと怖かったんだ。	To be honest, I was a little scared today.	Saki	dialogue		1	1/GAME00.SZ#739		
@@ -743,7 +743,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 742	子供達の笑い声	Kids laughing		fixed	14	1	1/GAME00.SZ#771		
 743	ほら!えい!（笑）きゃ!やったな!それ…	Here! Hyah! (Laughs) Eek! You got me! Take that...	Saki	dialogue		1	1/GAME00.SZ#772		
 744	（…。元気でたよ、とっても…）	(... I'm cheered up, all right...)	You	dialogue		1	1/GAME00.SZ#773		
-745	撮影1			fixed	6	1	1/GAME00.SZ#774		
+745	撮影1	Shot 1		fixed	6	1	1/GAME00.SZ#774		
 746	根性よ	Guts!		fixed	6	1	1/GAME00.SZ#775		
 747	なにごとも根性よ!元気だして!	Everything takes guts! Cheer up!	Saki	dialogue		17	1/GAME00.SZ#776	なにごとも根性よ。元気だして!	
 748	残念だったね	Too bad...		fixed	12	1	1/GAME00.SZ#777		
@@ -752,42 +752,42 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 751	…ねえ。ひょっとして、練習毎日やってるの?	...Hey. Are you practicing every single day?	Saki	dialogue		2	1/GAME00.SZ#781	ねぇ、ひょっとして、練習毎日やってるの?	
 752	べ―	Bleh		fixed	4	1	1/GAME00.SZ#782		
 753	べ―!!	Bleh!!	Minori	dialogue		2	1/GAME00.SZ#783	べ―!!	
-754	藤崎			fixed	4	1	1/GAME00.SZ#784		
+754	藤崎	Fuji		fixed	4	1	1/GAME00.SZ#784		
 755	卒業式の日にあの樹の下で女の子から告白して結ばれた恋人達は永遠に幸せになれる…	If a girl confesses under that tree on graduation day, the couple will be happy forever...	Shiori	dialogue		2	1/GAME00.SZ#785	卒業式の日に、あの樹の下で女の子から告白して結ばれた恋人達は、永遠に幸せになれる…。 / ステキな伝説よね。	clip also speaks the next 1 line(s)
 756	如月	Mio		fixed	4	5	1/GAME00.SZ#786		
 757	あなたが部活で頑張ってることを、とても嬉しそうに話すんですよ	She talks so happily about how hard you work at the club.	Mio	dialogue		2	1/GAME00.SZ#787	あなたが部活でがんばってることを、とてもうれしそうに話すんですよ。	
-758	紐緒			fixed	4	1	1/GAME00.SZ#788		
+758	紐緒	Himo		fixed	4	1	1/GAME00.SZ#788		
 759	世界征服後は支配階級にして上げるわ。ありがたく思いなさい。	After I conquer the world, I'll make you part of the ruling class. Be grateful.	Yuina	dialogue		2	1/GAME00.SZ#789	世界征服後は支配階級にしてあげるわ。ありがたく思いなさい。	
-760	鏡			fixed	2	1	1/GAME00.SZ#790		
+760	鏡	Kg		fixed	2	1	1/GAME00.SZ#790		
 761	さあ、みなさん行きますわよ。	Come, everyone, let's go.	???,Mira	dialogue		2	1/GAME00.SZ#791	さあ、みなさん行きますわよ。	
 762	はい、鏡さん!	Yes, Kagami-san!	Boys	dialogue		2	1/GAME00.SZ#792	はい、鏡さん!	
-763	撮影2			fixed	6	1	1/GAME00.SZ#793		
-764	早乙女			fixed	6	1	1/GAME00.SZ#794		
+763	撮影2	Shot 2		fixed	6	1	1/GAME00.SZ#793		
+764	早乙女	Yumi		fixed	6	1	1/GAME00.SZ#794		
 765	絶対だよ?それじゃあ、サッカ―頑張ってくださいね。	Promise? Then good luck with soccer!	Yumi	dialogue		3	1/GAME00.SZ#795	絶対だよ?それじゃあ、サッカ―がんばってくださいね。	
-766	秋穂			fixed	4	1	1/GAME00.SZ#796		
+766	秋穂	Akih		fixed	4	1	1/GAME00.SZ#796		
 767	なんどもいいますけど、私と虹野先輩の話に割り込まないでください!	How many times do I have to say it? Don't butt into my talks with Nijino-senpai!	Minori	dialogue		2	1/GAME00.SZ#797	なんども言いますけど、私と虹野先輩の話にわり込まないでください!	
 768	今はダメ	Not now		fixed	8	1	1/GAME00.SZ#798		
 769	今はダメ…卒業式の日に教えてあげる。	Not now... I'll tell you on graduation day.	Saki	dialogue		17	1/GAME00.SZ#799	今はダメ…卒業式の日に教えてあげる。	
-770	好雄			fixed	4	1	1/GAME00.SZ#800		
+770	好雄	Yosh		fixed	4	1	1/GAME00.SZ#800		
 771	当たり前のこと言うなよ!恋の悩みは好雄におまかせ!ってね。へへ。	Don't state the obvious! "Leave your love troubles to Yoshio!" Heh heh.	Yoshio	dialogue		2	1/GAME00.SZ#801	当たり前のこと言うなよ!{b00b}恋の悩みは好雄におまかせ!」ってね…へへ。	clip also speaks the next 1 line(s)
-772	秋穂2			fixed	6	1	1/GAME00.SZ#802		
+772	秋穂2	Akiho2		fixed	6	1	1/GAME00.SZ#802		
 773	結局、そこなんですよね―。虹野先輩と私の差って。	That's what it comes down to. The difference between Nijino-senpai and me.	Minori	dialogue		2	1/GAME00.SZ#803	結局、そこなんですよね―…虹野先輩と私の差って。 / 虹野先輩、どうしてあんなに他人のために一生懸命になれるのかなぁ…。	clip also speaks the next 1 line(s)
 774	…虹野先輩、どうしてあんなに他人のために一生懸命になれるのかなぁ…。	...How can Nijino-senpai work so hard for other people...?	Minori	dialogue		2	1/GAME00.SZ#804		spoken inside the clip of: 結局、そこなんですよね―。虹野先輩と私の差って。
 775	今からでも	Not late		fixed	10	1	1/GAME00.SZ#805		
 776	今からでも遅くないよ。絶対追いつける!	It's not too late. You can definitely catch up!	Saki	dialogue		3	1/GAME00.SZ#806	今からでも遅くないよ。絶対に追いつける! + 今からでも遅くないよ。絶対に追いつける!	
 777	約束だよ	Promise		fixed	8	1	1/GAME00.SZ#807		
 778	約束だよ?	It's a promise, okay?	Saki	dialogue		2	1/GAME00.SZ#808	約束…だよ?	
-779	虹野やめる			fixed	10	1	1/GAME00.SZ#809		
+779	虹野やめる	Saki quits		fixed	10	1	1/GAME00.SZ#809		
 780	虹野先輩、クラブ辞めちゃうんですって!どうしよう!	Nijino-senpai is quitting the club! What do I do?!	Minori	dialogue		2	1/GAME00.SZ#810	虹野先輩、クラブやめちゃうんですって!どうしよう!? + 虹野先輩、クラブやめちゃうんですって!どうしよう!?	
-781	コ―チ			fixed	6	1	1/GAME00.SZ#811		
+781	コ―チ	Coach		fixed	6	1	1/GAME00.SZ#811		
 782	…。そう思ってるんなら、さっさとやめてしまえ!	... If that's how you feel, then just quit!	Coach	dialogue		2	1/GAME00.SZ#812	そう思ってんなら、さっさとやめてしまえ!	
 783	泣き	Sob		fixed	4	1	1/GAME00.SZ#813		
 784	指切りしたじゃない!	We pinky-swore!	Saki	dialogue		3	1/GAME00.SZ#814	指切りしたじゃないっ!!	
 785	…レギュラ―になるまでがんばるって、約束したじゃない…!	...You promised you'd keep trying until you made the lineup...!	Saki	dialogue		3	1/GAME00.SZ#815	レギュラ―になるまでがんばるって、約束したじゃないっ!	
-786	虹			fixed	2	1	1/GAME00.SZ#816		
+786	虹	Ni		fixed	2	1	1/GAME00.SZ#816		
 787	寝る	Zzz		fixed	4	2	1/GAME00.SZ#817		
 788	だって、私…あなたのこと…。	Because I... you...	Saki	dialogue		2	1/GAME00.SZ#818	だって、私…あなたのこと…。	
-789	撮影3			fixed	6	1	1/GAME00.SZ#819		
+789	撮影3	Shot 3		fixed	6	1	1/GAME00.SZ#819		
 790	プ―ル	Pool		fixed	6	2	1/GAME00.SZ#820		
 791	…。私ね、ホント言うと今日ちょっと怖かったんだ。	... To be honest, I was a little scared today.	Saki	dialogue		2	1/GAME00.SZ#821	…私ね、ホント言うと今日ちょっと怖かったんだ。	
 792	だって私、男の子達とこんな風にどこか行くことってあんまりないから。	Because I don't often go out with boys like this.	Saki	dialogue		2	1/GAME00.SZ#822	だって私、男の子たちとこんな風にどこかへ行くことって、あんまりないから。	
@@ -943,14 +943,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 942	ねえ、何する?	So, what should we do?	Saki	dialogue		1	1/GAME00.SZ#976		
 943	はっはっはっは。やあ、君達!	Ha ha ha ha. Hello there, you two!	Rei,speaker 1003	dialogue		2	1/GAME00.SZ#977	はっはっはっは…やぁ、君たち!	
 944	げっ! あの声は{40}{81}{40}{81}{40}{81}。	Ugh! That voice...	You	dialogue		1	1/GAME00.SZ#978		
-945	伊集院、登場。			fixed	14	1	1/GAME00.SZ#979		
+945	伊集院、登場。	Ijuin enters.		fixed	14	1	1/GAME00.SZ#979		
 946	ようこそ我が伊集院スポ―ツクラブへ。	Welcome to my Ijuin Sports Club.	Rei,speaker 1003	dialogue		2	1/GAME00.SZ#980	ようこそ、わが伊集院スポ―ツクラブへ。 / あ、伊集院くん。	clip also speaks the next 1 line(s)
 947	あら、伊集院君。	Oh, Ijuin-kun.	Saki	dialogue		1	1/GAME00.SZ#981		
 948	い、伊集院{40}{81}{40}{81}{40}{81}。ここオマエんちがやってるとこだったのか。	I-Ijuin... So your family runs this place.	You	dialogue		1	1/GAME00.SZ#982		
 949	ふふ。本来なら君達のような下々の者が出入りするような場所ではないのだが、うさぎ小屋のような小さなところでせせこましく体を動かしている姿を見るに見かねたものでねえ、特別に君達庶民にも解放してやってるというわけだ。ありがたく受け取ってくれたまえ。	Heh. Normally this is no place for the lower orders like you, but I couldn't bear watching you cram your exercise into your rabbit hutches. So I've graciously opened it to you commoners. Do be grateful.	speaker 1003	dialogue		1	1/GAME00.SZ#983		
 950	コ、コイツだけは{40}{81}{40}{81}{40}{81}。	Th-This guy...	You	dialogue		1	1/GAME00.SZ#984		
 951	それでは僕は失礼するよ。まあ、せいぜい本当のスポ―ツのなんたるかということを学びとっていってくれたまえ。はっはっはっは。	Now, if you'll excuse me. Do try to learn what real sport is all about. Ha ha ha ha.	Rei,speaker 1003	dialogue		2	1/GAME00.SZ#985		spoken inside the clip of: もとより君達のような貧乏人から金を取ることは考えていないから…心配せずにプレイしてくれたまえ。
-952	伊集院、退場。			fixed	14	1	1/GAME00.SZ#986		
+952	伊集院、退場。	Ijuin exits.		fixed	14	1	1/GAME00.SZ#986		
 953	ははは。伊集院君って面白い人。	Hahaha. Ijuin-kun is funny.	Saki	dialogue		2	1/GAME00.SZ#987	あははは…伊集院くんっておもしろい人。	
 954	面白いか、あれが{40}{81}{40}{81}{40}{81}?	You call that funny...?	You	dialogue		1	1/GAME00.SZ#988		
 955	さてと。ねえ、早く行こう? 何する?	Well then. Come on, let's go! What should we do?	Saki	dialogue		1	1/GAME00.SZ#989		
@@ -990,7 +990,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 989	じゃあ、行きましょう。	Then let's go.	Saki	dialogue		2	1/GAME00.SZ#1024	じゃあ、行きましょう? + じゃあ、行きましょう?	
 990	行く、行く。（#虹野さん#の水着{40}{81}{40}{81}{40}{81}）	Let's go, let's go. (#虹野さん# in a swimsuit...)	You	dialogue		1	1/GAME00.SZ#1025		
 991	へんなの。ふふふ。さ、行こう?	You're funny. Hehehe. Come on, let's go.	Saki	dialogue		2	1/GAME00.SZ#1026	へんなの。ふふふ…さ、行こう? + へんなの。ふふふ…さ、行こう?	
-992	警備員がたくさん立ってるプ―ルの窓口。			fixed	38	1	1/GAME00.SZ#1027		
+992	警備員がたくさん立ってるプ―ルの窓口。	Pool ticket desk, lots of guards.		fixed	38	1	1/GAME00.SZ#1027		
 993	ん? なんだ、なんだ?	Hm? What's this?	You	dialogue		1	1/GAME00.SZ#1028		
 994	ここから先は、伊集院家特別のゴ―ジャスエクセレントVIPプ―ルでございます。レイ様の特別の許可がない者はお通しするわけにはまいりません。	Beyond this point is the Ijuin family's exclusive Gorgeous Excellent VIP Pool. No one may pass without Master Rei's special permission.	Sotoi,speaker 1004	dialogue		2	1/GAME00.SZ#1029	ここから先は、伊集院家特別のゴ―ジャスエクセレントVIPプ―ルでございます。 / レイ様の特別の許可がない方は、お通しするわけにはいきません。	
 995	え? だって天井に矢印がちゃんと{40}{81}{40}{81}{40}{81}しかもあんなに派手に{40}{81}{40}{81}{40}{81}。	Huh? But there's an arrow on the ceiling... a really flashy one...	You	dialogue		1	1/GAME00.SZ#1030		
@@ -1053,7 +1053,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1052	そうだ。入場料とかまだ払ってないけど、あそこで払うんじゃないのかな?	Oh, right. We haven't paid admission yet. Maybe we pay there?	Saki	dialogue		1	1/GAME00.SZ#1088		
 1053	そうだ#ね#。まともなのがどれなのかも知りたいし、ちょっと行ってみようか?	Yeah. I'd like to know which ones are normal, too. Let's go ask.	You	dialogue		1	1/GAME00.SZ#1089		
 1054	そうだ#ね#。何があるのかも知りたいし、ちょっと行ってみようか?	Yeah. I'd like to know what they have, too. Let's go ask.	You	dialogue		1	1/GAME00.SZ#1090		
-1055	カウンタ―UP。			fixed	16	1	1/GAME00.SZ#1091		
+1055	カウンタ―UP。	Counter up.		fixed	16	1	1/GAME00.SZ#1091		
 1056	あの、すいません。	Um, excuse me.	You	dialogue		1	1/GAME00.SZ#1092		
 1057	いらっしゃいませ。ようこそ伊集院スポ―ツクラブへ。	Good day. Welcome to the Ijuin Sports Club.	speaker 1005	dialogue		1	1/GAME00.SZ#1093		
 1058	ちょっと聞きたいことがあるんですが{40}{81}{40}{81}{40}{81}。	I'd like to ask something...	You	dialogue		1	1/GAME00.SZ#1094		
@@ -1086,7 +1086,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1085	{40}{81}{40}{81}{40}{81}のところを哀れな庶民の為に無料で配布!!	"...but free for you poor commoners!!"	You	dialogue		1	1/GAME00.SZ#1121		
 1086	{40}{81}{40}{81}{40}{81}タダなの?	...It's free?	Saki	dialogue		1	1/GAME00.SZ#1122		
 1087	奴の思考回路が分からん{40}{81}{40}{81}{40}{81}	I don't get how his mind works...	You	dialogue		1	1/GAME00.SZ#1123		
-1088	ぽち、がらがら			fixed	14	1	1/GAME00.SZ#1124		
+1088	ぽち、がらがら	Click, clatter		fixed	14	1	1/GAME00.SZ#1124		
 1089	う、な、なんだこの気味の悪い緑色の液体は{40}{81}{40}{81}{40}{81}	Ugh, wh-what is this creepy green liquid...	You	dialogue		1	1/GAME00.SZ#1125		
 1090	そ、それ飲むの{40}{81}{40}{81}{40}{81}?	Y-You're going to drink that...?	Saki	dialogue		1	1/GAME00.SZ#1126		
 1091	え?（ど、どうしよう{40}{81}{40}{81}{40}{81}）	Huh? (Wh-What do I do...)	You	dialogue		1	1/GAME00.SZ#1127		
@@ -1097,9 +1097,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1096	どんなもんだい。 ツ―	How about that? (drip)	You	dialogue		1	1/GAME00.SZ#1132		
 1097	あ、は、鼻血が出てるよ!	Ah, y-your nose is bleeding!	Saki	dialogue		1	1/GAME00.SZ#1133		
 1098	え?あ、本{40}{81}当{40}{81}{40}{81}だ{40}{81}{40}{81}{40}{81}	Huh? Oh... it... is...	You	dialogue		1	1/GAME00.SZ#1134		
-1099	バタン!			fixed	8	1	1/GAME00.SZ#1135		
-1100	暗転。			fixed	6	1	1/GAME00.SZ#1136		
-1101	虹野心配そうなUP。			fixed	20	1	1/GAME00.SZ#1137		
+1099	バタン!	Slam!		fixed	8	1	1/GAME00.SZ#1135		
+1100	暗転。	Black.		fixed	6	1	1/GAME00.SZ#1136		
+1101	虹野心配そうなUP。	Saki, worried, UP.		fixed	20	1	1/GAME00.SZ#1137		
 1102	あ、気がついた?	Oh, you're awake?	Saki	dialogue		3	1/GAME00.SZ#1138	あ、気がついた?	
 1103	ここは{40}{81}{40}{81}{40}{81}。	Where am I...	You	dialogue		1	1/GAME00.SZ#1139		
 1104	保健室みたい。	Some kind of first-aid room.	Saki	dialogue		2	1/GAME00.SZ#1140	保健室みたい。 / どうする?もう少し横になってる?	clip also speaks the next 1 line(s)
@@ -1143,7 +1143,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1142	客が入ってる。	Customers are here.	You	dialogue		1	1/GAME00.SZ#1178		
 1143	ありがとう。助かりました。	Thanks. That helped.	You	dialogue		1	1/GAME00.SZ#1179		
 1144	はい、どうも。楽しんでらしてください。	Certainly. Please enjoy yourselves.	speaker 1005	dialogue		1	1/GAME00.SZ#1180		
-1145	元画面に復帰			fixed	12	1	1/GAME00.SZ#1181		
+1145	元画面に復帰	Back to main		fixed	12	1	1/GAME00.SZ#1181		
 1146	入場料とかここで払うんですか?	Do we pay admission here?		fixed	30	1	1/GAME00.SZ#1182		
 1147	入場料はここで払うんですか?	Do we pay admission here?	You	dialogue		1	1/GAME00.SZ#1183		
 1148	いいえ。このスポ―ツクラブは伊集院様の特別なご計らいで入場料、使用料を舎めまして全て無料となっております。	No. By Master Ijuin's special arrangement, admission and all usage fees at this sports club are free.	speaker 1005	dialogue		1	1/GAME00.SZ#1184		
@@ -1197,7 +1197,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1196	アドバイス? {40}{81}{40}{81}{40}{81}#うん#、いいよ。	Tips? ...Sure.	You	dialogue		1	1/GAME00.SZ#1232		
 1197	わかった。じゃあ、やる!	Okay. Then I'll do it!	Saki	dialogue		1	1/GAME00.SZ#1233		
 1198	よし来た!	All right!	You	dialogue		1	1/GAME00.SZ#1234		
-1199	虹野バッタ―ボックスに立つカット。（後ろからネットごし）			fixed	56	1	1/GAME00.SZ#1235		
+1199	虹野バッタ―ボックスに立つカット。（後ろからネットごし）	Cut: Saki in the batter's box (from behind the net)		fixed	56	1	1/GAME00.SZ#1235		
 1200	え―と。バットってこう持つんだっけ?	Um. Is this how you hold a bat?	Saki	dialogue		2	1/GAME00.SZ#1236	え―っと…バットって、こう持つんだっけ?	
 1201	ホントにやったことなかったんだな。	You really have never done this.	You	dialogue		1	1/GAME00.SZ#1237		
 1202	だから、そうだっていってるじゃない。	That's what I've been telling you.	Saki	dialogue		1	1/GAME00.SZ#1238		
@@ -1310,7 +1310,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1309	{40}{81}{40}{81}{40}{81}だから、大きなお世話だって。	...I said, mind your own business.	You	dialogue		1	1/GAME00.SZ#1345		
 1310	面白そう! がんばって!	Sounds fun! Go for it!	Saki	dialogue		1	1/GAME00.SZ#1346		
 1311	え! あ、ああ。（いいのか{40}{81}{40}{81}{40}{81}なんかイヤな予感{40}{81}{40}{81}{40}{81}）	Huh! Oh, uh, sure. (Is this okay... I've got a bad feeling...)	You	dialogue		1	1/GAME00.SZ#1347		
-1312	ブ―ス内			fixed	8	1	1/GAME00.SZ#1348		
+1312	ブ―ス内	In booth		fixed	8	1	1/GAME00.SZ#1348		
 1313	ここが我が伊集院家がほこるス―パ―エクセレントバッティングブ―スだ。	This is the Ijuin family's pride, the Super Excellent Batting Booth.	Rei,speaker 1003	dialogue		2	1/GAME00.SZ#1349	ここが、わが伊集院家がほこるス―パ―エクセレントバッティングブ―スだ! / 広―い!	clip also speaks the next 1 line(s)
 1314	ひろ―い!	It's huge!	Saki	dialogue		2	1/GAME00.SZ#1350		spoken inside the clip of: ここが我が伊集院家がほこるス―パ―エクセレントバッティングブ―スだ。
 1315	げ、ド―ム球場そのままじゃないか。	Whoa, it's a whole domed stadium.	You	dialogue		2	1/GAME00.SZ#1351		
@@ -1328,7 +1328,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1327	こら!待て伊集院!おい!	Hey! Wait, Ijuin! Hey!	You	dialogue		2	1/GAME00.SZ#1363		
 1328	がんばって―!	Go for it!	Saki	dialogue		2	1/GAME00.SZ#1364	がんばって―!	
 1329	がんばるよ―{40}{81}{40}{81}{40}{81}ってそんなこといってる場合じゃないだろ!?	I'll do my best... Wait, this is no time for that!	You	dialogue		1	1/GAME00.SZ#1365		
-1330	ぷっぷっぷ。ピ―ン。ビュ―ン。ガッ。			fixed	36	1	1/GAME00.SZ#1366		
+1330	ぷっぷっぷ。ピ―ン。ビュ―ン。ガッ。	Beep beep. Ping. Whoosh. Clank.		fixed	36	1	1/GAME00.SZ#1366		
 1331	うっ{40}{81}{40}{81}{40}{81}。	Ugh...	You	dialogue		1	1/GAME00.SZ#1367		
 1332	ここはいったい{40}{81}{40}{81}{40}{81}。いててて。あ、コブができてる{40}{81}{40}{81}。	Where am I... Ow ow ow. I've got a bump...	You	dialogue		1	1/GAME00.SZ#1368		
 1333	大丈夫? 楽にしてて。	Are you okay? Take it easy.	Saki	dialogue		1	1/GAME00.SZ#1369		
@@ -1363,25 +1363,25 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1362	う―ん。イヤな予感がしてきたぞ。	Hmm. I'm getting a bad feeling.	You	dialogue		1	1/GAME00.SZ#1398		
 1363	{40}{81}{40}{81}{40}{81}とにかく一回やってみるか。	...Well, let's try once.	You	dialogue		1	1/GAME00.SZ#1399		
 1364	うん。私、後で見てるね。	Okay. I'll watch from back here.	Saki	dialogue		1	1/GAME00.SZ#1400		
-1365	コ―ト内。スタ―ト音。自動ロックがかかる音。			fixed	44	1	1/GAME00.SZ#1401		
+1365	コ―ト内。スタ―ト音。自動ロックがかかる音。	In the court. Start sound. Auto-lock sound.		fixed	44	1	1/GAME00.SZ#1401		
 1366	ん?なんかロックがかかったぞ?	Hm? Something just locked.	You	dialogue		1	1/GAME00.SZ#1402		
 1367	がんばって!	Go for it!	Saki	dialogue		1	1/GAME00.SZ#1403		
 1368	伊集院レイプレゼンツ、スペシャルパワ―ウィンブルドンテニス{40}{81}スマッシュコ―トへようこそ!	Rei Ijuin presents: welcome to the Special Power Wimbledon Tennis Smash Court!	speaker 1006	dialogue		1	1/GAME00.SZ#1404		
 1369	伊集院が、かんでるのか{40}{81}{40}{81}{40}{81}。	Ijuin's behind this...	You	dialogue		1	1/GAME00.SZ#1405		
 1370	このブ―スでは古今東西数々のスタ―プレイヤ―のスマッシュを実際にあなたの『肌』で体験できるという、世界でも類をみない画期的な練習コ―トで―す!	This booth lets you experience the smashes of star players throughout history with your very own "skin"! A revolutionary court unlike any in the world!	speaker 1006	dialogue		1	1/GAME00.SZ#1406		
 1371	ん? 肌で体験? {40}{81}{40}{81}{40}{81}。それってもしかして{40}{81}{40}{81}{40}{81}。	Hm? Experience with my skin? ...Does that mean...	You	dialogue		1	1/GAME00.SZ#1407		
-1372	ポリノ―と同じライフゲ―ジでる。			fixed	32	1	1/GAME00.SZ#1408		
+1372	ポリノ―と同じライフゲ―ジでる。	Same life gauge as Polyno.		fixed	32	1	1/GAME00.SZ#1408		
 1373	それではまず第1球。世界ランク1位、ロッケンロ―のス―パ―スマッシュ!!	First up: the world's #1, Rockenroh, and his Super Smash!!	speaker 1006	dialogue		1	1/GAME00.SZ#1409		
 1374	ま、まて、やめる、やめる! 出せ―、出してくれ―!!	W-Wait, I quit, I quit! Let me out! Let me ouuut!!	You	dialogue		1	1/GAME00.SZ#1410		
-1375	画面揺れる（ポリノ―のシュ―ティングと同じ演出（同じ効果音））。			fixed	64	1	1/GAME00.SZ#1411		
+1375	画面揺れる（ポリノ―のシュ―ティングと同じ演出（同じ効果音））。	Screen shakes (same as Polyno's shooting, same SFX).		fixed	64	1	1/GAME00.SZ#1411		
 1376	ギャ!	Gyaah!	You	dialogue		1	1/GAME00.SZ#1412		
 1377	続いてマルハチロワのトルネ―ドスマッシュ!! お―っと、次には日本の伊達巻のギャラクティックスマッシュが控えているぞ! さ―て続いて{40}{81}{40}{81}{40}{81}	Next, Maruhachilova's Tornado Smash!! And waiting after that, Japan's own Datemaki and her Galactic Smash! And next...	speaker 1006	dialogue		1	1/GAME00.SZ#1413		
-1378	画面揺れながら、画面、暗転。			fixed	28	1	1/GAME00.SZ#1414		
+1378	画面揺れながら、画面、暗転。	Screen shakes, fades black.		fixed	28	1	1/GAME00.SZ#1414		
 1379	いててて。あ、あざになってる{40}{81}{40}{81}。	Ow ow ow. I'm all bruised...	You	dialogue		1	1/GAME00.SZ#1415		
 1380	{40}{81}{40}{81}{40}{81}ここはどこ?	...Where am I?	You	dialogue		1	1/GAME00.SZ#1416		
 1381	くそ―! 伊集院の野郎、むちゃくちゃなコ―ト作りやがって!! あ、いててて。	Damn it! Ijuin built an insane court!! Ow ow ow.	You	dialogue		1	1/GAME00.SZ#1417		
 1382	何がむちゃくちゃなものか!	Insane? Hardly!	speaker 1003	dialogue		1	1/GAME00.SZ#1418		
-1383	伊集院登場。			fixed	12	1	1/GAME00.SZ#1419		
+1383	伊集院登場。	Ijuin in.		fixed	12	1	1/GAME00.SZ#1419		
 1384	伊集院、きさま!	Ijuin, you...!	You	dialogue		1	1/GAME00.SZ#1420		
 1385	あのコ―トは世界の名だたる名プレイヤ―との対戦を念頭に特別に用意された練習コ―トだ。ま、もっとも君のような鈍くさい男にとっては、ただ痛いだけのものだったようだがね。	That court was specially designed for facing the world's greatest players. For a clumsy oaf like you, though, it seems it was merely painful.	speaker 1003	dialogue		1	1/GAME00.SZ#1421		
 1386	ま、これにこりず、練習を続けてくれたまえ。腕をあげたあかつきには、我が伊集院特設テニスコ―トで、専属のボ―ルボ―イとして尻ってやろう!はっはっはっは。	Don't let this discourage you. Keep practicing. Once you improve, I'll hire you as my personal ball boy at the Ijuin private court! Ha ha ha ha.	speaker 1003	dialogue		1	1/GAME00.SZ#1422		
@@ -1389,21 +1389,21 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1388	くそ、伊集院のやつめ、一度ならず{40}{81}{40}{81}{40}{81}。	Damn that Ijuin, not once but twice...	You	dialogue		1	1/GAME00.SZ#1424		
 1389	まさか、スマッシュを受けるコ―トだとはねえ。	Who knew it was a court for getting smashed?	Saki	dialogue		1	1/GAME00.SZ#1425		
 1390	これじゃ、『打たれっぱなし』だよ{40}{81}{40}{81}{40}{81}。	More like a getting-hit range...	You	dialogue		1	1/GAME00.SZ#1426		
-1391	組み込み用PKゲ―ム			fixed	20	1	1/GAME00.SZ#1428		
-1392	プレイするレベルを選ぶ			fixed	22	1	1/GAME00.SZ#1429		
-1393	説明			fixed	4	1	1/GAME00.SZ#1430		
-1394	説明デバッグ付き			fixed	16	1	1/GAME00.SZ#1431		
-1395	みのり			fixed	6	1	1/GAME00.SZ#1432		
-1396	みのり簡単			fixed	10	1	1/GAME00.SZ#1433		
-1397	ネ―ムエントリ―			fixed	16	1	1/GAME00.SZ#1434		
-1398	上達法付きLV23			fixed	14	1	1/GAME00.SZ#1435		
-1399	LV2から7			fixed	12	1	1/GAME00.SZ#1438		
-1400	LV8から16			fixed	14	1	1/GAME00.SZ#1451		
-1401	デバッグ付き			fixed	12	1	1/GAME00.SZ#1474		
-1402	校庭			fixed	4	1	1/GAME00.SZ#1475		
-1403	夕方校庭			fixed	8	1	1/GAME00.SZ#1478		
-1404	校庭パ―フェクトチェック			fixed	24	1	1/GAME00.SZ#1479		
-1405	上達法			fixed	6	1	1/GAME00.SZ#1480		
+1391	組み込み用PKゲ―ム	Built-in PK game		fixed	20	1	1/GAME00.SZ#1428		
+1392	プレイするレベルを選ぶ	Choose a level to play		fixed	22	1	1/GAME00.SZ#1429		
+1393	説明	Help		fixed	4	1	1/GAME00.SZ#1430		
+1394	説明デバッグ付き	Help with debug		fixed	16	1	1/GAME00.SZ#1431		
+1395	みのり	Minori		fixed	6	1	1/GAME00.SZ#1432		
+1396	みのり簡単	Minori ez		fixed	10	1	1/GAME00.SZ#1433		
+1397	ネ―ムエントリ―	Name entry		fixed	16	1	1/GAME00.SZ#1434		
+1398	上達法付きLV23	Book LV23		fixed	14	1	1/GAME00.SZ#1435		
+1399	LV2から7	LV 2 to 7		fixed	12	1	1/GAME00.SZ#1438		
+1400	LV8から16	LV 8 to 16		fixed	14	1	1/GAME00.SZ#1451		
+1401	デバッグ付き	With debug		fixed	12	1	1/GAME00.SZ#1474		
+1402	校庭	Yard		fixed	4	1	1/GAME00.SZ#1475		
+1403	夕方校庭	Dusk fld		fixed	8	1	1/GAME00.SZ#1478		
+1404	校庭パ―フェクトチェック	Field perfect check		fixed	24	1	1/GAME00.SZ#1479		
+1405	上達法	Book		fixed	6	1	1/GAME00.SZ#1480		
 1406	よし!、やるぞ!	All right! Let's do this!	You	dialogue		1	1/GAME00.SZ#1483		
 1407	パネルに当てたぞ!	Hit a panel!	You	dialogue		1	1/GAME00.SZ#1485		
 1408	一度に2枚のパネルを壊した!	Broke 2 panels at once!	You	dialogue		1	1/GAME00.SZ#1487		
@@ -1438,11 +1438,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1437	（順調に進んだので、まだ時間が余っているみたいだ）	(Things went smoothly, so there's still time left.)	You	dialogue		1	1/GAME00.SZ#1544		
 1438	レベルを変更する	Change level		fixed	16	1	1/GAME00.SZ#1548		
 1439	終了	Quit		fixed	4	1	1/GAME00.SZ#1549		
-1440	デバッグモ―ドに入る			fixed	20	1	1/GAME00.SZ#1550		
-1441	ゲ―ムオン			fixed	10	1	1/GAME00.SZ#1551		
-1442	ゲ―ムオフ			fixed	10	1	1/GAME00.SZ#1552		
-1443	LV10以降			fixed	12	1	1/GAME00.SZ#1572		
-1444	LV20以降			fixed	12	1	1/GAME00.SZ#1593		
+1440	デバッグモ―ドに入る	Enter debug mode		fixed	20	1	1/GAME00.SZ#1550		
+1441	ゲ―ムオン	Game on		fixed	10	1	1/GAME00.SZ#1551		
+1442	ゲ―ムオフ	Game off		fixed	10	1	1/GAME00.SZ#1552		
+1443	LV10以降	LV10 on		fixed	12	1	1/GAME00.SZ#1572		
+1444	LV20以降	LV20 on		fixed	12	1	1/GAME00.SZ#1593		
 1445	さ、それじゃ、あなたの番よ?あなたはフォワ―ドだから{40}{81}{40}{81}{40}{81}フリ―キックの練習ね。	Okay, your turn! You're a forward, so... free-kick practice.	Saki	dialogue		1	1/GAME00.SZ#1618	さ、それじゃ、あなたの番よ。あなたはフォワ―ドだから…フリ―キックの練習ね?	
 1446	きっともうやり方知ってると思うけど{40}{81}{40}{81}{40}{81}一応念のために説明するね?	I'm sure you know how already... but I'll explain just in case.	Saki	dialogue		1	1/GAME00.SZ#1619	きっともう、やり方知ってると思うけど…一応、念のために説明するね?	
 1447	サッカ―ゴ―ルのところにぶらさがっているパネルをねらってシュ―トしてね。	Aim your shots at the panels hanging in the goal.	Saki	dialogue		1	1/GAME00.SZ#1620	サッカ―ゴ―ルのところにぶらさがっているパネルをねらって、シュ―トしてね。 / 左下に、残りのボ―ルの数が表示されてるでしょ? / この数のうちに、すべてのパネルを倒すことができたら、次のレベルにすすめるから。	clip also speaks the next 2 line(s)
@@ -2144,18 +2144,18 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2143	ま、いいさ。なんか相談ごとがあったらいつでも言ってくれ。	Well, fine. If you ever need advice, just ask.	Yoshio	dialogue		1	1/GAME02.SZ#711	ま、いいさ。なんか相談ごとがあったらいつでも言ってくれ。 / おく手のお前に、恋の手ほどきってヤツをしてやるよ。 + ま、いいさ。なんか相談ごとがあったらいつでも言ってくれ。 / おく手のお前に、恋の手ほどきってヤツをしてやるよ。	clip also speaks the next 1 line(s)
 2144	おく手のお前に恋の手ほどきってヤツをしてやるよ。	I'll give a late bloomer like you some lessons in love.	Yoshio	dialogue		1	1/GAME02.SZ#712		spoken inside the clip of: ま、いいさ。なんか相談ごとがあったらいつでも言ってくれ。
 2145	お前なぁ!…まあいいや。今回は大目に見てやるよ。	Why, you...! ...Oh, whatever. I'll let it slide this time.	You	dialogue		1	1/GAME02.SZ#714		
-2146	買い物約束			fixed	10	1	1/GAME02.SZ#715		
-2147	弁当いいのが			fixed	12	1	1/GAME02.SZ#716		
-2148	虹野昼弁当			fixed	10	1	1/GAME02.SZ#717		
-2149	ひやかす好雄			fixed	12	1	1/GAME02.SZ#718		
-2150	虹野の親密レベル:0			fixed	20	1	1/GAME02.SZ#720		
-2151	虹野の親密レベルがあがった!虹野の親密レベル:2			fixed	48	1	1/GAME02.SZ#721		
-2152	虹野の親密レベル:1			fixed	20	1	1/GAME02.SZ#722		
-2153	虹野の親密レベルがあがった!虹野の親密レベル:3			fixed	48	1	1/GAME02.SZ#723		
-2154	虹野の親密レベル:2			fixed	20	1	1/GAME02.SZ#724		
-2155	虹野の親密レベルがあがった!虹野の親密レベル:4			fixed	48	1	1/GAME02.SZ#725		
-2156	虹野の親密レベル:3			fixed	20	1	1/GAME02.SZ#726		
-2157	虹野の親密レベル:4			fixed	20	1	1/GAME02.SZ#727		
+2146	買い物約束	Shop date		fixed	10	1	1/GAME02.SZ#715		
+2147	弁当いいのが	Good bento		fixed	12	1	1/GAME02.SZ#716		
+2148	虹野昼弁当	Saki lunch		fixed	10	1	1/GAME02.SZ#717		
+2149	ひやかす好雄	Yoshio jeer		fixed	12	1	1/GAME02.SZ#718		
+2150	虹野の親密レベル:0	Saki closeness: 0		fixed	20	1	1/GAME02.SZ#720		
+2151	虹野の親密レベルがあがった!虹野の親密レベル:2	Saki's closeness went up! Saki closeness: 2		fixed	48	1	1/GAME02.SZ#721		
+2152	虹野の親密レベル:1	Saki closeness: 1		fixed	20	1	1/GAME02.SZ#722		
+2153	虹野の親密レベルがあがった!虹野の親密レベル:3	Saki's closeness went up! Saki closeness: 3		fixed	48	1	1/GAME02.SZ#723		
+2154	虹野の親密レベル:2	Saki closeness: 2		fixed	20	1	1/GAME02.SZ#724		
+2155	虹野の親密レベルがあがった!虹野の親密レベル:4	Saki's closeness went up! Saki closeness: 4		fixed	48	1	1/GAME02.SZ#725		
+2156	虹野の親密レベル:3	Saki closeness: 3		fixed	20	1	1/GAME02.SZ#726		
+2157	虹野の親密レベル:4	Saki closeness: 4		fixed	20	1	1/GAME02.SZ#727		
 2158	中庭だ。	The courtyard.	You	dialogue		2	1/GAME02.SZ#728		
 2159	如月さんはいない…。	Kisaragi-san isn't here...	You	dialogue		6	1/GAME02.SZ#729		
 2160	あ、戻ってきたんだね?	Oh, you came back?	Shiori	dialogue		1	1/GAME02.SZ#730	あ、戻ってきたんだね?	
@@ -4012,7 +4012,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 4011	あ、ボタンがある。	Oh, there's a button.	You	dialogue		1	1/GAME03.SZ#1244		
 4012	（あのボタン押してみたいな…）	(I'd like to press that button...)	You	dialogue		1	1/GAME03.SZ#1246		
 4013	（危険な物かもしれない。如月さんを巻き込むわけにはいかないからな）	(It could be dangerous. I can't drag Kisaragi-san into this.)	You	dialogue		1	1/GAME03.SZ#1249		
-4014	どか―ん!!+画面揺れ			fixed	21	1	1/GAME03.SZ#1252		
+4014	どか―ん!!+画面揺れ	Kaboom!! + shake		fixed	21	1	1/GAME03.SZ#1252		
 4015	い、今のは一体…?	Wh-What was that...?	You	dialogue		1	1/GAME03.SZ#1255		
 4016	あの街灯、部活後の女の子のために作ったらしいよ。	I hear that streetlight was put in for girls after club activities.	You	dialogue		1	1/GAME03.SZ#1257		
 4017	あ、そうなんですか。	Oh, is that so?	Mio	dialogue		1	1/GAME03.SZ#1258	あ、そうなんですか。	
@@ -4364,7 +4364,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 4363	あそこは何だろう?	What's that?	You	dialogue		2	1/GAME04.SZ#366		
 4364	用具室か何かかな?	An equipment room or something?	You	dialogue		1	1/GAME04.SZ#367		
 4365	（と思ったけど、せっかく仲直りしたんだから今日は優美ちゃんと話をしてすごそう）	(Or so I thought, but we just made up, so I'll spend today talking with Yumi-chan.)	You	dialogue		1	1/GAME04.SZ#368		
-4366	虹野の才能無いイベント			fixed	22	1	1/GAME04.SZ#375		
+4366	虹野の才能無いイベント	Saki no-talent event		fixed	22	1	1/GAME04.SZ#375		
 4367	（早乙女優美ちゃんだ。バスケ部の1年生。親友の早乙女好雄の妹だ）	(Yumi Saotome. A first-year on the basketball team. My best friend Yoshio's little sister.)	You	dialogue		1	1/GAME04.SZ#382		
 4368	（ちょっと子供っぽくて騒々しいけど、どこか憎めないんだよな）	(A little childish and noisy, but you can't help liking her.)	You	dialogue		1	1/GAME04.SZ#383		
 4369	（俺にとっても妹みたいなものなのかもしれない…）	(Maybe she's like a little sister to me too...)	You	dialogue		1	1/GAME04.SZ#384		
@@ -5601,9 +5601,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5600	あなた、心臓は丈夫?	Is your heart strong?	Yuina	dialogue		1	1/GAME05.SZ#375	あなた、心臓は丈夫?	
 5601	え、ま、まあ…。	Uh, w-well, yeah...	You	dialogue		1	1/GAME05.SZ#376		
 5602	そう、合格ね。	Good. You pass.	Yuina	dialogue		1	1/GAME05.SZ#377	そう、合格ね。	
-5603	ここの会話について			fixed	18	1	1/GAME05.SZ#378		
-5604	阿村さんが書くっす			fixed	18	1	1/GAME05.SZ#379		
-5605	虹野については阿村さんが書くっす			fixed	32	1	1/GAME05.SZ#381		
+5603	ここの会話について	About this talk		fixed	18	1	1/GAME05.SZ#378		
+5604	阿村さんが書くっす	Amura-san writes		fixed	18	1	1/GAME05.SZ#379		
+5605	虹野については阿村さんが書くっす	Amura-san writes the Saki part		fixed	32	1	1/GAME05.SZ#381		
 5606	（紐緒さんだ。新兵器の開発中らしい…）	(Himoo-san. She's developing a new weapon...)	You	dialogue		1	1/GAME05.SZ#384		
 5607	何を見てるの?	What are you looking at?	Yuina	dialogue		1	1/GAME05.SZ#385	何を見てるの? + 何を見てるの?	
 5608	あの…、新兵器の開発は順調?	Um... Is the new weapon coming along?	You	dialogue		1	1/GAME05.SZ#386		
@@ -5777,7 +5777,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5776	お{40}{81}わ{40}{81}り	The End		fixed	10	1	1/GAME06.SZ#1		
 5777	私、帰るね!	I'm going home!	Saki	dialogue		1	1/GAME06.SZ#2		
 5778	あ、虹野さん!	Oh, Nijino-san!	You	dialogue		1	1/GAME06.SZ#3		
-5779	虹野消える			fixed	10	1	1/GAME06.SZ#4		
+5779	虹野消える	Saki gone		fixed	10	1	1/GAME06.SZ#4		
 5780	怒らせちゃったな{40}{81}{40}{81}{40}{81}。	I made her mad...	You	dialogue		1	1/GAME06.SZ#5		
 5781	あなたのデ―トは失敗です。またのおこしを{40}{81}{40}{81}{40}{81}。お{40}{81}わ{40}{81}り。	Your date was a failure. Please come again... The End.		fixed	60	1	1/GAME06.SZ#6		
 5782	さてと…用はこれで終わり?	Well... is that everything?	You	dialogue		2	1/GAME07.SZ#9		
@@ -5812,12 +5812,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5811	うん、お願いね。今日は本当にどうもありがとう。助かった。	Okay, thanks. Thank you so much for today. You were a big help.	Saki	dialogue		2	1/GAME07.SZ#42	うん、お願いね。今日は本当にどうもありがとう。助かった。 + うん、お願いね?今日は本当にどうもありがとう。助かった。	
 5812	…。じゃあ、またね。バイバイ。	... Well, see you. Bye-bye.	Saki	dialogue		2	1/GAME07.SZ#43	じゃあ、またね。バイバイ。 + …じゃあ、またね?バイバイ。 + …じゃあ、またね。バイバイ。 + …じゃあ、またね?バイバイ。 + …じゃあ、またね?バイバイ。	
 5813	バイバイ。	Bye.	You	dialogue		2	1/GAME07.SZ#44		
-5814	虹野OUT			fixed	10	1	1/GAME07.SZ#45		
+5814	虹野OUT	Saki OUT		fixed	10	1	1/GAME07.SZ#45		
 5815	（う―ん。せっかくのチャンスをボウにふってしまった気がするぞ!…。まあいいか）	(Hmm. I feel like I just blew a golden chance! ... Oh well.)	You	dialogue		1	1/GAME07.SZ#46		
-5816	街デ―ト終了			fixed	12	1	1/GAME07.SZ#47		
-5817	店員と沙希が話している。売場をうろうろしている高見。			fixed	52	1	1/GAME07.SZ#48		
-5818	高見、サッカ―シュ―ズをじ―っと見てる。			fixed	40	1	1/GAME07.SZ#49		
-5819	沙希、その姿を見て徴笑む。（店員が奥へいった時）			fixed	48	1	1/GAME07.SZ#50		
+5816	街デ―ト終了	Town end		fixed	12	1	1/GAME07.SZ#47		
+5817	店員と沙希が話している。売場をうろうろしている高見。	Clerk and Saki talk. Takami wanders the shop.		fixed	52	1	1/GAME07.SZ#48		
+5818	高見、サッカ―シュ―ズをじ―っと見てる。	Takami stares at soccer shoes.		fixed	40	1	1/GAME07.SZ#49		
+5819	沙希、その姿を見て徴笑む。（店員が奥へいった時）	Saki smiles at him (when the clerk goes back).		fixed	48	1	1/GAME07.SZ#50		
 5820	ファッションデパ―ト106よ。さっき行ったでしょ?	Fashion Dept. 106. We were just there, remember?	Saki	dialogue		2	1/GAME07.SZ#52	ファッションデパ―ト106よ。さっき行ったでしょ?	
 5821	けっこう大きなデパ―トだった#ね#。	That was a pretty big store.	You	dialogue		1	1/GAME07.SZ#53		
 5822	そろそろ夏物の季節だね。…今度見に行こうかな。	It's almost time for summer clothes. ...Maybe I'll go look sometime.	Saki	dialogue		2	1/GAME07.SZ#54	そろそろ夏物の季節だね?…今度見に行こうかな。	
@@ -8015,12 +8015,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8014	レギュラ―メンバ―が練習をしている。…#俺#はカヤの外だ…。	The starters are practicing. ...And I'm left out...	You	dialogue		1	1/GAME0A.SZ#124		
 8015	レギュラ―メンバ―が練習をしている。…#俺#もあそこで練習したいな。	The starters are practicing. ...I want to practice there too.	You	dialogue		1	1/GAME0A.SZ#125		
 8016	あ…あそこにいるのは#虹野さん#だな…。	Oh... That's #虹野さん# over there...	You	dialogue		1	1/GAME0A.SZ#126		
-8017	場面:スタンドで虹野PC見る			fixed	28	1	1/GAME0A.SZ#127		
+8017	場面:スタンドで虹野PC見る	Scene: Saki sees PC, stands		fixed	28	1	1/GAME0A.SZ#127		
 8018	そんな悲しい顔でこっちを見ないでくれ…。	Don't look at me with that sad face...	You	dialogue		1	1/GAME0A.SZ#128		
 8019	…。別に#俺#のことを見てるわけじゃないか…。こんな情けないヤツを…。	...She's not looking at me anyway... A pathetic guy like me...	You	dialogue		1	1/GAME0A.SZ#129		
-8020	場面:グラウンド			fixed	16	1	1/GAME0A.SZ#130		
-8021	場面:部員練習している。			fixed	24	1	1/GAME0A.SZ#131		
-8022	場面:フェ―ドイン			fixed	18	1	1/GAME0A.SZ#132		
+8020	場面:グラウンド	Scene: field		fixed	16	1	1/GAME0A.SZ#130		
+8021	場面:部員練習している。	Scene: team practicing.		fixed	24	1	1/GAME0A.SZ#131		
+8022	場面:フェ―ドイン	Scene: fade in		fixed	18	1	1/GAME0A.SZ#132		
 8023	スタンドの#虹野さん#が見える。	I can see #虹野さん# in the stands.	You	dialogue		1	1/GAME0A.SZ#133		
 8024	あ…あそこにみのりちゃんが見える…。	Oh... I can see Minori-chan over there...	You	dialogue		1	1/GAME0A.SZ#134		
 8025	秋穂みのりちゃん…。たしか今年入ったマネ―ジャ―のコだな。	Minori Akiho... The new manager who joined this year.	You	dialogue		1	1/GAME0A.SZ#135		
@@ -8134,8 +8134,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8133	…。ただその事に気づくために、1年も無駄な努力をし続けてきたのか…。	...I wasted a whole year of effort just to realize that...	You	dialogue		1	1/GAME0A.SZ#250		
 8134	そうだ。俺には才能がない…。ただ、それだけの事だったんだ…。	That's right. I have no talent... That's all it ever was...	You	dialogue		1	1/GAME0A.SZ#251		
 8135	…あ、#俺#たちの番だ。	...Oh, it's our turn.	You	dialogue		1	1/GAME0A.SZ#252		
-8136	###フリ―キックサブゲ―ム###			fixed	34	1	1/GAME0A.SZ#253		
-8137	場面:グラウンド夕方（誰もいない）			fixed	34	1	1/GAME0A.SZ#254		
+8136	###フリ―キックサブゲ―ム###	### Free kick subgame ###		fixed	34	1	1/GAME0A.SZ#253		
+8137	場面:グラウンド夕方（誰もいない）	Scene: field at dusk (empty)		fixed	34	1	1/GAME0A.SZ#254		
 8138	そうだ ボ―ル磨きしなくちゃ…	I need to polish balls...		fixed	30	1	1/GAME0A.SZ#255		
 8139	そうだ。ボ―ル磨きしなくちゃ…。	Right. I need to polish the balls...	You	dialogue		1	1/GAME0A.SZ#256		
 8140	…今日はもう帰ろう…	...I'll go home		fixed	20	1	1/GAME0A.SZ#257		
@@ -8867,7 +8867,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8866	虹野さんも言ってたけど、きっと器用なんだよ。いろんなコトが。	Like Nijino-san said, you're probably just good at lots of things.	You	dialogue		1	1/GAME0A.SZ#1038		
 8867	きっと器用なんだよ。いろんなコトが。	You're probably just good at lots of things.	You	dialogue		1	1/GAME0A.SZ#1039		
 8868	うん。そうかもしれない。…それって、あんまりほめ言葉じゃないですけどね。	Yeah, maybe. ...That's not much of a compliment, though.	Minori	dialogue		1	1/GAME0A.SZ#1040	うん、そうかもしれない。…それって、あんまりほめ言葉じゃないですけどね。	
-8869	場面:用具室基本			fixed	16	1	1/GAME0A.SZ#1041		
+8869	場面:用具室基本	Scene: storeroom		fixed	16	1	1/GAME0A.SZ#1041		
 8870	さぁ…夜練に行かないと…。	Well... I need to get to night practice...	You	dialogue		1	1/GAME0A.SZ#1042		
 8871	#俺#には才能が…。	I have no talent...	You	dialogue		1	1/GAME0A.SZ#1043		
 8872	才能…。#俺#には才能がない。	Talent... I have no talent.	You	dialogue		1	1/GAME0A.SZ#1044		
@@ -8895,8 +8895,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8894	#虹野さん#、せっかく弁当作ってきてくれたのに悪いことしたなぁ。	#虹野さん# made me lunch, and I let her down.	You	dialogue		1	1/GAME0B.SZ#22		
 8895	どれどれ、う―ん、これはうまそうだ。	Let's see... Mmm, this looks good.	You	dialogue		1	1/GAME0B.SZ#23		
 8896	いただきま―す。	Thanks for the food!	You	dialogue		1	1/GAME0B.SZ#24		
-8897	……。			fixed	6	1	1/GAME0B.SZ#26		
-8898	………。			fixed	8	1	1/GAME0B.SZ#27		
+8897	……。	...		fixed	6	1	1/GAME0B.SZ#26		
+8898	………。	....		fixed	8	1	1/GAME0B.SZ#27		
 8899	か―っ!!うまかった。	Ahh!! That was great.	You	dialogue		1	1/GAME0B.SZ#28		
 8900	#虹野さん#の弁当は最高だなぁ。	#虹野さん#'s lunches are the best.	You	dialogue		1	1/GAME0B.SZ#29		
 8901	#虹野さん#の弁当のことまた忘れちゃってたな。せっかく作ってくれたのに…。	I forgot about #虹野さん#'s lunch again. After she made it for me...	You	dialogue		1	1/GAME0B.SZ#30		
@@ -13402,7 +13402,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 13401	ペ―ジを送る	Next page		fixed	12	2	1/GAME1F.SZ#1		
 13402	ペ―ジを戻す	Prev. page		fixed	12	2	1/GAME1F.SZ#2		
 13403	アルバムを閉じる	Close album		fixed	16	4	1/GAME1F.SZ#3		
-13404	音声		Saki	dialogue		2	1/GAME1F.SZ#5	ねぇねぇ、なに見てるの?…あ、高校の時のアルバムね? / へぇ、なつかしいなぁ…私も見せて? + あなたとは同じサッカ―部だったよね?あの頃私はサッカ―部のマネ―ジャ―で…。 / あなたを勧誘したのは私だったのよ?…覚えてる? + これ、2年の4月の頃ね?対校試合の前あたり。新しいレギュラ―が発表された時のね? + …残念ながら、あなたはレギュラ―に選ばれなかったのよね。 + あ、これ、みのりちゃんね?…かわいい!なつかしいなぁ。元気にしてるかな…。 / …あ、そういえば、この前、人づてに聞いたんだけど、みのりちゃん今ね?…あ、また後で話すね? + あなた、練習の後にクラブのみんなのためにボ―ルみがきしてたよね? / 私、この人は本当にサッカ―のこと好きなんだって…感動したの覚えてる。 + あ、これ、ディスティニ―ランドね? / そういえば、あなたと学校以外で会ったの…この時が初めてだったよね? / ディスティニ―ランド、今すごく大きくなってるんだって。今度また遊びに行こう? + あ、未緒ちゃんだ。かわいい―!…あ、未緒ちゃんは今でもかわいいけどね? / うん、今でもよく遊びに行くよ? + 観覧車からの夕陽…きれいだったよね? + ん?みのりちゃん、なんか悲しそう…。 / ああ、あの時のね?私がクラブ辞めるとか辞めないとか…。早乙女くんのただの勘違いだったのよね? + あ、ここ…夜練してた神社ね。努力が実を結んで…よかったね? + 私が、あなたの夜練に出会った日ね?私、この時泣いちゃったんだよね? + みのりちゃん、何怒ってるの? / へぇ、そうなの。…なんか…ごめんね? + あ、これは藤崎さんだね。あなたの幼なじみなのよね? + あ、これは早乙女くんの妹の優美ちゃんね? + ふふふ…元気がいいね。 + あ、未緒ちゃんだ。 + これはあなたにおんぶされてるの?…へぇ、中庭でそんなことがあったんだ。 + これは紐緒さんね。 + …これはどういう状況なのかな? + これは鏡さんね。きれいだなぁ…。今モデルやってるらしいよ。 + あ…これ、お昼にお弁当つくっていった時のね? + 本当はね…。 / これ、あなたと二人で食べようと思って作ったんだ。 / ちょっと量多かったでしょ? / でも、{b00b}おいしい」って言ってくれて、本当にうれしかったよ。 + これ…あなたと初めて二人で遊びにいった時の写真ね? + 映画行ったり、服買いに行ったり…。 / 私ね…、この時、すごくドキドキしてたのよ。 + 伊集院くんのスポ―ツセンタ―ね? + ふふ…この時は大変だったよね。 + あ―!なんかみのりちゃんと仲よさそう…。 / …そういえば、この頃、みのりちゃん、あなたのこと見直したっていってたよ? / きっとあなたが一生懸命なの、みのりちゃんにも分かったんだね? + あ、これ…。そっか、この時、あなた誤解したのね?全然違う話してたのに…。 + …そっか、それで元気なかったんだね? / ううん、いいよ、全然。私なんかより、あなたの方がずっと辛かったのよね? + あ!…私たちとだけじゃなかったのね?もう!…そう?だったらいいけど…。 + ふふ…神社で待ってた時の写真ね?…ううん、もういいの。昔の話よ…。 + あなた、ずっとついててくれたのよね?…ありがとう。 + あ!対校試合の時ね?この試合から、あなたもレギュラ―になれたのよね?…よかったね? + 楽しかった!…みんななつかしい思い出ね。 / これからも、たくさん思い出を作っていきましょう?あなたと二人だけの…ステキな思い出を…。 + 楽しかった!…みんななつかしい思い出ね。 / これからも、たくさん思い出を作っていきましょう?あなたと二人だけの…ステキな思い出を…。 + こ、こんな写真とってたの?…恥ずかしいなぁ。 + あ、これも!…イヤだなぁ。…そう?ありがとう。 + あれ、ここ抜けてるね?何か入ってたの? / …そう。今度探してみましょう?きっといい思い出の写真なのよ…。	
+13404	音声	Voice	Saki	dialogue		2	1/GAME1F.SZ#5	ねぇねぇ、なに見てるの?…あ、高校の時のアルバムね? / へぇ、なつかしいなぁ…私も見せて? + あなたとは同じサッカ―部だったよね?あの頃私はサッカ―部のマネ―ジャ―で…。 / あなたを勧誘したのは私だったのよ?…覚えてる? + これ、2年の4月の頃ね?対校試合の前あたり。新しいレギュラ―が発表された時のね? + …残念ながら、あなたはレギュラ―に選ばれなかったのよね。 + あ、これ、みのりちゃんね?…かわいい!なつかしいなぁ。元気にしてるかな…。 / …あ、そういえば、この前、人づてに聞いたんだけど、みのりちゃん今ね?…あ、また後で話すね? + あなた、練習の後にクラブのみんなのためにボ―ルみがきしてたよね? / 私、この人は本当にサッカ―のこと好きなんだって…感動したの覚えてる。 + あ、これ、ディスティニ―ランドね? / そういえば、あなたと学校以外で会ったの…この時が初めてだったよね? / ディスティニ―ランド、今すごく大きくなってるんだって。今度また遊びに行こう? + あ、未緒ちゃんだ。かわいい―!…あ、未緒ちゃんは今でもかわいいけどね? / うん、今でもよく遊びに行くよ? + 観覧車からの夕陽…きれいだったよね? + ん?みのりちゃん、なんか悲しそう…。 / ああ、あの時のね?私がクラブ辞めるとか辞めないとか…。早乙女くんのただの勘違いだったのよね? + あ、ここ…夜練してた神社ね。努力が実を結んで…よかったね? + 私が、あなたの夜練に出会った日ね?私、この時泣いちゃったんだよね? + みのりちゃん、何怒ってるの? / へぇ、そうなの。…なんか…ごめんね? + あ、これは藤崎さんだね。あなたの幼なじみなのよね? + あ、これは早乙女くんの妹の優美ちゃんね? + ふふふ…元気がいいね。 + あ、未緒ちゃんだ。 + これはあなたにおんぶされてるの?…へぇ、中庭でそんなことがあったんだ。 + これは紐緒さんね。 + …これはどういう状況なのかな? + これは鏡さんね。きれいだなぁ…。今モデルやってるらしいよ。 + あ…これ、お昼にお弁当つくっていった時のね? + 本当はね…。 / これ、あなたと二人で食べようと思って作ったんだ。 / ちょっと量多かったでしょ? / でも、{b00b}おいしい」って言ってくれて、本当にうれしかったよ。 + これ…あなたと初めて二人で遊びにいった時の写真ね? + 映画行ったり、服買いに行ったり…。 / 私ね…、この時、すごくドキドキしてたのよ。 + 伊集院くんのスポ―ツセンタ―ね? + ふふ…この時は大変だったよね。 + あ―!なんかみのりちゃんと仲よさそう…。 / …そういえば、この頃、みのりちゃん、あなたのこと見直したっていってたよ? / きっとあなたが一生懸命なの、みのりちゃんにも分かったんだね? + あ、これ…。そっか、この時、あなた誤解したのね?全然違う話してたのに…。 + …そっか、それで元気なかったんだね? / ううん、いいよ、全然。私なんかより、あなたの方がずっと辛かったのよね? + あ!…私たちとだけじゃなかったのね?もう!…そう?だったらいいけど…。 + ふふ…神社で待ってた時の写真ね?…ううん、もういいの。昔の話よ…。 + あなた、ずっとついててくれたのよね?…ありがとう。 + あ!対校試合の時ね?この試合から、あなたもレギュラ―になれたのよね?…よかったね? + 楽しかった!…みんななつかしい思い出ね。 / これからも、たくさん思い出を作っていきましょう?あなたと二人だけの…ステキな思い出を…。 + 楽しかった!…みんななつかしい思い出ね。 / これからも、たくさん思い出を作っていきましょう?あなたと二人だけの…ステキな思い出を…。 + こ、こんな写真とってたの?…恥ずかしいなぁ。 + あ、これも!…イヤだなぁ。…そう?ありがとう。 + あれ、ここ抜けてるね?何か入ってたの? / …そう。今度探してみましょう?きっといい思い出の写真なのよ…。	
 13405	ああ…。悪いな気を使わせて。	Yeah... Sorry for making you worry.	You	dialogue		1	1/GAME20.SZ#46		
 13406	ここは夕日が奇麗なことで有名なんだって。	They say this place is famous for its sunsets.	You	dialogue		1	1/GAME20.SZ#152		
 13407	コントロ―ル	Controls		fixed	12	4	1/GAME22.SZ#4		
