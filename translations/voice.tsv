@@ -1773,7 +1773,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1772	なに人のことジロジロ見てるのよ。		Yuina	3	なに人のことジロジロ見てるのよ。	1/GAME05.SZ@0x10f85
 1773	冗談じゃないわ。手を抜いたら正確なデ―タが得られないじゃないの。		Yuina	1	冗談じゃないわ。手を抜いたら正確なデ―タが得られないじゃないの。	1/GAME05.SZ@0xee1d
 1774	なに見てるのよ。下僕のぶんざいで。		Yuina	2	何見てるのよ。下僕の分際で。	1/GAME05.SZ@0xd30f
-1775	え、征服ですって?	What, conquest?	Yuina	2	え、征服ですって?	1/GAME05.SZ@0x7c97
+1775	え、征服ですって?	Uniformity? Yes, once I conquer the world, everyone will be uniform.	Yuina	2	え、征服ですって?	1/GAME05.SZ@0x7c97
 1776	学校の征服?何スケ―ルの小さいこと言ってるのよ。 / こんな学校を征服して何のメリットがあるっていうの? / 世界征服の準備が整うまでは、表だった行動は禁物よ。		Yuina	1	学校の征服?何スケ―ルの小さいこと言ってるのよ。こんな学校を征服して何のメリットがあるっていうの? 世界征服の準備が整うまでは表だった行動は禁物よ。	1/GAME05.SZ@0x42e0
 1777	ああ、この集団洗脳ス―ツのことね。		Yuina	1	ああ、この集団洗脳ス―ツのことね。	1/GAME05.SZ@0x10e96
 1778	そうよ、知らずに着てるとヤツらの手先になってしまうのよ。気をつけなさい。		Yuina	1	そうよ、知らずに着てるとヤツらの手先になってしまうのよ。気をつけなさい。	1/GAME05.SZ@0xed75
@@ -4840,14 +4840,14 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4839	そんな暗い顔した奴ほっとくわけにいかないだろ。それに優美も喜ぶし…な?		Yoshio	1	そんな暗い顔した奴ほっとくわけにいかないだろ。それに優美も喜ぶし。な?	1/GAME1E.SZ@0x134a1
 4840	ねぇねぇ、なに見てるの?…あ、高校の時のアルバムね? / へぇ、なつかしいなぁ…私も見せて?	Hey, hey, what are you looking at? ...Oh, your high school album? Wow, this brings back memories... Let me see too?	Saki	1	音声	1/GAME1F.SZ@0x1992b
 4841	あなたとは同じサッカ―部だったよね?あの頃私はサッカ―部のマネ―ジャ―で…。 / あなたを勧誘したのは私だったのよ?…覚えてる?	We were both in the soccer club, weren't we? Back then I was the team manager... I'm the one who recruited you, you know? ...Remember?	Saki	1	音声	1/GAME1F.SZ@0x1597a
-4842	これ、2年の4月の頃ね?対校試合の前あたり。新しいレギュラ―が発表された時のね?	This is from April of second year, right? Just before the inter-school match. When the new regulars were announced.	Saki	1	音声	1/GAME1F.SZ@0x123f9
-4843	…残念ながら、あなたはレギュラ―に選ばれなかったのよね。	...You didn't make the regulars that time, did you?	Saki	1	音声	1/GAME1F.SZ@0x257d4
+4842	これ、2年の4月の頃ね?対校試合の前あたり。新しいレギュラ―が発表された時のね?	This is from April of second year, right? Just before the inter-school match. When the new starting lineup was announced.	Saki	1	音声	1/GAME1F.SZ@0x123f9
+4843	…残念ながら、あなたはレギュラ―に選ばれなかったのよね。	...You didn't make the starting lineup that time, did you?	Saki	1	音声	1/GAME1F.SZ@0x257d4
 4844	あ、これ、みのりちゃんね?…かわいい!なつかしいなぁ。元気にしてるかな…。 / …あ、そういえば、この前、人づてに聞いたんだけど、みのりちゃん今ね?…あ、また後で話すね?	Oh, it's Minori-chan! So cute! This takes me back. I wonder how she's doing... ...Oh, I heard something about Minori-chan the other day... ...I'll tell you later, okay?	Saki	1	音声	1/GAME1F.SZ@0x21561
 4845	あなた、練習の後にクラブのみんなのためにボ―ルみがきしてたよね? / 私、この人は本当にサッカ―のこと好きなんだって…感動したの覚えてる。	You used to polish the balls for the whole club after practice, didn't you? I remember being so moved... I thought, this person really loves soccer.	Saki	1	音声	1/GAME1F.SZ@0x1fcc0
-4846	あ、これ、ディスティニ―ランドね? / そういえば、あなたと学校以外で会ったの…この時が初めてだったよね? / ディスティニ―ランド、今すごく大きくなってるんだって。今度また遊びに行こう?	Oh, this is Destiny Land! Come to think of it, that was the first time we met outside of school, wasn't it? I hear Destiny Land is really huge now. Let's go again sometime?	Saki	1	音声	1/GAME1F.SZ@0x5700
+4846	あ、これ、ディスティニ―ランドね? / そういえば、あなたと学校以外で会ったの…この時が初めてだったよね? / ディスティニ―ランド、今すごく大きくなってるんだって。今度また遊びに行こう?	Oh, this is Destinyland! Come to think of it, that was the first time we met outside of school, wasn't it? I hear Destinyland is really huge now. Let's go again sometime?	Saki	1	音声	1/GAME1F.SZ@0x5700
 4847	あ、未緒ちゃんだ。かわいい―!…あ、未緒ちゃんは今でもかわいいけどね? / うん、今でもよく遊びに行くよ?	Oh, it's Mio-chan. So cute! ...Not that she isn't still cute! Yeah, I still go over to see her a lot.	Saki	1	音声	1/GAME1F.SZ@0x1e0d2
 4848	観覧車からの夕陽…きれいだったよね?	The sunset from the Ferris wheel... It was beautiful, wasn't it?	Saki	1	音声	1/GAME1F.SZ@0x19978
-4849	ん?みのりちゃん、なんか悲しそう…。 / ああ、あの時のね?私がクラブ辞めるとか辞めないとか…。早乙女くんのただの勘違いだったのよね?	Hm? Minori-chan looks kind of sad... Oh, that time. When I was quitting the club or not quitting... That was just Saotome-kun's misunderstanding, wasn't it?	Saki	1	音声	1/GAME1F.SZ@0x159d3
+4849	ん?みのりちゃん、なんか悲しそう…。 / ああ、あの時のね?私がクラブ辞めるとか辞めないとか…。早乙女くんのただの勘違いだったのよね?	Hm? Minori-chan looks kind of sad... Oh, that time. That whole thing about me quitting the club... That was just Saotome-kun's misunderstanding, wasn't it?	Saki	1	音声	1/GAME1F.SZ@0x159d3
 4850	あ、ここ…夜練してた神社ね。努力が実を結んで…よかったね?	Oh, this is the shrine where you did your night practice. All that hard work paid off... I'm so glad.	Saki	1	音声	1/GAME1F.SZ@0x942c
 4851	私が、あなたの夜練に出会った日ね?私、この時泣いちゃったんだよね?	The day I found you doing your night practice. I cried that time, didn't I?	Saki	1	音声	1/GAME1F.SZ@0x12430
 4852	みのりちゃん、何怒ってるの? / へぇ、そうなの。…なんか…ごめんね?	Minori-chan, why are you angry? Oh, really? ...Um... sorry.	Saki	1	音声	1/GAME1F.SZ@0x257f5
@@ -4859,7 +4859,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4858	これは紐緒さんね。	This is Himoo-san.	Saki	1	音声	1/GAME1F.SZ@0x25834
 4859	…これはどういう状況なのかな?	...What's going on in this one?	Saki	1	音声	1/GAME1F.SZ@0x9476
 4860	これは鏡さんね。きれいだなぁ…。今モデルやってるらしいよ。	This is Kagami-san. She's so pretty... I hear she's a model now.	Saki	1	音声	1/GAME1F.SZ@0x234d5
-4861	あ…これ、お昼にお弁当つくっていった時のね?	Oh... this is when I made you a lunch box.	Saki	1	音声	1/GAME1F.SZ@0x234b6
+4861	あ…これ、お昼にお弁当つくっていった時のね?	Oh... this is when I made you a lunchbox.	Saki	1	音声	1/GAME1F.SZ@0x234b6
 4862	本当はね…。 / これ、あなたと二人で食べようと思って作ったんだ。 / ちょっと量多かったでしょ? / でも、{b00b}おいしい」って言ってくれて、本当にうれしかったよ。	The truth is... I made it so the two of us could eat it together. It was a bit much, wasn't it? But you said "It's delicious," and that made me so happy.	Saki	1	音声	1/GAME1F.SZ@0x1e077
 4863	これ…あなたと初めて二人で遊びにいった時の写真ね?	This is the photo from the first time we went out together, just the two of us, isn't it?	Saki	1	音声	1/GAME1F.SZ@0x1fd20
 4864	映画行ったり、服買いに行ったり…。 / 私ね…、この時、すごくドキドキしてたのよ。	We went to a movie, went clothes shopping... You know... my heart was pounding the whole time.	Saki	1	音声	1/GAME1F.SZ@0x198ee
@@ -4871,12 +4871,12 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4870	あ!…私たちとだけじゃなかったのね?もう!…そう?だったらいいけど…。	Hey! ...So it wasn't just with us? Geez! ...Oh, really? Then I guess it's okay...	Saki	1	音声	1/GAME1F.SZ@0x198b3
 4871	ふふ…神社で待ってた時の写真ね?…ううん、もういいの。昔の話よ…。	Hehe... The photo from when I was waiting at the shrine. ...No, it's okay now. That's all in the past...	Saki	1	音声	1/GAME1F.SZ@0x15926
 4872	あなた、ずっとついててくれたのよね?…ありがとう。	You stayed by my side the whole time, didn't you? ...Thank you.	Saki	1	音声	1/GAME1F.SZ@0x123d4
-4873	あ!対校試合の時ね?この試合から、あなたもレギュラ―になれたのよね?…よかったね?	Oh! The inter-school match! That's the match where you finally made the regulars, right? ...I'm so glad.	Saki	1	音声	1/GAME1F.SZ@0x257a0
+4873	あ!対校試合の時ね?この試合から、あなたもレギュラ―になれたのよね?…よかったね?	Oh! The inter-school match! That's the match where you finally made the starting lineup, right? ...I'm so glad.	Saki	1	音声	1/GAME1F.SZ@0x257a0
 4874	楽しかった!…みんななつかしい思い出ね。 / これからも、たくさん思い出を作っていきましょう?あなたと二人だけの…ステキな思い出を…。	That was fun! ...They're all such fond memories. Let's keep making lots more memories, okay? Wonderful memories... just for the two of us...	Saki	2	音声	1/GAME1F.SZ@0x21506
 4875	こ、こんな写真とってたの?…恥ずかしいなぁ。	Y-You took a picture like this? ...How embarrassing.	Saki	1	音声	1/GAME1F.SZ@0x940b
 4876	あ、これも!…イヤだなぁ。…そう?ありがとう。	Oh, this one too! ...Oh no. ...Really? Thank you.	Saki	1	音声	1/GAME1F.SZ@0x56cf
 4877	あれ、ここ抜けてるね?何か入ってたの? / …そう。今度探してみましょう?きっといい思い出の写真なのよ…。	Huh, there's one missing here. Was there something in it? ...I see. Let's look for it sometime. I bet it's a photo of a good memory...	Saki	1	音声	1/GAME1F.SZ@0x1fc76
-4878	そう?早く戻ってきてね?	Okay? Come back soon, alright?	Saki	1	音声	1/GAME21.SZ@0x239e3
+4878	そう?早く戻ってきてね?	Okay? Come back soon, all right?	Saki	1	音声	1/GAME21.SZ@0x239e3
 4879	未緒ちゃん?そうね、見たとおりのとってもかわいいコよ。 / 文芸部に入ってて、昔っから本を読むのがとっても好きで…。 / 私の一番のお友達。ね、未緒ちゃん? / え?ごめんなさい。よく聞こえませんでしたけれど…。	Mio-chan? Well, she's just as cute as she looks. She's in the literature club, and she's always loved reading... She's my best friend. Right, Mio-chan? Huh? I'm sorry, I didn't quite catch that...				unreferenced
 4880	レギュラ―のこと。またチャンスあるよ、絶対に。	About the starting lineup. You'll get another chance, I know it.				unreferenced
 4881	みのりちゃん!	...Minori-chan.				unreferenced
@@ -4894,7 +4894,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4893	いいでしょう?虹野先輩とおそろいなんですよ。	Jealous? It matches Nijino-senpai's.				unreferenced
 4894	それで、私、図書室で{b00d}サッカ―の上達法』という本を見つけたんです。	So... I found a book in the library called "How to Improve at Soccer."				unreferenced
 4895	気が散るじゃないの。	You're distracting me.				unreferenced
-4896	ちょっとよそよそしい感じがするけど…うん、いいよ。	... It feels a little distant. ...But okay.				unreferenced
+4896	ちょっとよそよそしい感じがするけど…うん、いいよ。	...It feels a little distant. ...But okay.				unreferenced
 4897	期待持たせるようなこと言って悪かったなあって、ずっと考えてた。	I kept thinking I shouldn't have gotten your hopes up.				unreferenced
 4898	うん、とっても!なんか、一日があっという間に過ぎちゃった気がする。	Yeah, so much. The day flew by.				unreferenced
 4899	どうしたんだよ?さっきから黙りこんでるじゃないか?	What's wrong? You haven't said a word.				unreferenced
@@ -4915,7 +4915,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4914	15回チャンスをあげるざます。	You get fifteen tries, darling.				unreferenced
 4915	まだ故障してるんじゃないかなぁ?	Isn't it still broken?				unreferenced
 4916	それでは、失礼します。	Excuse me...				unreferenced
-4917	…私ね、ホント言うと、今日ちょっと怖かったんだ。	... To be honest, I was a little scared today.				unreferenced
+4917	…私ね、ホント言うと、今日ちょっと怖かったんだ。	...To be honest, I was a little scared today.				unreferenced
 4918	お!そうきたか…え―と…。	Oh! That's your move... Let's see...				unreferenced
 4919	よ―し、わかった。明日まで待っててくれ。秘密のル―トで調べてやるよ。	Okay, got it. Wait till tomorrow. I'll check through my secret channels.				unreferenced
 4920	虹野さんは俺と話しよう?	Nijino-san, let's talk, you and me.				unreferenced
@@ -4985,7 +4985,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4984	ね?指切りしよ? / …明日もがんばって練習するって約束しよ? / …ね?	Okay? Let's pinky-swear. ...Promise you'll practice hard tomorrow too. ...Okay?				unreferenced
 4985	はい、お待ちしてます。 / 今日は誘ってくれてありがとう。とっても楽しかった。それじゃあ、私たちそろそろ帰るね。	Yes, I'll be waiting. Thanks for inviting us today. It was really fun. Well, we should be getting home.				unreferenced
 4986	もう、また見てるんですか?	Geez, you're staring again?				unreferenced
-4987	ケ―キセットと店長スペシャルですね?ごゆっくりどうぞ。	A cake set and the manager's special? Enjoy.				unreferenced
+4987	ケ―キセットと店長スペシャルですね?ごゆっくりどうぞ。	A cake set and the Manager's Special? Enjoy.				unreferenced
 4988	それじゃあ、虹野先輩、行きましょう! / え、ええ。…それじゃあ。	Well then, Nijino-senpai, let's go! Oh, okay. ...See you.				unreferenced
 4989	もう!私の初恋は、虹野先輩だって言ってるじゃないですか!	Geez! I keep telling you, my first love is Nijino-senpai!				unreferenced
 4990	あ、でも初恋じゃないけど、いいなって思う人はけっこういましたよ? / 中学の時の美術の石田先生とか、大学にいってる従兄の佐伯さんとか…。	Oh, but even if they weren't my first love, there were lots of people I liked. Like Mr. Ishida, my art teacher in middle school, or my cousin Saeki-san who's in college...				unreferenced
@@ -5131,7 +5131,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 5130	電話番号は…。	Her number is...				unreferenced
 5131	私も、おこづかいから少し募金しようと思ってるの。	I'm thinking of donating a little from my allowance too.				unreferenced
 5132	ジェットコ―スタ―ですか…。	A roller coaster...				unreferenced
-5133	プリントの時のことね?そうだね。昔は、ほとんどかわらなかったのに。	You mean when we took the print? Right. We used to be almost the same.				unreferenced
+5133	プリントの時のことね?そうだね。昔は、ほとんどかわらなかったのに。	You mean when we took those sticker photos? Right. We used to be almost the same.				unreferenced
 5134	だれなんだ、あの子?	Who's that girl?				unreferenced
 5135	…未緒ちゃんのこと、気に入った?	...Do you like Mio-chan?				unreferenced
 5136	毎日走ってるようですね。	He seems to run every day.				unreferenced
