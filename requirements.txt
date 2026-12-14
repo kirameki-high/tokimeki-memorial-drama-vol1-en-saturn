@@ -1,0 +1,5 @@
+# Python packages the patcher uses (Python 3.10 or newer).
+# Install with:  python -m pip install -r requirements.txt   (on Windows: py -m pip install -r requirements.txt)
+
+numpy>=1.24      # graphics and proofreading-page images
+pillow>=10.0     # drawing the English graphics
