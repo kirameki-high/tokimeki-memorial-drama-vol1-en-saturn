@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tm, avi
 from cardlib import c3, pack, dil, inpaint, plates
 from PIL import Image, ImageDraw, ImageFont
-FD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fonts') + os.sep   # tools/fonts
+FD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fonts') + os.sep
 SANS_M, SANS_B = FD + 'Inter-Medium.otf', FD + 'Inter-SemiBold.otf'
 ITAL = FD + 'Z003-MediumItalic.otf'
 SERIF = FD + 'P052-Roman.otf'

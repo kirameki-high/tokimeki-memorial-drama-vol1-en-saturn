@@ -159,14 +159,13 @@ def build(orig, out, tl=None, log=print):
     log('  longer player names: patched')
 
     # English text in the opening (MV000001) and ending (MV000002) movies: re-encoded TrueMotion 1 frames
-    # (needs a C compiler for tools/movie/tm1.c; without one the movies keep their Japanese text)
     if disc == '1':
         try:
             import movie_text
             log('  movies with English text: %s' % movie_text.apply(out, read_file(orig, 'NAUTS/MOVIE/MV000001.MOV'),
                                                                       read_file(orig, 'NAUTS/MOVIE/MV000002.MOV'), log))
         except Exception as e:
-            log('  movies left in Japanese (%s: %s); the rest of the disc is English' % (type(e).__name__, e))
+            log('  movies left in Japanese (%s)' % e)
     return disc
 
 
