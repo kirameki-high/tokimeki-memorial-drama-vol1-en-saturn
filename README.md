@@ -87,7 +87,6 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
 - Two voice clips (0x19677, 0x1c242) are damaged on the original disc, so their subtitles stay in Japanese.
 - Choosing a nickname for Saki or Mio doesn't change what the English text calls them.
 - With long player names, the pencil marker overlaps the last letters of the name.
-- Still in Japanese: the title and menu graphics, the staff roll and other image text.
 - The English in the ending movie was checked frame by frame outside the game, not yet in the emulator.
 
 ## Helping improve the translation
