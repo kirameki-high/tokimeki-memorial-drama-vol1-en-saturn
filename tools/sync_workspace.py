@@ -10,7 +10,7 @@ layout and prints what changed. Review with `git diff`, then commit.
     names.tsv
     glyph_table.tsv (kanji 169+)    tools/glyph_table.tsv (rows updated by glyph number; kana rows kept)
     tools/*.py                      tools/
-    tools/names/*, tools/movie/*    tools/names/, tools/movie/   (no caches or built libraries;
+    tools/names/, movie/, fonts/    the same folders   (no caches or built libraries;
                                     the repository's own tools/names/README.md is kept)
     notes/*.md                      docs/notes/
 
@@ -41,7 +41,7 @@ def pairs(ws):
     for f in sorted(glob.glob(os.path.join(ws, 'tools', '*.py'))):
         if os.path.basename(f) not in WS_ONLY:
             yield f, os.path.join('tools', os.path.basename(f))
-    for sub in ('names', 'movie'):
+    for sub in ('names', 'movie', 'fonts'):
         for f in sorted(glob.glob(os.path.join(ws, 'tools', sub, '*'))):
             if os.path.isfile(f) and not f.endswith(SKIP_EXT):
                 yield f, os.path.join('tools', sub, os.path.basename(f))

@@ -95,13 +95,13 @@ def process(src, cards, preview=None):
             alphas[i] = float(np.clip(num / den, 0, 1)) if den > 1e-6 else 0.0
             bgs[i] = (f, bg)
         ks = sorted(alphas); a_arr = np.array([alphas[k] for k in ks])
-        sm = np.array([np.median(a_arr[max(0, j - 2):j + 3]) for j in range(len(a_arr))])
+        sm = np.maximum(a_arr, [np.median(a_arr[max(0, j - 2):j + 3]) for j in range(len(a_arr))])
         top = np.percentile(sm, 90)
         if top > 0.5: sm = np.clip(sm / top, 0, 1)
         for j, i in enumerate(ks):
             a = sm[j]; f, bg = bgs[i]
             clean = bg
-            if a < 0.04:
+            if a < 0.02:
                 continue
             ae = (a * E)[..., None]
             if c.get('shadow'):

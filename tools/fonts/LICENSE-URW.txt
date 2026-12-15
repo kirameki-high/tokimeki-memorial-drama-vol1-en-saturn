@@ -1,4 +1,4 @@
-Z003-MediumItalic.otf, P052-Roman.otf (URW base35 fonts, https://github.com/ArtifexSoftware/urw-base35-fonts)
+Z003-MediumItalic.otf, P052-Roman.otf, NimbusSansNarrow-Bold.otf (URW base35 fonts, https://github.com/ArtifexSoftware/urw-base35-fonts)
 Copyright 2015 URW Software; 2013, 2014 (URW)++ Design & Development
 
 The font and related files in this directory are distributed under the

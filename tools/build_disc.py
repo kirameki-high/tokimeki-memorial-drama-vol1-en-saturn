@@ -10,7 +10,8 @@ Steps (see docs/game-internals.md):
   2. Name tabs: NAMEIDn.DAT / CHNGIDn.DAT redrawn from translations/names.tsv.
   3. Voiced lines: the subtitles inside PN_VOXn.PAC clips (translations/voice.tsv, matched by the clip's text).
   4. Proofreading minigame: the article pages in DATA.DPK redrawn from translations/articles.py.
-  5. Graphics: credits, title subtitle, cast cards, name-entry tabs, marathon HUD (tools/gfx_en.py).
+  5. Graphics: credits, title subtitle, cast cards, name-entry tabs, marathon HUD (tools/gfx_en.py),
+     and the date cards at the start of scenes (tools/datecards.py).
 """
 import argparse, collections, os, re, shutil, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -151,6 +152,8 @@ def build(orig, out, tl=None, log=print):
     # Vol. 1 has no proofreading articles
     import gfx1
     log('  graphics/menu files: %d' % gfx1.apply(out, read_file))
+    import datecards
+    log('  date cards in English: %d' % datecards.apply(out, read_file))
 
     # player names up to 8 Latin letters (name entry SUBS1/SUBS1S + dialogue DISPLAY, in PROG.DPK)
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'names'))

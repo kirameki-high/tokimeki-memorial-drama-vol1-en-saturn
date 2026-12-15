@@ -70,3 +70,17 @@ Ending (MV000002.MOV): 完 at 0:11–0:13.5, lower left -> "The End".
 - Checked: ffmpeg decodes both cleanly; the opening plays in Yabause with the English credits and the game continues.
   The ending was not reached in the emulator (it needs a full playthrough), only checked with ffmpeg.
 - Song title rendered as "So Glad I Met You" (出会えて良かった); the title as "Nijiiro no Seishun". Easy to change in CARDS.
+
+## Beta 8 (2026-12-15): date cards in English
+- The date card at the start of a scene ("4月18日（金） / 放課後") is not drawn from a font: each scene XDT in DATA.DPK
+  carries it as a small pre-drawn picture chunk (86-88 x 29-31, at 3-4,4), backdrop included. Found by watching
+  VDP1 VRAM writes: DISPLAY.BIN's XDT picture decoder (0x0604A7A0, same codec as tools/xdtimg.py) writes it.
+- tools/datecards.py: 40 cards in 10 files (S0103 S010E S0129 S012A S0132 S0140 S0162 S0181 S0193 S0213).
+  Japanese painted out (neighbour fill), English drawn in Nimbus Sans Narrow Bold ("Fri, Apr 18" / "After School").
+  Places: 放課後 After School, 昼休み Lunch Break, 自宅 Home, 駅前 Station, 遊園地 Amusement Park,
+  スポーツセンター Sports Center, 対校試合 School Match; 同じ日の = "Same Day". Weekdays computed for 1997.
+- S0140 needs slightly coarser colours inside the card to fit its DPK slot (automatic fallback).
+- build_disc.py runs it after gfx1. Checked in Yabause: the first scene shows "Fri, Apr 18 / After School".
+- movies.py alpha fix (max with median, skip < 0.02) is in; the remaining differences on the darkest fade frames are
+  at most 3/31 levels.
+- Beta 8 Track 1 MD5 47285f3fc8e68c6f8d86b740d82dec11; xdelta MD5 3e56421feba9b3b8c546de512de24d00.
