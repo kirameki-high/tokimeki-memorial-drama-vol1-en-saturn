@@ -15,3 +15,5 @@ __pycache__/
 # xdelta patches for releases (tools/make_xdelta.py) - upload them, don't commit them
 patches/
 *.xdelta
+# Built by tools/movie/tm.py from tm1.c
+tools/movie/libtm1.*

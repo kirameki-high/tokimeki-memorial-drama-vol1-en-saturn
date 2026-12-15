@@ -10,7 +10,8 @@ layout and prints what changed. Review with `git diff`, then commit.
     names.tsv
     glyph_table.tsv (kanji 169+)    tools/glyph_table.tsv (rows updated by glyph number; kana rows kept)
     tools/*.py                      tools/
-    tools/names/* (no caches)       tools/names/   (the repository's own README.md is kept)
+    tools/names/*, tools/movie/*    tools/names/, tools/movie/   (no caches or built libraries;
+                                    the repository's own tools/names/README.md is kept)
     notes/*.md                      docs/notes/
 
 In tools, lines that write debug files to /tmp are dropped. Never copied: disc images, patch/ (xdelta files go to GitHub releases), *.secpatch, tl/ and vtl/
@@ -25,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WS_ONLY = {'vmerge.py'}
 KEEP = {os.path.join('tools', 'names', 'README.md')}
 TMP_WRITE = re.compile(rb"open\(\s*['\"]/tmp/")
-SKIP_EXT = ('.pyc', '.o', '.elf', '.iso', '.cue', '.img', '.chd', '.xdelta', '.secpatch')
+SKIP_EXT = ('.pyc', '.o', '.elf', '.so', '.dylib', '.dll', '.iso', '.cue', '.img', '.chd', '.xdelta', '.secpatch')
 
 
 def newest(ws, name):
@@ -40,9 +41,10 @@ def pairs(ws):
     for f in sorted(glob.glob(os.path.join(ws, 'tools', '*.py'))):
         if os.path.basename(f) not in WS_ONLY:
             yield f, os.path.join('tools', os.path.basename(f))
-    for f in sorted(glob.glob(os.path.join(ws, 'tools', 'names', '*'))):
-        if os.path.isfile(f) and not f.endswith(SKIP_EXT):
-            yield f, os.path.join('tools', 'names', os.path.basename(f))
+    for sub in ('names', 'movie'):
+        for f in sorted(glob.glob(os.path.join(ws, 'tools', sub, '*'))):
+            if os.path.isfile(f) and not f.endswith(SKIP_EXT):
+                yield f, os.path.join('tools', sub, os.path.basename(f))
     for f in sorted(glob.glob(os.path.join(ws, 'notes', '*.md'))):
         yield f, os.path.join('docs', 'notes', os.path.basename(f))
 

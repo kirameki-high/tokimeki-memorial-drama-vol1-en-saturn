@@ -3,10 +3,10 @@
 Patches the Japanese Sega Saturn version of *Tokimeki Memorial Drama Series Vol. 1: Nijiiro no Seishun*
 (ときめきメモリアル ドラマシリーズ Vol.1 虹色の青春, Konami, 1997, one disc) into English. The game's own
 engine draws the English: the patch rewrites every scene's text, the subtitles of the voiced lines and the
-speaker name tabs, adds Latin letters to name entry, and allows player names of up to 8 letters.
+speaker name tabs, puts English text into the opening and ending movies, adds Latin letters to name entry, and allows player names of up to 8 letters.
 
-**Beta 6.** The whole script is translated (13,407 unique lines), the voiced lines included, and has had a
-proofreading pass, but the game hasn't been played through from start to finish yet: see [Known issues](#known-issues).
+**Beta 7.** The whole script is translated (13,407 unique lines), the voiced lines included, and has had a
+proofreading pass; the opening and ending movies have English text. But the game hasn't been played through from start to finish yet: see [Known issues](#known-issues).
 The translation is made with Claude (Anthropic), scene by scene, following the glossary and style guide of
 the [Vol. 3 patch](https://github.com/kirameki-high/tokimeki-memorial-drama-vol3-en), and edited by Craig.
 The tools are the Vol. 3 tools, adapted to Vol. 1, written with Claude.
@@ -31,11 +31,11 @@ and Track 2 (audio) as separate `.bin` files. Only Track 1 changes:
 |---|---|---|
 | T-9522G | 662,384,352 | `3972d2df8377f99ecddcfb5f9c4f994a` |
 
-The beta 6 patch turns it into a Track 1 with MD5 `de327c14e52740ccfd611b28b8823b16`.
+The beta 7 patch turns it into a Track 1 with MD5 `3662708fc876f1b75c0448717a63b318`.
 
 ## Quick install: xdelta patch
 
-1. **Download the patch** (`Nijiiro_no_Seishun_EN_beta6.xdelta`) from the
+1. **Download the patch** (`Nijiiro_no_Seishun_EN_beta7.xdelta`) from the
    [Releases](https://github.com/kirameki-high/tokimeki-memorial-drama-vol1-en-saturn/releases) page.
 2. **Check your disc:** the MD5 of `(Track 1).bin` must match the table above. If it doesn't, use the Python
    patcher below instead.
@@ -57,6 +57,9 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
 2. **Download this project** (**Code → Download ZIP**, or `git clone`) and open a terminal in its folder.
 3. **Install the packages the patcher uses** (once): `python -m pip install -r requirements.txt`
    (on Windows you can use `py` wherever this README says `python`; on macOS and Linux, `python3`).
+   The English movie text also needs a C compiler on the PATH as `gcc` (on macOS, the Xcode command line
+   tools; on Linux, `gcc`). Without one the patcher still works and leaves the movies in Japanese. The movie
+   step takes several minutes the first time and is cached afterwards.
 4. **Run the patcher** on the folder that holds your disc, or on its `.cue`:
 
    ```bash
@@ -84,8 +87,8 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
 - Two voice clips (0x19677, 0x1c242) are damaged on the original disc, so their subtitles stay in Japanese.
 - Choosing a nickname for Saki or Mio doesn't change what the English text calls them.
 - With long player names, the pencil marker overlaps the last letters of the name.
-- Still in Japanese: the subtitles and credits in the movies (see [docs/notes/movies.md](docs/notes/movies.md)),
-  the title and menu graphics, the date card, the staff roll and other image text.
+- Still in Japanese: the title and menu graphics, the date card, the staff roll and other image text.
+- The English in the ending movie was checked frame by frame outside the game, not yet in the emulator.
 
 ## Helping improve the translation
 
@@ -122,5 +125,9 @@ It never copies disc images, xdelta or `.secpatch` files, or the working chunks 
 
 - **Project lead, translation direction and editing:** Craig
 - **Translation and tools:** Claude (Anthropic)
-- **Fonts:** Liberation (Red Hat, SIL OFL 1.1), DejaVu, X11 misc-fixed 6x13 (public domain)
+- **Fonts:** Liberation (Red Hat, SIL OFL 1.1), DejaVu, X11 misc-fixed 6x13 (public domain); for the movie
+  text, Inter (SIL OFL 1.1) and URW base35 Z003 and P052 (AGPL-3.0 with font exception). The licences are in
+  `tools/fonts/`.
+- **TrueMotion 1 tables:** `tools/movie/truemotion1data.h` is from [FFmpeg](https://ffmpeg.org/)
+  (LGPL 2.1 or later; its licence header is kept in the file)
 - **Original game:** Konami

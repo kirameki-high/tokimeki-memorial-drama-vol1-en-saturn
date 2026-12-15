@@ -3,7 +3,7 @@ Notes and tools for the Nijiiro no Seishun translation.
 - `translating.md`: how to edit the translation, rebuild the disc and make a release, plus the general style rules
   (carried over from Vol. 3; see the note at its top). **Translators: start here.**
 - `notes/01-disc-analysis.md`: the Vol. 1 disc, its files, script, text encoding and font, and how it differs from Vol. 3.
-- `notes/movies.md`: the on-screen text in the opening and other movies (not translated yet).
+- `notes/movies.md`: the on-screen text in the movies and how the English versions are made.
 - `notes/longer-names.md`: research notes for the 8-letter player names (name entry and dialogue code addresses).
 
 Tools (`../tools/`, pure Python plus numpy and Pillow; shared with the Vol. 3 project, where the full engine notes live):
@@ -24,6 +24,7 @@ Tools (`../tools/`, pure Python plus numpy and Pillow; shared with the Vol. 3 pr
 | `voicemap.py`, `vox.py` | Which script lines own which voice clips; the subtitle text inside `PN_VOX1.PAC` clips |
 | `nametabs.py` | Redraws the speaker name tabs (`NAMEID1.DAT`) |
 | `gfx1.py` | Vol. 1 graphics and menu data: Latin letters on the name-entry page |
+| `movie_text.py`, `movie/` | English text in the opening and ending movies: card layout and inpainting (`movies.py`), a TrueMotion 1 decoder/encoder (`tm1.c`, compiled on first use; `truemotion1data.h` from FFmpeg, LGPL 2.1+) |
 | `names/` | Player names up to 8 Latin letters (SH-2 patches for name entry and dialogue; see its README) |
 | `sh2dis.py` | A small SH-2 disassembler used for research |
 | `gfx_en.py`, `xdtimg.py`, `articles.py`, `draw_articles.py`, `articles_dpk.py` | Vol. 3 graphics and proofreading-minigame tools, kept for reference; the Vol. 1 build doesn't use them |

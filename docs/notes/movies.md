@@ -45,3 +45,28 @@ and frame counter found first. More fragile, looks worse on these credits over a
 | 1:05–1:12 | 虹色の青春 | centre, large | Nijiiro no Seishun (or an English title) |
 Nothing else: 0:26–0:27, 0:31–0:32.5, 0:37–0:38.5, 0:48–1:05 (Takami, sky, the field) have no text.
 Ending (MV000002.MOV): 完 at 0:11–0:13.5, lower left -> "The End".
+
+## Proof of concept (2026-12-15): "Spring 1997" done and working in Yabause
+- Wrote a TrueMotion 1 codec (tools/movie/tm1.c): the decoder matches ffmpeg exactly on 400 frames. The encoder does
+  compression 8 (2x2 chroma, deltaset 0, vector table 1), packs codewords optimally (DP) and handles escapes and the
+  decoder's exact packed arithmetic. Keyframe quality ~40 dB at the original size.
+- poc.py: decodes frames 0..263, removes the Japanese card (alpha estimate per frame from the mask at frame 60,
+  inverse blend + inpaint), draws "Spring 1997" (URW Z003 italic) with the same fade, re-encodes frames 8..263 (NOP frames
+  kept, keyframes stay keyframes, each frame's original header kept), and rebuilds the AVI index. The stream returns to
+  the original at keyframe 264, so the rest of the movie is untouched (checked: identical after 264).
+- The new file is smaller than the original (12,533,810 vs 12,568,330 bytes), so it is written in place; no relocation.
+- Known flaw: a faint ghost of 年 and 春 during the fade-out over the bright school (frames ~140-180). Fix with a better
+  clean plate (neighbouring text-free frames) when doing the real thing.
+
+## Done in beta 7 (2026-12-15): all on-screen movie text in English
+- tools/movie/movies.py has every card (Spring 1997, 10 cast credits, theme song, title, The End): boxes, frame windows,
+  English lines and fonts (Z003 italic for Spring 1997 and The End, Inter for the credits, P052 for the title).
+- Removal: Japanese text pixels are found per card (static near-white pixels over the card's steady frames; dark for the
+  title) and inpainted; Spring 1997 uses a clean plate tracked back from frame 190 (slow zoom), which removes the ghost.
+- The fade of each card is measured per frame from the original and reused for the English (with a light dark edge).
+- Decoder now handles compression 4 and 6 too (whole-movie match with ffmpeg). Re-encoded frames use compression 8.
+- MV000001: 616 frames re-encoded, 11,744,932 bytes (smaller than the original). MV000002: 1,073,020 bytes (fits).
+  Both are written in place by tools/movie_text.py, called from build_disc.py; results cached in ~/.cache.
+- Checked: ffmpeg decodes both cleanly; the opening plays in Yabause with the English credits and the game continues.
+  The ending was not reached in the emulator (it needs a full playthrough), only checked with ffmpeg.
+- Song title rendered as "So Glad I Met You" (出会えて良かった); the title as "Nijiiro no Seishun". Easy to change in CARDS.
