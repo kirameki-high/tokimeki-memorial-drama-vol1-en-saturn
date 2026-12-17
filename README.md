@@ -31,12 +31,16 @@ and Track 2 (audio) as separate `.bin` files. Only Track 1 changes:
 |---|---|---|
 | T-9522G | 662,384,352 | `3972d2df8377f99ecddcfb5f9c4f994a` |
 
-The beta 8 patch turns it into a Track 1 with MD5 `47285f3fc8e68c6f8d86b740d82dec11`.
+The beta 8 patch turns it into a Track 1 with MD5 `47285f3fc8e68c6f8d86b740d82dec11`. The beta 6 xdelta
+on the Releases page turns it into `de327c14e52740ccfd611b28b8823b16`.
 
 ## Quick install: xdelta patch
 
-1. **Download the patch** (`Nijiiro_no_Seishun_EN_beta8.xdelta`) from the
+1. **Download the patch** from the
    [Releases](https://github.com/kirameki-high/tokimeki-memorial-drama-vol1-en-saturn/releases) page.
+   The newest one there is **beta 6** (`Nijiiro_no_Seishun_EN_beta6.xdelta`): it has the whole translated
+   script, but the movies, the title and menu graphics and the date cards are still in Japanese. Beta 7 and
+   beta 8 aren't on Releases yet; to get beta 8, build it with the Python patcher below.
 2. **Check your disc:** the MD5 of `(Track 1).bin` must match the table above. If it doesn't, use the Python
    patcher below instead.
 3. **Apply the patch to `(Track 1).bin`** with any xdelta tool:
