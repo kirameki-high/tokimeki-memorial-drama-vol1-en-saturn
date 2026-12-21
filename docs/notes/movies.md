@@ -84,3 +84,11 @@ Ending (MV000002.MOV): 完 at 0:11–0:13.5, lower left -> "The End".
 - movies.py alpha fix (max with median, skip < 0.02) is in; the remaining differences on the darkest fade frames are
   at most 3/31 levels.
 - Beta 8 Track 1 MD5 47285f3fc8e68c6f8d86b740d82dec11; xdelta MD5 3e56421feba9b3b8c546de512de24d00.
+
+## Beta 9 (2026-12-17)
+- Name-entry tab buttons: SHOTPAC.DPK/NENTCH1S.PAC holds them uncompressed (16-colour table, 0x20 bytes LE, then 48x24 4bpp
+  pixels; 8 sprites from 0x840, 0x260 apart: かな, 漢字, カナ, 記号 each normal + selected). tools/nametabs1.py relabels them
+  ABC / Kanji / Kana / Sym (called from gfx1.apply). Found by matching VDP1 VRAM from the name screen against disc files.
+- Title screen version stamp from translations/VERSION ("English beta 9"), drawn into IMAGES.DPK/NTITLE.RGB.
+- Track 1 MD5 c77ea01ccad3fbb5d51d609a0baea5f0; xdelta MD5 8506935ec1ee6cb19ad3be3606d6729b.
+- CHD (chdman createcd, verified): b1a722e07172bac8bd605c37399bca50, 436,678,190 bytes.

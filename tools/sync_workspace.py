@@ -38,6 +38,7 @@ def newest(ws, name):
 def pairs(ws):
     for f in ('script.tsv', 'voice.tsv', 'names.tsv'):
         yield newest(ws, f), os.path.join('translations', f)
+    yield os.path.join(ws, 'translations', 'VERSION'), os.path.join('translations', 'VERSION')
     for f in sorted(glob.glob(os.path.join(ws, 'tools', '*.py'))):
         if os.path.basename(f) not in WS_ONLY:
             yield f, os.path.join('tools', os.path.basename(f))

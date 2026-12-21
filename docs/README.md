@@ -23,7 +23,7 @@ Tools (`../tools/`, pure Python plus numpy and Pillow; shared with the Vol. 3 pr
 | `reinsert.py`, `wrap.py` | Rebuild a script file with English lines: repointing, packing, word wrap and pages |
 | `voicemap.py`, `vox.py` | Which script lines own which voice clips; the subtitle text inside `PN_VOX1.PAC` clips |
 | `nametabs.py` | Redraws the speaker name tabs (`NAMEID1.DAT`) |
-| `gfx1.py` | Vol. 1 graphics and menu data: Latin letters on the name-entry page |
+| `gfx1.py`, `nametabs1.py` | Vol. 1 graphics and menu data: Latin letters on the name-entry page, the English name-entry tab buttons, and the version stamp on the title screen (from `translations/VERSION`) |
 | `movie_text.py`, `movie/` | English text in the opening and ending movies: card layout and inpainting (`movies.py`), a TrueMotion 1 decoder/encoder (`tm1.c`, compiled on first use; `truemotion1data.h` from FFmpeg, LGPL 2.1+) |
 | `datecards.py` | The 40 scene date cards drawn in English |
 | `names/` | Player names up to 8 Latin letters (SH-2 patches for name entry and dialogue; see its README) |

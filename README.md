@@ -5,8 +5,8 @@ Patches the Japanese Sega Saturn version of *Tokimeki Memorial Drama Series Vol.
 engine draws the English: the patch rewrites every scene's text, the subtitles of the voiced lines and the
 speaker name tabs, puts English text into the opening and ending movies and the date cards, adds Latin letters to name entry, and allows player names of up to 8 letters.
 
-**Beta 8.** The whole script is translated (13,407 unique lines), the voiced lines included, and has had a
-proofreading pass; the opening and ending movies and the scene date cards are in English. But the game hasn't been played through from start to finish yet: see [Known issues](#known-issues).
+**Beta 9.** The whole script is translated (13,407 unique lines), the voiced lines included, and has had a
+proofreading pass; the opening and ending movies the scene date cards and the name-entry tabs are in English. But the game hasn't been played through from start to finish yet: see [Known issues](#known-issues).
 The translation is made with Claude (Anthropic), scene by scene, following the glossary and style guide of
 the [Vol. 3 patch](https://github.com/kirameki-high/tokimeki-memorial-drama-vol3-en), and edited by Craig.
 The tools are the Vol. 3 tools, adapted to Vol. 1, written with Claude.
@@ -31,11 +31,11 @@ and Track 2 (audio) as separate `.bin` files. Only Track 1 changes:
 |---|---|---|
 | T-9522G | 662,384,352 | `3972d2df8377f99ecddcfb5f9c4f994a` |
 
-The beta 8 patch turns it into a Track 1 with MD5 `47285f3fc8e68c6f8d86b740d82dec11`.
+The beta 9 patch turns it into a Track 1 with MD5 `c77ea01ccad3fbb5d51d609a0baea5f0`.
 
 ## Quick install: xdelta patch
 
-1. **Download the patch** (`Nijiiro_no_Seishun_EN_beta8.xdelta`) from the
+1. **Download the patch** (`Nijiiro_no_Seishun_EN_beta9.xdelta`) from the
    [Releases](https://github.com/kirameki-high/tokimeki-memorial-drama-vol1-en-saturn/releases) page.
 2. **Check your disc:** the MD5 of `(Track 1).bin` must match the table above. If it doesn't, use the Python
    patcher below instead.
@@ -79,7 +79,8 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
 
 - Load the English `.cue` in your emulator (Mednafen/Beetle Saturn, Kronos, Yaba Sanshiro, SSF…) or copy
   the disc to an optical drive emulator.
-- **Name entry:** the Latin letters are on the かな page (up to 8 letters for each name).
+- **Name entry:** the Latin letters are on the **Kana** tab (up to 8 letters for each name).
+- The title screen shows the patch version ("English beta 9") in the corner.
 
 ## Known issues
 
