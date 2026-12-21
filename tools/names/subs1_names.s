@@ -15,6 +15,7 @@
         .set RENDER,   0x06037e28       ! (r4 textobj, r5 SJIS string) -> field sprite in VDP1 VRAM
         .set SOUND,    0x0603de58
         .set CONFIRM,  0x0603e678
+        .set COUNT,    0x0603e414       ! (r4 SJIS field) -> number of characters
         .set MAGIC,    0xA54E4D21
         .set MAXLEN,   8
 
@@ -484,19 +485,33 @@ draw_field:
         mov     #0,r0
 
 ! ================================================================ confirm
-! replaces CONFIRM (r4 surname SJIS, r5 given SJIS): the game's work, then the ASCII blocks and the speaker tab.
-! CONFIRM returns -2 / -1 for an empty surname / given name (the caller then picks a random one); kept.
+! replaces CONFIRM (r4 first box SJIS, r5 second box SJIS): the game's work, then the ASCII blocks and the speaker tab.
+! English name order: the first (left) box is the given name and the second the surname, so the game's
+! CONFIRM gets them swapped. Returns -2 / -1 for an empty first / second box, as the game expects (the caller
+! then fills that box with a random name; apply_names.py swaps the two random-name lists to match).
 my_confirm:
         sts.l   pr,@-r15
         mov.l   r8,@-r15
         mov.l   r9,@-r15
         mov.l   r10,@-r15
         mov.l   r11,@-r15
-        mov.l   L2_confirm,r0
+        mov     r4,r8                   ! r8 = first box (given name), r9 = second box (surname)
+        mov     r5,r9
+        mov.l   L2_count,r0
         jsr     @r0
         nop
+        tst     r0,r0
+        bt/s    9f
+        mov     #-2,r11                 ! first box empty
+        mov     r9,r4
+        mov.l   L2_confirm,r0
+        jsr     @r0
+        mov     r8,r5
         mov     r0,r11
-        cmp/pz  r0
+        cmp/eq  #-2,r0                  ! the game's "surname empty" is the second box
+        bf      8f
+        mov     #-1,r11
+8:      cmp/pz  r11
         bf      9f
         mov.l   L2_ctxp,r0              ! r9 = name struct (ctx+0x80 holds struct+16)
         mov.l   @r0,r0
@@ -504,20 +519,19 @@ my_confirm:
         add     r1,r0
         mov.l   @r0,r9
         add     #-16,r9
-        mov.l   L2_asc,r8
-        mov.w   W2_14c,r10
-        bsr     put_block
-        add     r9,r10
-        add     #12,r8
+        mov.l   L2_asc,r8               ! first box -> given-name block, second box -> surname block
         mov.w   W2_1bc,r10
         bsr     put_block
         add     r9,r10
-        mov.l   L2_asc,r8               ! the tab shows the given name, else the surname
         add     #12,r8
+        mov.w   W2_14c,r10
+        bsr     put_block
+        add     r9,r10
+        mov.l   L2_asc,r8               ! the tab shows the given name (first box), else the surname
         mov.b   @r8,r0
         tst     r0,r0
         bf      1f
-        add     #-12,r8
+        add     #12,r8
         mov.b   @r8,r0
         tst     r0,r0
         bt      9f
@@ -606,6 +620,7 @@ L2_ctxp:    .long CTXP
 L2_asc:     .long asc
 L2_render:  .long RENDER
 L2_confirm: .long CONFIRM
+L2_count:   .long COUNT
 L2_magic:   .long MAGIC
 L2_vram:    .long 0x25c75020
 L2_fbuf:    .long fbuf

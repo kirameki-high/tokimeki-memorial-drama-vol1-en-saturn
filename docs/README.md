@@ -26,6 +26,7 @@ Tools (`../tools/`, pure Python plus numpy and Pillow; shared with the Vol. 3 pr
 | `gfx1.py`, `nametabs1.py` | Vol. 1 graphics and menu data: Latin letters on the name-entry page, the English name-entry tab buttons, and the version stamp on the title screen (from `translations/VERSION`) |
 | `movie_text.py`, `movie/` | English text in the opening and ending movies: card layout and inpainting (`movies.py`), a TrueMotion 1 decoder/encoder (`tm1.c`, compiled on first use; `truemotion1data.h` from FFmpeg, LGPL 2.1+) |
 | `datecards.py` | The 40 scene date cards drawn in English |
+| `ramtext.py` | The backup-RAM messages in English (save-device menu, memory full, format, album data, Yes/No) |
 | `names/` | Player names up to 8 Latin letters (SH-2 patches for name entry and dialogue; see its README) |
 | `sh2dis.py` | A small SH-2 disassembler used for research |
 | `gfx_en.py`, `xdtimg.py`, `articles.py`, `draw_articles.py`, `articles_dpk.py` | Vol. 3 graphics and proofreading-minigame tools, kept for reference; the Vol. 1 build doesn't use them |

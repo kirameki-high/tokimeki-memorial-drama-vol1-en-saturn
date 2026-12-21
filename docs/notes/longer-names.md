@@ -51,3 +51,17 @@
 - CONFIRM returns -2/-1 for empty surname/given (the caller then picks a random name): the wrapper must keep r0.
 - wrap.NAME_PX = 64. Tested: "Takami Kimihito" typed, delete, confirm, dialogue + tab; empty names -> random Japanese name.
 - beta 3 image md5 dde8163dd72bb41dec90e1fe93e75866.
+
+## v0.9.1 (2026-12-21): English name order
+- First (left) box = given name, second = surname. my_confirm swaps the boxes before the game's CONFIRM, checks the first box itself
+  (COUNT 0x0603e414 -> -2 if empty), maps the game's -2 (its "surname" = second box) to -1, and writes asc[0] -> given block +0x1bc,
+  asc[12] -> surname block +0x14c; the tab shows the given name first.
+- The caller (0x06042d58..) fills an empty first box from the surname list (0x060410cd, 237 x 8 bytes) and an empty second box from
+  the given-name list (0x06041849, 194 x 8): apply_names.swap_random_names swaps the list contents.
+- NO! on the confirm screen goes back with both boxes kept. Tested: typed names, random names, NO!, dialogue "My name is Kimihito Takami."
+
+## Backup-RAM messages (tools/ramtext.py)
+- In ITP.BIN / OPEN.BIN / MENU.BIN (all load at 0x06053530), game text codes with raw ASCII allowed; punctuation has the 0x40 flag.
+- The game wraps at 30 characters mid-word; a 0x0a byte is a newline. The 本体RAM / カートリッジRAM pointer table follows the
+  カートリッジRAM string; "System RAM" is placed after the album message and both device tables re-pointed.
+- Yabause shows the menu with a RAM cart: add `Cartridge\Type=2` and `Cartridge\Path=...` to ~/.config/yabause/qt/yabause.ini.

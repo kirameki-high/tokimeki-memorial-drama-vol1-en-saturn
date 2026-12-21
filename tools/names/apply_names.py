@@ -1,10 +1,11 @@
 """Vol. 1 longer player names: patch DISPLAY.BIN (dialogue) and SUBS1.BIN (name entry) in NAUTS/PROG.DPK.
+The backup-RAM messages in ITP/OPEN/MENU.BIN (tools/ramtext.py) are written in the same pass.
 Port of the Vol. 3 technique (docs/longer-names.md in the Vol. 3 repo). PROG.DPK is rebuilt and moved to the
 end of the data track when it grows (relocate.py)."""
 import os, struct, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
-import dpk, relocate, build_disc
+import dpk, relocate, build_disc, ramtext
 
 BASE = 0x06035540          # Vol. 1 overlay load address
 DISP_AT, DISP_SLOT = 0x06038378, 0xb0
@@ -19,6 +20,20 @@ REDIRECT = {
 MAINS = (0x06035808, 0x0603575c)   # SUBS1's main and SUBS1S's, called directly by the main program
 TAIL = 0x06056200          # the blob is stored here, in SUBS1.BIN's zero-filled tail (BSS) ...
 TAIL_END = 0x0605e5d4      # ... which ends with the file
+
+# Random names the game offers for an empty box: 8-byte SJIS entries. The first box is filled from the
+# surname list and the second from the given-name list; in English order the first box is the given
+# name, so the lists trade places (each list keeps its slot size; the shorter list repeats to fill).
+SURNAMES, N_SUR = 0x060410cd, 237
+GIVEN, N_GIV = 0x06041849, 194
+
+def swap_random_names(d):
+    a, b = SURNAMES - BASE, GIVEN - BASE
+    sur = [bytes(d[a + 8 * i:a + 8 * i + 8]) for i in range(N_SUR)]
+    giv = [bytes(d[b + 8 * i:b + 8 * i + 8]) for i in range(N_GIV)]
+    assert d[a - 17:a - 2] == b'myoji haittenai' and d[b - 17:b - 2] == b'namae haittenai'
+    d[a:a + 8 * N_SUR] = b''.join((giv * 2)[:N_SUR])
+    d[b:b + 8 * N_GIV] = b''.join(sur[:N_GIV])
 
 def symbols():
     out = {}
@@ -47,6 +62,7 @@ def patch_subs1(d, kpr_widths):
     code[k:k + 95] = kpr_widths
     k = sym['S_src'] - sym['stub']; code[k:k + 4] = struct.pack('>I', TAIL)
     d[t:t + len(code)] = code
+    swap_random_names(d)
     return bytes(d)
 
 def rd(name): return open(os.path.join(HERE, name), 'rb').read()
@@ -66,6 +82,7 @@ def apply(img, subs1=True):
     for name, data in files:
         if name == 'DISPLAY.BIN': data = patch_display(data)
         elif name in ('SUBS1.BIN', 'SUBS1S.BIN') and subs1: data = patch_subs1(data, kpr_widths)
+        if name in ramtext.FILES: data = ramtext.patch(name, data)[0]   # backup-RAM messages (same DPK)
         out.append((name, data))
     relocate.relocate(img, 'NAUTS/PROG.DPK', dpk.write(header, out))
 
