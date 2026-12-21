@@ -51,8 +51,27 @@ def build(d):
     for k, t in enumerate(LABELS):
         a = FIRST + k * STEP
         out[a:a + W * H // 2] = pack(relabel(d, k, t))
+    no_buttons(d, out)
     assert len(out) == len(d)
     return bytes(out)
+
+# OK!/NG! confirm buttons: 40x30 4bpp sprites 8 (OK!), 9 (OK! selected), 10 (NG!), 11 (NG! selected).
+# "NG!" (Japanese for "no good") becomes "NO!": the G (rows 10-19, columns 16-25) is replaced
+# by the O of the matching OK! button (columns 7-16), which uses the same colour table.
+BTN = {8: 0x1b40, 9: 0x1db8, 10: 0x2030, 11: 0x22a8}
+BW, BH = 40, 30
+
+def _btn(d, k):
+    a = BTN[k]; raw = np.frombuffer(bytes(d[a:a + BW * BH // 2]), np.uint8).reshape(BH, BW // 2)
+    idx = np.zeros((BH, BW), np.uint8); idx[:, 0::2] = raw >> 4; idx[:, 1::2] = raw & 15
+    return idx, bytes(d[a - 0x20:a])
+
+def no_buttons(d, out):
+    for ok, ng in ((8, 10), (9, 11)):
+        i_ok, lut_ok = _btn(d, ok); i_ng, lut_ng = _btn(d, ng)
+        assert lut_ok == lut_ng
+        i_ng = i_ng.copy(); i_ng[10:20, 16:26] = i_ok[10:20, 7:17]
+        a = BTN[ng]; out[a:a + BW * BH // 2] = pack(i_ng)
 
 def preview(d, path, scale=5):
     ims = []

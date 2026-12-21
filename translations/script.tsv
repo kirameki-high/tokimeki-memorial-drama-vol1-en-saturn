@@ -11681,13 +11681,13 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11680	ただし!練習を怠けてるヤツはすぐさま補欠組に回すからそのつもりでいるように!	But! Anyone who slacks off goes straight back to the bench. Remember that!	Coach	dialogue		1	1/GAME18.SZ#428	ただし!練習を怠けてるヤツはすぐさま補欠組に回すからそのつもりで! / それでは発表を行う!	clip also speaks the next 1 line(s)
 11681	それでは発表を行う!	Here's the lineup!	Coach	dialogue		1	1/GAME18.SZ#429		spoken inside the clip of: ただし!練習を怠けてるヤツはすぐさま補欠組に回すからそのつもりでいるように!
 11682	いよいよだね。	Here it comes.	Saki	dialogue		1	1/GAME18.SZ#430	いよいよだね。	
-11683	ライトハ―フ2年井上!（はい!）	Right half: Inoue, second year! (Yes!)	Coach	dialogue		1	1/GAME18.SZ#431	ライトハ―フ、2年井上! / はい! / レフトハ―フ、2年小井土! / はい! / バックス、2年山口! / はい! / 同じく、2年油井! / はい! / あと1名…。	clip also speaks the next 4 line(s)
-11684	レフトハ―フ2年小井土!（はい!）	Left half: Koido, second year! (Yes!)	Coach	dialogue		1	1/GAME18.SZ#432		spoken inside the clip of: ライトハ―フ2年井上!（はい!）
-11685	バックス2年山口!（はい!）	Back: Yamaguchi, second year! (Yes!)	Coach	dialogue		1	1/GAME18.SZ#433		spoken inside the clip of: ライトハ―フ2年井上!（はい!）
-11686	同じく2年油井!（はい!）	Also back: Yui, second year! (Yes!)	Coach	dialogue		1	1/GAME18.SZ#434		spoken inside the clip of: ライトハ―フ2年井上!（はい!）
+11683	ライトハ―フ2年井上!（はい!）	Right half: second-year Inoue! "Here!"	Coach	dialogue		1	1/GAME18.SZ#431	ライトハ―フ、2年井上! / はい! / レフトハ―フ、2年小井土! / はい! / バックス、2年山口! / はい! / 同じく、2年油井! / はい! / あと1名…。	clip also speaks the next 4 line(s)
+11684	レフトハ―フ2年小井土!（はい!）	Left half: second-year Koido! "Here!"	Coach	dialogue		1	1/GAME18.SZ#432		spoken inside the clip of: ライトハ―フ2年井上!（はい!）
+11685	バックス2年山口!（はい!）	Back: second-year Yamaguchi! "Here!"	Coach	dialogue		1	1/GAME18.SZ#433		spoken inside the clip of: ライトハ―フ2年井上!（はい!）
+11686	同じく2年油井!（はい!）	Also back: second-year Yui! "Here!"	Coach	dialogue		1	1/GAME18.SZ#434		spoken inside the clip of: ライトハ―フ2年井上!（はい!）
 11687	あと1名…。	And one more...	Coach	dialogue		1	1/GAME18.SZ#435		spoken inside the clip of: ライトハ―フ2年井上!（はい!）
 11688	（…後はセンタ―フォワ―ドだけだ）	(...Only center forward left.)	You	dialogue		1	1/GAME18.SZ#436		
-11689	センタ―フォワ―ド、1年沢渡!（…。はい!）	Center forward: Sawatari, first year! (... Yes!)	Coach	dialogue		1	1/GAME18.SZ#437	センタ―フォワ―ド…。 / 1年沢渡! / はい! / やった―! / 以上だ。	clip also speaks the next 1 line(s)
+11689	センタ―フォワ―ド、1年沢渡!（…。はい!）	Center forward: first-year Sawatari! "...H-here!"	Coach	dialogue		1	1/GAME18.SZ#437	センタ―フォワ―ド…。 / 1年沢渡! / はい! / やった―! / 以上だ。	clip also speaks the next 1 line(s)
 11690	以上だ。	That's all.	Coach	dialogue		1	1/GAME18.SZ#438		spoken inside the clip of: センタ―フォワ―ド、1年沢渡!（…。はい!）
 11691	おいおい、1年の沢渡ってまだ入ったばっかのヤツじゃねえか?	Whoa, Sawatari? Isn't he a first-year who just joined?	Member	dialogue		1	1/GAME18.SZ#439	おいおい、沢渡の奴、1年でレギュラ―かよ?	
 11692	イヤんなるよなぁ。	Man, that stinks.	Member	dialogue		1	1/GAME18.SZ#440	才能の差か…イヤんなるよなぁ…。	

@@ -5,7 +5,7 @@ Patches the Japanese Sega Saturn version of *Tokimeki Memorial Drama Series Vol.
 engine draws the English: the patch rewrites every scene's text, the subtitles of the voiced lines and the
 speaker name tabs, puts English text into the opening and ending movies and the date cards, adds Latin letters to name entry, and allows player names of up to 8 letters.
 
-**Beta 9.** The whole script is translated (13,407 unique lines), the voiced lines included, and has had a
+**Version 0.9 (beta).** The whole script is translated (13,407 unique lines), the voiced lines included, and has had a
 proofreading pass; the opening and ending movies the scene date cards and the name-entry tabs are in English. But the game hasn't been played through from start to finish yet: see [Known issues](#known-issues).
 The translation is made with Claude (Anthropic), scene by scene, following the glossary and style guide of
 the [Vol. 3 patch](https://github.com/kirameki-high/tokimeki-memorial-drama-vol3-en), and edited by Craig.
@@ -31,11 +31,11 @@ and Track 2 (audio) as separate `.bin` files. Only Track 1 changes:
 |---|---|---|
 | T-9522G | 662,384,352 | `3972d2df8377f99ecddcfb5f9c4f994a` |
 
-The beta 9 patch turns it into a Track 1 with MD5 `c77ea01ccad3fbb5d51d609a0baea5f0`.
+The v0.9 patch turns it into a Track 1 with MD5 `39c602aa44c81ce758767595d303f3a9` (CRC32 `9A2F08D8`).
 
 ## Quick install: xdelta patch
 
-1. **Download the patch** (`Nijiiro_no_Seishun_EN_beta9.xdelta`) from the
+1. **Download the patch** (`Nijiiro_no_Seishun_EN_v0.9.xdelta`) from the
    [Releases](https://github.com/kirameki-high/tokimeki-memorial-drama-vol1-en-saturn/releases) page.
 2. **Check your disc:** the MD5 of `(Track 1).bin` must match the table above. If it doesn't, use the Python
    patcher below instead.
@@ -80,10 +80,12 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
 - Load the English `.cue` in your emulator (Mednafen/Beetle Saturn, Kronos, Yaba Sanshiro, SSF…) or copy
   the disc to an optical drive emulator.
 - **Name entry:** the Latin letters are on the **Kana** tab (up to 8 letters for each name).
-- The title screen shows the patch version ("English beta 9") in the corner.
+- The title screen shows the patch version ("English v0.9") in the corner.
 
 ## Known issues
 
+- The save-device (RAM) menu at startup is still in Japanese.
+- Name entry asks for the surname first, as in the Japanese game.
 - **Not played through yet.** Line wrapping and text box fit have been checked in the opening scenes only.
 - Two voice clips (0x19677, 0x1c242) are damaged on the original disc, so their subtitles stay in Japanese.
 - Choosing a nickname for Saki or Mio doesn't change what the English text calls them.

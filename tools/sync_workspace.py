@@ -6,7 +6,7 @@ The workspace keeps the translation and the tools in a flat layout; this copies 
 layout and prints what changed. Review with `git diff`, then commit.
 
     workspace                       repository
-    script.tsv, voice.tsv,          translations/   (or tl/<name> when that copy is newer)
+    script.tsv, voice.tsv,          translations/   (or tl/ or translations/, whichever copy is newest)
     names.tsv
     glyph_table.tsv (kanji 169+)    tools/glyph_table.tsv (rows updated by glyph number; kana rows kept)
     tools/*.py                      tools/
@@ -30,8 +30,9 @@ SKIP_EXT = ('.pyc', '.o', '.elf', '.so', '.dylib', '.dll', '.iso', '.cue', '.img
 
 
 def newest(ws, name):
-    """The workspace sheet: NAME, or tl/NAME when the merged sheet was saved there more recently."""
-    c = [p for p in (os.path.join(ws, name), os.path.join(ws, 'tl', name)) if os.path.exists(p)]
+    """The workspace sheet: the newest of NAME, tl/NAME and translations/NAME."""
+    c = [p for p in (os.path.join(ws, name), os.path.join(ws, 'tl', name), os.path.join(ws, 'translations', name))
+         if os.path.exists(p)]
     return max(c, key=os.path.getmtime) if c else os.path.join(ws, name)
 
 
