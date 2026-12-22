@@ -16,6 +16,7 @@ REDIRECT = {
     0x06037e28: ('my_render', [0x0603e7d8, 0x0603e8cc, 0x0603e91c]),   # drawing a name box
     0x0603de58: ('my_del', [0x06040824]),                              # B button (delete)
     0x0603e678: ('my_confirm', [0x06042e64]),                          # names confirmed
+    0x0603d4d0: ('my_pencil', [0x06040cec]),                           # after the pencil sprites are placed
 }
 MAINS = (0x06035808, 0x0603575c)   # SUBS1's main and SUBS1S's, called directly by the main program
 TAIL = 0x06056200          # the blob is stored here, in SUBS1.BIN's zero-filled tail (BSS) ...
@@ -67,10 +68,27 @@ def patch_subs1(d, kpr_widths):
 
 def rd(name): return open(os.path.join(HERE, name), 'rb').read()
 
+# What the hero calls Saki (#虹野さん# in the script): DISPLAY's variable 0 picks one of four strings
+# (虹野 / 虹野さん / 沙希 / 沙希ちゃん) by the nickname chosen in the game. Plain ASCII works there as it
+# does for the player names, so the four pointers are pointed at English copies placed in the spare
+# bytes after our DISPLAY routine.
+NICK_TABLE = 0x0604b480
+NICKNAMES = ['Nijino', 'Nijino-san', 'Saki', 'Saki-chan']
+
 def patch_display(d):
     d = bytearray(d); p = rd('disp_names.bin'); o = DISP_AT - BASE
     assert len(p) <= DISP_SLOT and d[o:o + 2] == b'\x2f\xe6' and d[o + 6:o + 10] == bytes.fromhex('d025400b'), 'unexpected DISPLAY.BIN'
     d[o:o + len(p)] = p
+    a = o + len(p)
+    t = NICK_TABLE - BASE
+    olds = [struct.unpack('>I', d[t + 4 * i:t + 4 * i + 4])[0] for i in range(4)]
+    assert olds == [0x060382ed, 0x060382e4, 0x060382df, 0x060382d4], [hex(x) for x in olds]
+    for i, name in enumerate(NICKNAMES):
+        b = name.encode() + b'\0'
+        assert a + len(b) <= o + DISP_SLOT, 'nicknames do not fit'
+        d[a:a + len(b)] = b
+        d[t + 4 * i:t + 4 * i + 4] = struct.pack('>I', BASE + a)
+        a += len(b)
     return bytes(d)
 
 def apply(img, subs1=True):

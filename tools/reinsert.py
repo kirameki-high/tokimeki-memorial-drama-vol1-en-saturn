@@ -35,9 +35,9 @@ def encode_en(text, do_wrap=True):
     Lines are wrapped with '|' unless they already contain one."""
     import jpenc
     for k, v in ALIASES.items(): text = text.replace(k, v)
-    # Nickname slots (what the hero calls Saki / Mio) hold Japanese text in the game, so the English
-    # script spells out the default nickname instead (the in-game nickname choice no longer changes it).
-    for k, v in VOICE_LITERAL.items(): text = text.replace(k, v)
+    # #虹野さん# (what the hero calls Saki) stays a variable: names/apply_names.py gives the game English
+    # nicknames, so the in-game choice works. #如月さん# has no variable in the game: spelled out.
+    text = text.replace('#如月さん#', VOICE_LITERAL['#如月さん#'])
     vars_ = VAR.findall(text)
     t = VAR.sub('\x01', text)
     t = re.sub(r'\{([0-9a-fA-F]{2})\}', lambda m: chr(0xe000 + int(m.group(1), 16)), t)   # raw control bytes, e.g. {f7}

@@ -1,10 +1,11 @@
 0023c054 T F_main
 0023c058 T F_save
 0023c024 t S_src
-0023fdc4 T blob_end
-0023c73c T kprw
-0023c372 T my_confirm
+0023fe30 T blob_end
+0023c7a8 T kprw
+0023c3de T my_confirm
 0023c148 T my_del
-0023c2dc T my_render
+0023c1cc T my_pencil
+0023c348 T my_render
 0023c064 T my_textset
 0023c000 T stub

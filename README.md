@@ -5,7 +5,7 @@ Patches the Japanese Sega Saturn version of *Tokimeki Memorial Drama Series Vol.
 engine draws the English: the patch rewrites every scene's text, the subtitles of the voiced lines and the
 speaker name tabs, puts English text into the opening and ending movies and the date cards, adds Latin letters to name entry, and allows player names of up to 8 letters.
 
-**Version 0.9.1 (beta).** The whole script is translated (13,407 unique lines), the voiced lines included, and has had a
+**Version 0.9.2 (beta).** The whole script is translated (13,407 unique lines), the voiced lines included, and has had a
 proofreading pass; the opening and ending movies the scene date cards and the name-entry tabs are in English. But the game hasn't been played through from start to finish yet: see [Known issues](#known-issues).
 The translation is made with Claude (Anthropic), scene by scene, following the glossary and style guide of
 the [Vol. 3 patch](https://github.com/kirameki-high/tokimeki-memorial-drama-vol3-en), and edited by Craig.
@@ -31,11 +31,12 @@ and Track 2 (audio) as separate `.bin` files. Only Track 1 changes:
 |---|---|---|
 | T-9522G | 662,384,352 | `3972d2df8377f99ecddcfb5f9c4f994a` |
 
-The v0.9.1 patch turns it into a Track 1 with MD5 `c0024863d0a8c3d9a0958029a4ed8156` (CRC32 `274EEB2B`).
+The v0.9.2 patch turns it into a Track 1 of 665,623,056 bytes with MD5 `c5047f48ff2ac3df16002fac443ad4d7`
+(CRC32 `358A8FF5`).
 
 ## Quick install: xdelta patch
 
-1. **Download the patch** (`Nijiiro_no_Seishun_EN_v0.9.1.xdelta`) from the
+1. **Download the patch** (`Nijiiro_no_Seishun_EN_v0.9.2.xdelta`) from the
    [Releases](https://github.com/kirameki-high/tokimeki-memorial-drama-vol1-en-saturn/releases) page.
 2. **Check your disc:** the MD5 of `(Track 1).bin` must match the table above. If it doesn't, use the Python
    patcher below instead.
@@ -81,15 +82,13 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
   the disc to an optical drive emulator.
 - **Name entry:** the Latin letters are on the **Kana** tab. Enter the first name, then the last name (up to 8
   letters each).
-- The title screen shows the patch version ("English v0.9.1") in the corner.
+- The nickname you choose for Saki (Nijino-san, Nijino, Saki-chan, Saki) is used in the English text. Mio has no
+  nickname choice in this game, so she is always "Kisaragi-san".
+- The title screen shows the patch version ("English v0.9.2") in the corner.
 
 ## Known issues
 
 - **Not played through yet.** Line wrapping and text box fit have been checked in the opening scenes only.
-- Two voice clips (0x19677, 0x1c242) are damaged on the original disc, so their subtitles stay in Japanese.
-- Choosing a nickname for Saki or Mio doesn't change what the English text calls them.
-- With long player names, the pencil marker overlaps the last letters of the name.
-- The English in the ending movie was checked frame by frame outside the game, not yet in the emulator.
 
 ## Helping improve the translation
 

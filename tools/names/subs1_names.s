@@ -18,9 +18,10 @@
         .set COUNT,    0x0603e414       ! (r4 SJIS field) -> number of characters
         .set MAGIC,    0xA54E4D21
         .set MAXLEN,   8
+        .set SPRDRAW,  0x0603d4d0       ! called after the name-entry loop places the six pencil sprites
 
         .text
-        .global F_main, F_save, stub, my_textset, my_render, my_del, my_confirm, kprw, blob_end
+        .global F_main, F_save, stub, my_textset, my_render, my_del, my_confirm, my_pencil, kprw, blob_end
 
 ! ================================================================ loader (runs from the SUBS1 tail)
 ! position independent: only pc-relative loads (S_src holds its own address). r4-r7 and pr are left for main.
@@ -263,6 +264,64 @@ del_snd:
         mov.l   L_sound,r0
         jmp     @r0
         nop
+
+! ================================================================ the pencil
+! replaces SPRDRAW in the pool used right after the loop that puts one pencil sprite per box (x = 94 + 16*slot,
+! second name 150 + 16*(slot-3)). For a Latin name the visible pencil is moved to just after the last letter
+! (6-pixel letters) instead of the 16-pixel box, so it no longer covers the end of the name.
+my_pencil:
+        mov.l   r4,@-r15
+        mov.l   r5,@-r15
+        sts.l   pr,@-r15
+        mov.l   P_ctxp,r0
+        mov.l   @r0,r0
+        add     #108,r0
+        mov.l   @r0,r2                  ! cursor 0..5 (6 = done)
+        mov     #5,r1
+        cmp/hi  r1,r2
+        bt      9f
+        mov.l   P_asc,r4
+        mov     #94,r5
+        mov     #2,r1
+        cmp/hi  r1,r2
+        bf      1f
+        add     #12,r4
+        mov.w   P_150,r5
+1:      mov.b   @r4,r0
+        tst     r0,r0
+        bt      9f
+        bsr     strlen
+        nop
+        mov     r0,r1                   ! x = start + 6*len + PEN_DX
+        add     r0,r0
+        add     r1,r0
+        add     r0,r0
+        add     r0,r5
+        add     #PEN_DX,r5
+        shll16  r5
+        mov     r13,r0                  ! pencil object for this slot: @(@(r13+72) + 0x11c + 4*slot)
+        add     #72,r0
+        mov.l   @r0,r0
+        shll2   r2
+        add     r2,r0
+        mov.w   P_11c,r1
+        add     r1,r0
+        mov.l   @r0,r0
+        mov.l   @(8,r0),r0
+        mov.l   r5,@(16,r0)
+9:      lds.l   @r15+,pr
+        mov.l   @r15+,r5
+        mov.l   @r15+,r4
+        mov.l   P_draw,r0
+        jmp     @r0
+        nop
+        .align 2
+P_150:  .short 150
+P_11c:  .short 0x11c
+        .align 2
+P_ctxp: .long CTXP
+P_asc:  .long asc
+P_draw: .long SPRDRAW
 
 ! ================================================================ helpers
 ! field_of: -> r8 = ASCII buffer of the field under the cursor, r12 = its first cursor slot (uses r0, r1)

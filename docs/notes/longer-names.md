@@ -65,3 +65,11 @@
 - The game wraps at 30 characters mid-word; a 0x0a byte is a newline. The 本体RAM / カートリッジRAM pointer table follows the
   カートリッジRAM string; "System RAM" is placed after the album message and both device tables re-pointed.
 - Yabause shows the menu with a RAM cart: add `Cartridge\Type=2` and `Cartridge\Path=...` to ~/.config/yabause/qt/yabause.ini.
+
+## v0.9.2
+
+- Pencil marker: `my_pencil` (subs1_names.s) runs before the sprite draw (0x0603d4d0, called through pool 0x06040cec). For the active slot it sets the pencil's x to the box start (94 or 150) + 6 per letter + PEN_DX (default 1).
+- Saki's nickname: the DISPLAY nickname table at 0x0604b480 now points at ASCII "Nijino", "Nijino-san", "Saki", "Saki-chan", stored after the name tables. `#虹野さん#` stays a variable in the English script, so the line follows the nickname the player picked. Tested by poking index 0x0604b4b4: "Nijino-san" became "Saki-chan".
+- Mio has no nickname variable in this game; `#如月さん#` appears in one line and is written out as "Kisaragi-san".
+- Voice clips: bytes below 0x80 in a voice subtitle are one-byte ASCII (half-width spaces). vox.py read them as half of a 2-byte code, so 12 clips looked damaged. All 12 now have English (ids 5138 and 5139 are new rows).
+- Ending movie: "The End" shows in English (checked by playing MV000002 in place of the opening).

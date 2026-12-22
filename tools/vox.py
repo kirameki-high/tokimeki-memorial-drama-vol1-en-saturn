@@ -23,8 +23,8 @@ def parse(sec):
     out, p = [], to
     while p + 16 <= 0x800:
         nxt, start, length, spk = struct.unpack('>IIII', sec[p:p + 16])
-        e = sec.index(b'\0', p + 16)
-        while (e - p - 16) % 2: e = sec.index(b'\0', e + 1)   # codes are 2 bytes; NUL must be on a code boundary
+        e = p + 16                         # walk the codes: 2 bytes, or 1 for a plain ASCII byte
+        while sec[e]: e += 1 if sec[e] < 0x80 else 2
         out.append({'start': start, 'length': length, 'speaker': spk, 'text': sec[p + 16:e]})
         if nxt == 0: break
         p += nxt
@@ -39,10 +39,14 @@ def glyph(hi, lo):
     return None
 
 def decode(text, table):
-    s = ''
-    for i in range(0, len(text) - 1, 2):
+    """A byte below 0x80 is a plain one-byte ASCII character (two clips use a half-width space)."""
+    s = ''; i = 0
+    while i < len(text):
+        if text[i] < 0x80: s += chr(text[i]); i += 1; continue
+        if i + 1 >= len(text): s += '{%02x}' % text[i]; break
         r = glyph(text[i], text[i + 1])
         s += '{%02x%02x}' % (text[i], text[i + 1]) if r is None else (r[1] if r[0] == 'a' else table.get(r[1], '?'))
+        i += 2
     return s
 
 def encode_ascii(t):
