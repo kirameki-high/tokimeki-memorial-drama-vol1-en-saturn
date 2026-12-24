@@ -89,8 +89,9 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
 ## Known issues
 
 - **Not played through yet.** Every line was checked for fit by reading it back from the built disc
-  (`tools/lint_built.py`), but only about two thirds of the lines have been seen on screen, using test discs.
-  About 750 voice subtitle pages haven't been seen on screen yet.
+  (`tools/lint_built.py`). Using test discs, 13,487 of the 13,584 distinct lines and voice subtitle pages
+  (99.3%) have been seen on screen, all matching the script. The other 97 are short words or boxes that the
+  text recognition misread. The game hasn't been played from start to finish yet.
 
 ## Helping improve the translation
 
