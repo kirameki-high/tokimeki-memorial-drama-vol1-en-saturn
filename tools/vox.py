@@ -68,6 +68,16 @@ def build(sec, entries):
     out[to:0x800] = body + b'\0' * (0x800 - to - len(body))
     return bytes(out)
 
+def balanced(words, n, ok):
+    """Split words into n chunks of about equal length, each passing ok(); None if that fails."""
+    total = sum(len(w) + 1 for w in words); out, cur, acc = [], [], 0
+    for i, w in enumerate(words):
+        cur.append(w); acc += len(w) + 1
+        if len(out) < n - 1 and acc >= total * (len(out) + 1) / n and len(words) - i - 1 >= n - len(out) - 1:
+            out.append(' '.join(cur)); cur = []
+    if cur: out.append(' '.join(cur))
+    return out if len(out) == n and all(ok(x) for x in out) else None
+
 def paginate(english, lines_per_page=3):
     """Split English into pages of at most 3 wrapped lines.
     '||' forces a page break; a single '|' inside a page is kept as a line break.
@@ -109,6 +119,10 @@ def paginate(english, lines_per_page=3):
                 cur = cand; continue
             if cur: pages.append('|'.join(fit(cur)))
             ls = fit(sent)
+            if len(ls) > lines_per_page:
+                # split evenly by length, so the last page isn't a lone word ("you!", "room?")
+                bal = balanced(sent.split(' '), -(-len(ls) // lines_per_page), lambda t: len(fit(t)) <= lines_per_page)
+                if bal: pages += ['|'.join(fit(x)) for x in bal[:-1]]; ls = fit(bal[-1])
             while len(ls) > lines_per_page:
                 pages.append('|'.join(ls[:lines_per_page])); ls = fit(' '.join(ls[lines_per_page:]))
             cur = ' '.join(ls)

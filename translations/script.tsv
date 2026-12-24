@@ -836,7 +836,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 835	「このレベルから風が吹くようになる。風に流されることを考えて、いつもよりやや左を狙ってみよう。	"Wind starts blowing at this level. Allow for drift and aim a bit more left than usual.	You	fixed	94	2	1/GAME00.SZ#865		
 836	5、6番のパネルはディフェンダ―の上を越えるか、左右のカ―ブを利用して脇を抜くようにすればよい。	For panels 5 and 6, go over the defenders, or curve left or right around them.	You	fixed	94	2	1/GAME00.SZ#866		
 837	キャンセルボタンを押せば、ディフェンダ―が避けて、残りのパネルをチェックすることができる」	Press cancel and the defenders step aside so you can check the remaining panels."	You	fixed	90	2	1/GAME00.SZ#867		
-838	「蹴る角度を最大限まで上にして、三分の一くらいのパワ―で蹴ればディフェンダ―の上を越せる」	"Angle the kick all the way up and use about a third of the power to clear the defenders."	You	fixed	90	2	1/GAME00.SZ#868		
+838	「蹴る角度を最大限まで上にして、三分の一くらいのパワ―で蹴ればディフェンダ―の上を越せる」	"Kick at the highest angle with about 1/3 power to clear the defenders."	You	fixed	90	2	1/GAME00.SZ#868		
 839	「ディフェンダ―が下がっているため、バウンドするボ―ルではクリアできない」	"The defenders are back, so a bouncing ball won't clear it."		fixed	74	1	1/GAME00.SZ#869		
 840	「5、6番のパネルをまとめて壊すのはなかなか難しい。風に流されるボ―ルを蹴るようにしよう」	"Breaking panels 5 and 6 together is tough. Kick a ball the wind will carry."	You	fixed	88	2	1/GAME00.SZ#870		
 841	「低い弾道のボ―ルは風の影響を受けにくい。カ―ブをかける時にボ―ルの下の方を蹴ってみよう。	"Low shots resist the wind. When curving, try kicking the bottom of the ball.		fixed	90	1	1/GAME00.SZ#871		
@@ -11300,7 +11300,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11299	あ、ごめん…。無理矢理着せちゃったかな…?	Oh, sorry... Did I force you into it...?	You	dialogue		1	1/GAME16.SZ#133		
 11300	ううん。そんなことないけど…。	No. It's not that...	Saki	dialogue		1	1/GAME16.SZ#134	ううん、そんなことないけど…。	
 11301	今度着る時は#俺#も横でタキシ―ド着るよ。	Next time you wear one, I'll be next to you in a tux.	You	dialogue		1	1/GAME16.SZ#135		
-11302	あ…。（しまった。フォロ―ができない…）|そ、そろそろ行こうか。	Oh... (Oops. I can't take that back...)|Sh-Shall we go?	You	dialogue		1	1/GAME16.SZ#137		
+11302	あ…。（しまった。フォロ―ができない…）|そ、そろそろ行こうか。	Oh... (Oops. I can't take that back...)||Sh-Shall we go?	You	dialogue		1	1/GAME16.SZ#137		
 11303	あ…もう行くの?	Oh... leaving already?	Saki	dialogue		1	1/GAME16.SZ#138	あ…もう行くの?	
 11304	ウエディングドレスについて	Wedding dress		fixed	26	1	1/GAME16.SZ#140		
 11305	奥のガラスの中のは…ウエディングドレスかな?	Is that in the glass case in the back... a wedding dress?	You	dialogue		1	1/GAME16.SZ#141		

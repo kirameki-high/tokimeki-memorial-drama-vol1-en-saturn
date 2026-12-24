@@ -143,6 +143,7 @@ def build(orig, out, tl=None, log=print):
             if not en: continue
             if not vt.strip() or old[-1]['start'] + old[-1]['length'] <= old[0]['start']:
                 continue  # clip shows no subtitle in the original (e.g. a sniffle): leave it as it is
+            en = re.sub(r'\{[0-9a-fA-F]{2}\}', '', en)   # script control codes such as {f7} mean nothing in a clip
             new = vox.build(secs[v], vox.english_entries(old, reinsert.ALIASES_APPLY(en)))
             cdsector.patch(out, (vbase + v) * 2048, new); done += 1
         except Exception as e:

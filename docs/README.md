@@ -12,6 +12,7 @@ Tools (`../tools/`, pure Python plus numpy and Pillow; shared with the Vol. 3 pr
 |---|---|
 | `build_disc.py <original.bin> <English.bin> [--tl DIR]` | Builds the English Track 1 from the original one; `../patch.py` runs it |
 | `extract_script.py <disc.bin> [-o work]` | Dumps every script line and voice-clip subtitle into empty translation sheets |
+| `lint_built.py <original.bin> <English.bin> <out.tsv>` | Checks every English line as the game will show it: leftover Japanese, unknown codes, lines too wide |
 | `make_xdelta.py <orig> <English>` | xdelta patch and `checksums.txt` for a release (needs `xdelta3`) |
 | `export_english.py OUT.txt [LABEL]` | The English script as one plain-text file for proofreading |
 | `sync_workspace.py <workspace>` | Updates this repository from the translation workspace (see the main README) |
