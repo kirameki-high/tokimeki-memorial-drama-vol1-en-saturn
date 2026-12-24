@@ -11,6 +11,25 @@ The translation is made with Claude (Anthropic), scene by scene, following the g
 the [Vol. 3 patch](https://github.com/kirameki-high/tokimeki-memorial-drama-vol3-en), and edited by Craig.
 The tools are the Vol. 3 tools, adapted to Vol. 1, written with Claude.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/opening-movie-title.png" alt="Opening movie title card reading Nijiiro no Seishun" width="400"><br>Opening movie</td>
+    <td align="center" width="50%"><img src="docs/screenshots/opening-movie-cast.png" alt="Opening movie cast credits for Mio Kisaragi and Shiori Fujisaki" width="400"><br>Cast credits in the opening movie</td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/name-entry.png" alt="Name entry screen with Kimihito Takami typed on the ABC tab" width="400"><br>Name entry, with up to 8 letters per name</td>
+    <td align="center" width="50%"><img src="docs/screenshots/date-card.png" alt="Soccer field with a date card reading Fri, Apr 18, After School" width="400"><br>Date card</td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/dialogue-saki.png" alt="Saki asks: Oh, I get it. You're nervous, right? About the new starting lineup?" width="400"><br>Dialogue</td>
+    <td align="center" width="50%"><img src="docs/screenshots/command-menu.png" alt="Command menu over Saki with the options Look and Talk" width="400"><br>Command menu</td>
+  </tr>
+</table>
+
+Screenshots taken from v0.9.3 in an emulator, using scenes from the start of the game. Game images © Konami.
+
 ## Disclaimer
 
 This is an unofficial fan project, not affiliated with, endorsed by or sponsored by Konami.
@@ -80,7 +99,7 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
 
 - Load the English `.cue` in your emulator (Mednafen/Beetle Saturn, Kronos, Yaba Sanshiro, SSF…) or copy
   the disc to an optical drive emulator.
-- **Name entry:** the Latin letters are on the **Kana** tab. Enter the first name, then the last name (up to 8
+- **Name entry:** switch to the **ABC** tab to type in English. Enter the first name, then the last name (up to 8
   letters each).
 - The nickname you choose for Saki (Nijino-san, Nijino, Saki-chan, Saki) is used in the English text. Mio has no
   nickname choice in this game, so she is always "Kisaragi-san".
