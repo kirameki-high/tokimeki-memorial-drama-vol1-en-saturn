@@ -88,8 +88,9 @@ For translators, for testing changes to `translations/`, or if your disc doesn't
 
 ## Known issues
 
-- **Not played through yet.** Every line has been checked for fit as the game shows it (`tools/lint_built.py`),
-  but not in a full play-through.
+- **Not played through yet.** Every line was checked for fit by reading it back from the built disc
+  (`tools/lint_built.py`), but only about two thirds of the lines have been seen on screen, using test discs.
+  About 750 voice subtitle pages haven't been seen on screen yet.
 
 ## Helping improve the translation
 
