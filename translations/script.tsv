@@ -145,7 +145,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 144	昨日は神社行かなくてごめんなさい…。	Sorry I didn't go to the shrine yesterday...	Saki	dialogue		2	1/GAME00.SZ#145	昨日は、神社行かなくてごめんなさい。	
 145	いいよ。俺が悪いんだし。	It's fine. It was my fault.	You	dialogue		2	1/GAME00.SZ#146		
 146	ちゃんと許してもらったらまた行くから…。	Once they've really forgiven you, I'll go again...	Saki	dialogue		2	1/GAME00.SZ#147	ちゃんと許してもらったら、また行くから…。	
-147	うん…。	No...	Saki,You	dialogue		23	1/GAME00.SZ#148	うん…あの、いっぱい作りすぎちゃって、あまっちゃった!もったいないから食べて! / もしよかったら…だけど。	clip also speaks the next 2 line(s)
+147	うん…。	Mm-hm...	Saki,You	dialogue		23	1/GAME00.SZ#148	うん…あの、いっぱい作りすぎちゃって、あまっちゃった!もったいないから食べて! / もしよかったら…だけど。	clip also speaks the next 2 line(s)
 148	それじゃあ…。	Well then...	Saki	dialogue		2	1/GAME00.SZ#149	それじゃあ。	
 149	設定変更	Settings		fixed	8	3	1/GAME00.SZ#150		
 150	虹野レベル0	Nijino Lv0		fixed	12	3	1/GAME00.SZ#151		
@@ -555,7 +555,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 554	辛いのかな、やっぱり。	That must hurt.	Saki	dialogue		1	1/GAME00.SZ#583		
 555	だろうね。	I bet.	You	dialogue		2	1/GAME00.SZ#584		
 556	嫌だな。	I'd hate that.	Saki	dialogue		2	1/GAME00.SZ#585		
-557	#虹野さん#の事、振る奴なんていないよ。	Nobody would dump you	You	fixed	40	2	1/GAME00.SZ#586		
+557	#虹野さん#の事、振る奴なんていないよ。	Nobody would ever dump you.	You	fixed	40	2	1/GAME00.SZ#586		
 558	そんな事ないよ。	That's not true.	Saki	dialogue		2	1/GAME00.SZ#587		
 559	振られた事あるの?	Have you ever been dumped?	You	dialogue		1	1/GAME00.SZ#588		
 560	ううん。男の子とつき合ったことないもの。…でも、片思いなら。	No. I've never gone out with a boy. ...But I've had a one-sided crush.	Saki	dialogue		2	1/GAME00.SZ#589		
@@ -700,7 +700,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 699	そうそう、これこれ。TVとか直すのにやっぱりいるでしょう。	Yes, that's it. You need one to fix a TV and stuff.	Saki	dialogue		1	1/GAME00.SZ#728		
 700	（曲始まる）だろ?そうなんだよ。いるんだよなあ、ドライバ―。ははは。	(Music starts) Right? Exactly. You always need a screwdriver. Hahaha.	You	dialogue		1	1/GAME00.SZ#729		
 701	…ところで、#虹野さん#、TVの修理なんて出来るの?	...By the way, #虹野さん#, can you fix TVs?	You	dialogue		1	1/GAME00.SZ#730		
-702	出来ないけど…まあ、気の問題じゃない、ああいうのって。	No, but... it's the thought that counts with these things.	Saki	dialogue		1	1/GAME00.SZ#731		
+702	出来ないけど…まあ、気の問題じゃない、ああいうのって。	No, but... that stuff's all about spirit, isn't it?	Saki	dialogue		1	1/GAME00.SZ#731		
 703	そうかなあ?…まあ、いいや助かった。	Is it? ...Oh well, I'm saved.	You	dialogue		1	1/GAME00.SZ#732		
 704	懐中時計	Watch		fixed	8	1	1/GAME00.SZ#733		
 705	そうそう、これこれ。まさかこれが小型時限爆弾だとはねえ。	Yes, that's it. Who'd have guessed it was a tiny time bomb?	Saki	dialogue		1	1/GAME00.SZ#734		
@@ -1076,7 +1076,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1075	な、なんとか{40}{81}{40}{81}{40}{81}。	S-Somehow...	You	dialogue		1	1/GAME00.SZ#1111		
 1076	うっぷっ{40}{81}{40}{81}{40}{81}	Urp...	You	dialogue		1	1/GAME00.SZ#1112		
 1077	おうっぷっ{40}{81}{40}{81}{40}{81}	Hurk...	You	dialogue		1	1/GAME00.SZ#1113		
-1078	大丈夫?	Free?	Saki,You	dialogue		5	1/GAME00.SZ#1114	大丈夫?	
+1078	大丈夫?	You okay?	Saki,You	dialogue		5	1/GAME00.SZ#1114	大丈夫?	
 1079	ものすごく効きそうね{40}{81}{40}{81}{40}{81}	It sure looks potent...	Saki	dialogue		1	1/GAME00.SZ#1115		
 1080	買う	Buy		fixed	4	1	1/GAME00.SZ#1116		
 1081	ちょっと恐いけど買ってみよう。	It's a little scary, but I'll buy one.	You	dialogue		1	1/GAME00.SZ#1117		
@@ -3206,7 +3206,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3205	一人一人が一生懸命やることが大切なんじゃないかな。	What matters is that everyone tries their best.	You	dialogue		1	1/GAME03.SZ#342		
 3206	…そうですね。なんだか元気が出てきました。	...You're right. I feel a little better.	Mio	dialogue		1	1/GAME03.SZ#343	…そうですね。なんだか元気が出てきました。	
 3207	自分なりに頑張ってみます	I'll do my best, in my own way.	Mio	dialogue		1	1/GAME03.SZ#344	自分なりにがんばってみます。	
-3208	ちょっとゆううつですね…	It's a little gloomy...	Mio	dialogue		1	1/GAME03.SZ#345	ちょっと、ゆううつですね。	
+3208	ちょっとゆううつですね…	It makes me a little gloomy...	Mio	dialogue		1	1/GAME03.SZ#345	ちょっと、ゆううつですね。	
 3209	今年は6月7日だな。	It's June 7th this year.	You	dialogue		1	1/GAME03.SZ#346		
 3210	返却箱だ。	The return box.	You	dialogue		1	1/GAME03.SZ#347		
 3211	借りた本を返すときはそこに入れればいいんですよ	When you return a book, you just put it in there.	Mio	dialogue		1	1/GAME03.SZ#348	借りた本を返す時は、そこに入れればいいんですよ。	
@@ -3467,7 +3467,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3466	あ、如月さん!…どうしたの?…もしかして俺に会いに来てくれたとか。	Oh, Kisaragi-san! ...What's up? ...Did you come to see me?	Yoshio	dialogue		1	1/GAME03.SZ#625		spoken inside the clip of: あの…。
 3467	あ、いえ、早乙女さんじゃないです…。	Oh, no, not you, Saotome-san...	Mio	dialogue		1	1/GAME03.SZ#626		spoken inside the clip of: あの…。
 3468	なんだ。…え?コイツ?	Oh. ...Huh? Him?	Yoshio	dialogue		1	1/GAME03.SZ#627		spoken inside the clip of: あの…。
-3469	はい。	Here.	Mio,You	dialogue		7	1/GAME03.SZ#628		spoken inside the clip of: あの…。
+3469	はい。	Yes.	Mio,You	dialogue		7	1/GAME03.SZ#628		spoken inside the clip of: あの…。
 3470	おい。如月さんがお前に用だって。	Hey. Kisaragi-san wants you.	Yoshio	dialogue		1	1/GAME03.SZ#629	おい、如月さんがお前に用だって。	
 3471	あの…図書委員の方から借りた本を一度返却してほしいと伝えるよう頼まれたものですから…。	Um... The library committee asked me to tell you to return the book you borrowed...	Mio	dialogue		1	1/GAME03.SZ#632	あの、図書委員の方から、借りた本を一度返却してほしいと伝えるよう頼まれたものですから…。	
 3472	え?ああ「サッカ―の上達法」か…。	Huh? Oh, "How to Improve at Soccer"...	You	dialogue		1	1/GAME03.SZ#633		
@@ -3516,7 +3516,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3515	あ、いや、物静かで、女の子らしいなと思って。	Oh, I was just thinking you're so quiet and ladylike.	You	dialogue		1	1/GAME03.SZ#681		
 3516	そんな…、私、もっと積極的になれたらと思ってるんです。	Oh... I wish I could be more outgoing.	Mio	dialogue		1	1/GAME03.SZ#682	そんな…私、もっと積極的になれたらと思ってるんです。 + そんな…私、もっと積極的になれたらと思ってるんです。	
 3517	（如月未緒さんだ…）	(It's Mio Kisaragi...)	You	dialogue		1	1/GAME03.SZ#683		
-3518	（好雄が遅れた言い訳を真に受けてたとこをみると、あまり冗談とか好きじゃないんだろうな）	(She believed Yoshio's excuse for being late, so she probably doesn't get jokes.)	You	dialogue		1	1/GAME03.SZ#684		
+3518	（好雄が遅れた言い訳を真に受けてたとこをみると、あまり冗談とか好きじゃないんだろうな）	(She believed Yoshio's excuse for being late, so she probably doesn't like jokes.)	You	dialogue		1	1/GAME03.SZ#684		
 3519	どうかなさいましたか?	Is something the matter?	Mio	dialogue		7	1/GAME03.SZ#685	どうかしましたか? + どうかしましたか? + どうかなさいましたか? + どうかなさいましたか?	
 3520	如月さんはTVでバラエティ番組なんか見る?	Do you watch variety shows on TV, Kisaragi-san?	You	dialogue		6	1/GAME03.SZ#686		
 3521	いいえ、騒がしい番組はあまり見ませんね。	No, I don't really watch noisy shows.	Mio	dialogue		1	1/GAME03.SZ#687	いえ、さわがしい番組は、あまり見ませんね。	
@@ -4511,7 +4511,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 4510	結構遠くまで見えるんだな。	You can see pretty far.	You	dialogue		1	1/GAME04.SZ#541		
 4511	ときどき遠くを見て、目が悪くならないようにしなくちゃ。	Yumi should look far away sometimes so her eyes don't get bad.	Yumi	dialogue		1	1/GAME04.SZ#542	ときどき遠くを見て、目が悪くならないようにしなくちゃ。 + ときどき遠くを見て、目が悪くならないようにしなくちゃ。	
 4512	家がたくさん見えるね?	You can see lots of houses.	You	dialogue		1	1/GAME04.SZ#543		
-4513	そうね。	Sometimes.	Mira,Saki,Yuina	dialogue		11	1/GAME04.SZ#544	そうね。	
+4513	そうね。	I guess so.	Mira,Saki,Yuina	dialogue		11	1/GAME04.SZ#544	そうね。	
 4514	鏡さんの家はどこ?	Where's your house, Kagami-san?	You	dialogue		1	1/GAME04.SZ#545		
 4515	わ、私の家ですって?そんなの教えられないわよ。	M-My house? I couldn't possibly tell you.	Mira	dialogue		1	1/GAME04.SZ#546	わ、私の家ですって?そんなの教えられないわよ。	
 4516	あ、プライベ―トな部分は見せられないんだったね。	Oh right, your private life is off-limits.	You	dialogue		1	1/GAME04.SZ#547		
@@ -5116,7 +5116,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5115	流行の髪型だね。	It's a trendy style.	You	dialogue		1	1/GAME04.SZ#1193		
 5116	流行ですって。失礼ね。私の美しさはそんなものに左右されないわ。	Trendy? How rude. My beauty is not swayed by trends.	Mira	dialogue		1	1/GAME04.SZ#1194	流行ですって?失礼ね!私の美しさはそんなものに左右されないわ。	
 5117	でも、街で見かけるよ。	But I see it around town.	You	dialogue		1	1/GAME04.SZ#1195		
-5118	それは私に憧れてる方達が真似をしてるのよ。勘違いなしないでほしいわね。	That's my admirers copying me. Don't get it twisted.	Mira	dialogue		1	1/GAME04.SZ#1196	それは私にあこがれてる方たちがマネをしているのよ。かん違いしないでほしいわね。	
+5118	それは私に憧れてる方達が真似をしてるのよ。勘違いなしないでほしいわね。	That's my admirers copying me. Kindly don't misunderstand.	Mira	dialogue		1	1/GAME04.SZ#1196	それは私にあこがれてる方たちがマネをしているのよ。かん違いしないでほしいわね。	
 5119	きれいな髪だね	Pretty hair		fixed	14	1	1/GAME04.SZ#1197		
 5120	ほ―ほほほほ。私は髪の先から足の爪の先まで全てにおいて美しいのよ。	Oh-ho-ho-ho! I'm beautiful from the tips of my hair to the tips of my toes.	Mira	dialogue		1	1/GAME04.SZ#1199	ほ―ほっほほほ…私は髪の先から足の爪の先まで、すべてにおいて美しいのよ。	
 5121	あまり好きな髪型じゃないな	Not my favorite style		fixed	26	1	1/GAME04.SZ#1200		
@@ -8769,7 +8769,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8768	あらら。	Oh dear.	You	dialogue		1	1/GAME0A.SZ#939		
 8769	変ですか?	Is that weird?	Minori	dialogue		1	1/GAME0A.SZ#940	変ですか?	
 8770	そんなことはないけど。	Not really.	You	dialogue		1	1/GAME0A.SZ#941		
-8771	あ、でも初恋じゃないけど、いいなって思う人はけっこういましたよ?	Oh, but if you don't count first love, there were plenty of people I thought were nice.	Minori	dialogue		1	1/GAME0A.SZ#942	あ、でも初恋じゃないけど、いいなって思う人はけっこういましたよ? / 先輩もそうですけど、中学の時の美術の石田先生とか、大学にいってる従兄の佐伯さんとか…。	clip also speaks the next 1 line(s)
+8771	あ、でも初恋じゃないけど、いいなって思う人はけっこういましたよ?	Oh, but there were plenty of people I thought were nice. It wasn't first love, though.	Minori	dialogue		1	1/GAME0A.SZ#942	あ、でも初恋じゃないけど、いいなって思う人はけっこういましたよ? / 先輩もそうですけど、中学の時の美術の石田先生とか、大学にいってる従兄の佐伯さんとか…。	clip also speaks the next 1 line(s)
 8772	先輩もそうですけど、中学の時の美術の石田先生とか、大学にいってる従兄の佐伯さんとか…。	Like you, Senpai, and Ishida-sensei, my middle school art teacher, and my cousin Saeki-san in college...	Minori	dialogue		1	1/GAME0A.SZ#943		spoken inside the clip of: あ、でも初恋じゃないけど、いいなって思う人はけっこういましたよ?
 8773	年上ばっかりだな。	They're all older.	You	dialogue		1	1/GAME0A.SZ#944		
 8774	だって同じ学年の男の子なんてみんな子供じゃないですか。	Well, boys my age are all kids.	Minori	dialogue		1	1/GAME0A.SZ#945	だって、同じ学年の男の子なんて、みんな子供じゃないですか?	
@@ -9661,7 +9661,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9660	そうだったのか…。じゃあ、どこか遊びに行ってもよかったな。	Oh... We could have gone out somewhere, then.	You	dialogue		1	1/GAME0C.SZ#379		
 9661	…そうね。…また、機会があったら誘ってね?	...Yeah. ...Ask me next time, okay?	Saki	dialogue		1	1/GAME0C.SZ#380	ふふ…そうね。また、機会があったら誘ってね?	
 9662	（せっかくのチャンスを…。もったいないことしたな）	(What a chance... I blew it.)	You	dialogue		1	1/GAME0C.SZ#381		
-9663	うん。…あ、そうそう。そういえば今映画館で…。	Sure. ...Oh, right. Speaking of which, at the movie theater earlier...	You	dialogue		1	1/GAME0C.SZ#382		
+9663	うん。…あ、そうそう。そういえば今映画館で…。	Sure. ...Oh, right. Speaking of which, the movie theater's now showing...	You	dialogue		1	1/GAME0C.SZ#382		
 9664	（…俺達はしばらく映画の話をした）	(...We talked about movies for a while.)	You	dialogue		1	1/GAME0C.SZ#383		
 9665	お弁当ありがとうね。	Thanks for the lunch.	You	dialogue		1	1/GAME0C.SZ#384		
 9666	ううん。いいよ。全部食べてくれてよかった。	It's fine. I'm glad you ate it all.	Saki	dialogue		1	1/GAME0C.SZ#385	ううん、いいよ。全部食べてくれてよかった。	
@@ -10541,7 +10541,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10540	ええ、まあ…。	Well, yes...	Saki	dialogue		1	1/GAME0F.SZ#236	ええ…まぁ…。 + ええ、まぁ…。	
 10541	…。うん。	...Yeah.	Saki	dialogue		1	1/GAME0F.SZ#238	うん。	
 10542	…また、あの声だ…。	...That voice again...	You	dialogue		1	1/GAME0F.SZ#240		
-10543	さきほどは我が伊集院家が誇るス―パ―エクセレントバッティングブ―スで本場大リ―グ級の球をバッティング練習できなくて残念だったな。まあ、本来ならば君のような庶民が目にすることの出来る場所ではないのだが、今回はこの私に免じて再び我が伊集院家が誇るス―パ―エクセレントバッティングブ―スで本場大リ―グ級の球をバッティング練習させてあげようじゃないか。	A pity you couldn't practice against genuine major-league pitches in the Ijuin family's pride and joy, the Super Excellent Batting Booth. Normally, a commoner like you could never even lay eyes on it, but as a favor to me, I shall once again let you practice against genuine major-league pitches in the Ijuin family's pride and joy, the Super Excellent Batting Booth.	Rei	dialogue		1	1/GAME0F.SZ#241	さきほどは、わが伊集院家がほこるス―パ―エクセレントバッティングブ―スで / 本場大リ―グ級の球のバッティング練習ができなくて残念だったなぁ? / まぁ、本来ならば君のような庶民が目にすることのできる場所ではないのだが / 今回は、この僕が特別に再び、わが伊集院家がほこるス―パ―エクセレントバッティングブ―スで / 本場大リ―グ級の球のバッティング練習をさせてあげようじゃないか!	
+10543	さきほどは我が伊集院家が誇るス―パ―エクセレントバッティングブ―スで本場大リ―グ級の球をバッティング練習できなくて残念だったな。まあ、本来ならば君のような庶民が目にすることの出来る場所ではないのだが、今回はこの私に免じて再び我が伊集院家が誇るス―パ―エクセレントバッティングブ―スで本場大リ―グ級の球をバッティング練習させてあげようじゃないか。	A pity you couldn't practice against genuine major-league pitches in the Ijuin family's pride and joy, the Super Excellent Batting Booth. Normally, a commoner like you could never even lay eyes on it, but as a favor from me, I shall once again let you practice against genuine major-league pitches in the Ijuin family's pride and joy, the Super Excellent Batting Booth.	Rei	dialogue		1	1/GAME0F.SZ#241	さきほどは、わが伊集院家がほこるス―パ―エクセレントバッティングブ―スで / 本場大リ―グ級の球のバッティング練習ができなくて残念だったなぁ? / まぁ、本来ならば君のような庶民が目にすることのできる場所ではないのだが / 今回は、この僕が特別に再び、わが伊集院家がほこるス―パ―エクセレントバッティングブ―スで / 本場大リ―グ級の球のバッティング練習をさせてあげようじゃないか!	
 10544	大きなお{40}{81}せ{40}{81}わ{40}{81}だ!!	Mind. Your. Own. Business!!	You	dialogue		1	1/GAME0F.SZ#242		
 10545	まあ、そう遠慮することはない。下々のもののために施すことも我々伊集院家の義務なのだからな。	Now, now, don't be shy. Charity to the lower classes is the Ijuin family's duty.	Rei	dialogue		1	1/GAME0F.SZ#243	まぁ、そう遠慮することはない。下々のもののために、施すことも、わが伊集院家の義務なのだからな。	
 10546	…こいつ人の話を聞いてないな?もうデッドボ―ルはごめんだ!!	...He's not listening, is he? I'm done getting beaned!!	You	dialogue		1	1/GAME0F.SZ#244		
@@ -10896,11 +10896,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10895	ここ?#虹野さん#が言ってたスポ―ツショップって。	This is the sports shop you mentioned, #虹野さん#?	You	dialogue		1	1/GAME13.SZ#1		
 10896	ええ。じゃあ、ちょっと待っててね。すぐ済むから。	Yep. Wait here a sec, okay? I'll be quick.	Saki	dialogue		1	1/GAME13.SZ#2	ええ。じゃあ、ちょっと待っててね?すぐ済むから。	
 10897	へえ…こんなとこにスポ―ツショップがあったんだ。サッカ―専門の店にしては結構広いとこだな。	Huh... I never knew there was a sports shop here. Pretty big for a soccer-only store.	You	dialogue		1	1/GAME13.SZ#3		
-10898	ストライカ―ズマックス…もう1回探してみようか…。	Striker's Max... Maybe I'll look one more time...	You	dialogue		1	1/GAME13.SZ#4		
+10898	ストライカ―ズマックス…もう1回探してみようか…。	Strikers Max... Maybe I'll look one more time...	You	dialogue		1	1/GAME13.SZ#4		
 10899	う―ん…。やっぱりないかな…。	Hmm... Guess they really don't have it...	You	dialogue		1	1/GAME13.SZ#5		
 10900	いやサッカ―シュ―ズが寿命なんだ…そろそろ買い換えようかと思って…。	Oh, my soccer shoes are about worn out... I figured it's time for new ones.	You	dialogue		1	1/GAME13.SZ#7		
 10901	いっぱい種類があって迷っちゃうね。	There are so many kinds. It's hard to choose, huh?	Saki	dialogue		1	1/GAME13.SZ#8	いっぱい種類があって迷っちゃうね?	
-10902	…いやストライカ―ズマックスっていうシュ―ズを探してるんだ。俺がいつも履いてるヤツね。	...Actually, I'm looking for a shoe called the Striker's Max. The ones I always wear.	You	dialogue		1	1/GAME13.SZ#9		
+10902	…いやストライカ―ズマックスっていうシュ―ズを探してるんだ。俺がいつも履いてるヤツね。	...Actually, I'm looking for a shoe called the Strikers Max. The ones I always wear.	You	dialogue		1	1/GAME13.SZ#9		
 10903	何か特別なの?	Are they special or something?	Saki	dialogue		1	1/GAME13.SZ#10	なにか特別なの?	
 10904	いや、そういうわけでもないけど、#俺#の足によく合ってたんだ。	Not really. They just fit my feet really well.	You	dialogue		1	1/GAME13.SZ#11		
 10905	けっこう安くて履きやすくて…でももう古いモデルだからね…。	Cheap and comfortable... But they're an old model now...	You	dialogue		1	1/GAME13.SZ#12		
@@ -10910,10 +10910,10 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10909	大丈夫?…それじゃ、出ましょうか。	You okay? ...Well then, shall we go?	Saki	dialogue		1	1/GAME13.SZ#16	大丈夫?…それじゃ、出ましょうか?	
 10910	サッカ―シュ―ズが飾ってある。	Soccer shoes on display.	You	dialogue		1	1/GAME13.SZ#18		
 10911	…あ、そうだ。#俺#の履いてるシュ―ズあるかな?	...Oh, right. I wonder if they have the shoes I wear?	You	dialogue		1	1/GAME13.SZ#19		
-10912	ストライカ―ズマックス…ストライカ―ズマックスと…。	Striker's Max... Striker's Max...	You	dialogue		1	1/GAME13.SZ#20		
+10912	ストライカ―ズマックス…ストライカ―ズマックスと…。	Strikers Max... Strikers Max...	You	dialogue		1	1/GAME13.SZ#20		
 10913	ないか…。#俺#の足によく合ってたんだけどな…古いモデルだもんな…。	Not here... They fit my feet so well... Guess it's an old model, though...	You	dialogue		1	1/GAME13.SZ#21		
 10914	シュ―ズの別サイズが保管されている。物は上に並べてあるのと同じようだ。	Spare sizes of the shoes are kept here. Same ones as on the shelf above.	You	dialogue		1	1/GAME13.SZ#22		
-10915	こっちにストライカ―ズマックスはあるかな…?	Maybe there's a Striker's Max down here...?	You	dialogue		1	1/GAME13.SZ#23		
+10915	こっちにストライカ―ズマックスはあるかな…?	Maybe there's a Strikers Max down here...?	You	dialogue		1	1/GAME13.SZ#23		
 10916	…上に飾ってある物のサイズ違いしかないようだな。	...Just other sizes of the ones on display.	You	dialogue		1	1/GAME13.SZ#24		
 10917	ここには上に飾ってある物のサイズ違いしかない。	Only other sizes of the shoes on display.	You	dialogue		1	1/GAME13.SZ#25		
 10918	サッカ―のユニフォ―ムだ。	Soccer uniforms.	You	dialogue		1	1/GAME13.SZ#26		
@@ -10927,15 +10927,15 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10926	#俺#にはちょっと似合わないな。	Not really my style.	You	dialogue		1	1/GAME13.SZ#34		
 10927	トレ―ニングウェアがたくさん売られている。	Lots of training wear for sale.	You	dialogue		1	1/GAME13.SZ#35		
 10928	普通の運動靴を売っているようだ。	Looks like regular sneakers.	You	dialogue		1	1/GAME13.SZ#36		
-10929	そっちにストライカ―ズマックスはあるかな…?	Maybe there's a Striker's Max over there...?	You	dialogue		1	1/GAME13.SZ#37		
+10929	そっちにストライカ―ズマックスはあるかな…?	Maybe there's a Strikers Max over there...?	You	dialogue		1	1/GAME13.SZ#37		
 10930	…ここには普通の運動靴しかないようだな。	...Nothing but regular sneakers here.	You	dialogue		1	1/GAME13.SZ#38		
 10931	そこは普通の運動靴だけ売っているようだ。捜し物はない…。	Just regular sneakers there. Not what I'm after...	You	dialogue		1	1/GAME13.SZ#39		
 10932	帽子が売られている。サッカ―の選手用のものじゃないようだ。	Caps for sale. Not the kind soccer players wear.	You	dialogue		1	1/GAME13.SZ#40		
 10933	帽子が売られている。	Caps for sale.	You	dialogue		1	1/GAME13.SZ#41		
 10934	サッカ―シュ―ズだ。最新のモデルだろう。	Soccer shoes. Probably the latest model.	You	dialogue		1	1/GAME13.SZ#42		
-10935	もしかしてこれがストライカ―ズマックス…?	Could this be the Striker's Max...?	You	dialogue		1	1/GAME13.SZ#43		
+10935	もしかしてこれがストライカ―ズマックス…?	Could this be the Strikers Max...?	You	dialogue		1	1/GAME13.SZ#43		
 10936	…そんなはずがないな。これは最新のモデルだ。	...No way. This is the newest model.	You	dialogue		1	1/GAME13.SZ#44		
-10937	最新モデルのサッカ―シュ―ズだ。ストライカ―ズマックスではない。	The newest soccer shoes. Not the Striker's Max.	You	dialogue		1	1/GAME13.SZ#45		
+10937	最新モデルのサッカ―シュ―ズだ。ストライカ―ズマックスではない。	The newest soccer shoes. Not the Strikers Max.	You	dialogue		1	1/GAME13.SZ#45		
 10938	プロサッカ―の観客の服みたいだな。サッカ―選手のものじゃない。	Fan gear for pro soccer. Not for players.	You	dialogue		1	1/GAME13.SZ#46		
 10939	観客の服みたいだ。普通の服だ。	Fan clothes. Just regular clothes.	You	dialogue		1	1/GAME13.SZ#47		
 10940	ワ―ルドカップのポスタ―だ。早く見に行きたいな。	A World Cup poster. I can't wait to go see a match.	You	dialogue		1	1/GAME13.SZ#48		
@@ -11252,7 +11252,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11251	…またするの…?	...Again...?	Saki	dialogue		1	1/GAME16.SZ#79	…またするの? + …またするの?	
 11252	何度でも挑戦していただいて結構ざます!お客様のセンスの向上につながれば私もこんなにうれしいことはございません。	Try as many times as you like, darling! Nothing would make me happier than seeing your taste improve.	Manager	dialogue		1	1/GAME16.SZ#80	何度でも挑戦していただいて結構ざます! / お客さまのセンスの向上につながれば、私もこんなにうれしいことはございません。	
 11253	ウエディングドレスが飾ってある。#虹野さん#のウエディングドレス姿…かわいかったなぁ。	A wedding dress is on display. #虹野さん# in that dress... she was so cute.	You	dialogue		1	1/GAME16.SZ#81		
-11254	本当に美しかったざます。息子の嫁に来ないざますか?	She was simply gorgeous, darling. Wouldn't you like to marry my son?	Manager	dialogue		1	1/GAME16.SZ#82	本当に美しかったざます。 / 息子の嫁に来ないざますか?	
+11254	本当に美しかったざます。息子の嫁に来ないざますか?	You were simply gorgeous, darling. Wouldn't you like to marry my son?	Manager	dialogue		1	1/GAME16.SZ#82	本当に美しかったざます。 / 息子の嫁に来ないざますか?	
 11255	え、遠慮させていただきます…。	N-No thank you...	Saki	dialogue		1	1/GAME16.SZ#83	え、遠慮させていただきます。	
 11256	残念ざます…。	What a pity, darling...	Manager	dialogue		1	1/GAME16.SZ#84	残念ざます…。	
 11257	たくさん服があるな。	Lots of clothes here.	You	dialogue		1	1/GAME16.SZ#85		
@@ -11722,7 +11722,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11721	まだ#俺#って決まったわけじゃないよ。	It's not decided that it's me yet.	You	dialogue		1	1/GAME18.SZ#470		
 11722	ふふふ。そうだったね。	Hehehe. That's right.	Saki	dialogue		1	1/GAME18.SZ#471	ふふふ、そうだったね。	
 11723	あ、練習始まるみたいですね?…ところで先輩?	Oh, looks like practice is starting. ...By the way, Senpai?	Minori	dialogue		1	1/GAME18.SZ#472	あ、練習はじまるみたいですね。ところで先輩?	
-11724	さっき廊下で会った時、虹野先輩が『遊園地でも辞めるなんて言ってなかったし…』とかって#―	When I ran into Nijino-senpai in the hall just now, didn't she say something like	Minori	dialogue		1	1/GAME18.SZ#474	さっき、ろう下で会った時 / 虹野先輩が{b00b}遊園地でもやめるなんて言ってなかったし…」とか言ってませんでした?	clip also speaks the next 1 line(s)
+11724	さっき廊下で会った時、虹野先輩が『遊園地でも辞めるなんて言ってなかったし…』とかって#―	When we met in the hall just now, didn't Nijino-senpai say something like	Minori	dialogue		1	1/GAME18.SZ#474	さっき、ろう下で会った時 / 虹野先輩が{b00b}遊園地でもやめるなんて言ってなかったし…」とか言ってませんでした?	clip also speaks the next 1 line(s)
 11725	言ってませんでした?	"She never said anything about quitting at the amusement park either"?	Minori	dialogue		1	1/GAME18.SZ#475		spoken inside the clip of: さっき廊下で会った時、虹野先輩が『遊園地でも辞めるなんて言ってなかったし…』とかって#―
 11726	え!?…そ、そうだったかな?聞き間違いだろ?	What?! ...D-Did she? You must've heard wrong.	You	dialogue		1	1/GAME18.SZ#476		
 11727	まさか先輩、抜け駆けして虹野先輩と二人で遊園地いったりしてないでしょうね?	Senpai, you didn't sneak off to the amusement park alone with Nijino-senpai, did you?	Minori	dialogue		1	1/GAME18.SZ#477	まさか先輩、抜けがけして虹野先輩と二人で遊園地いったりしてないでしょうね!?	
@@ -11754,7 +11754,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11753	…おかしいと思ったんですよ、私も。だって私になんの相談もなしに虹野先輩が辞めちゃうわけないもの	...I thought it was strange. Nijino-senpai would never quit without talking to me first.	Minori	dialogue		1	1/GAME18.SZ#509		spoken inside the clip of: はい。コ―チに聞きましたから。
 11754	…そういえば虹野先輩、今日なんか用事あるとかいってた気がする…。そっか。なんだ、びっくりした	...Now that I think of it, Nijino-senpai said she had something to do today... Oh. Phew, that scared me.	Minori	dialogue		1	1/GAME18.SZ#511	そういえば虹野先輩、今日なんか用事あるとか言ってた気がする。そっか、なんだ、びっくりした。	
 11755	よかったね…ん?そういえばみのりちゃんは誰から聞いたの?そんな都合のいい同じ話…。	Good... Hm? Wait, who told you? The exact same convenient story...	You	dialogue		1	1/GAME18.SZ#512		
-11756	ああ、同級生のコから…	Oh, a girl in my class...	Minori	dialogue		1	1/GAME18.SZ#513	ああ、同級生のコから…。	
+11756	ああ、同級生のコから…	Oh, a girl in my year...	Minori	dialogue		1	1/GAME18.SZ#513	ああ、同級生のコから…。	
 11757	…もしかしてそのコってポニ―テ―ルしてない?	...Does she happen to wear a ponytail?	You	dialogue		1	1/GAME18.SZ#514		
 11758	先輩知ってるんですか、早乙女優美のこと?	You know Yumi Saotome, Senpai?	Minori	dialogue		1	1/GAME18.SZ#515	先輩知ってるんですか、早乙女優美のこと?	
 11759	（…やっぱり出元は「早乙女好雄」か…ヤツめ。妹にも適当なこと言ってたんだな…）	(...So the source was Yoshio Saotome after all... That guy. He fed his sister nonsense too...)	You	dialogue		1	1/GAME18.SZ#516		
@@ -13081,7 +13081,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 13080	それさえなければ学校って楽しいのにねぇ?	School would be fun if not for that, right?	You	dialogue		1	1/GAME1D.SZ#167		
 13081	出身中学について	Middle school		fixed	16	1	1/GAME1D.SZ#168		
 13082	仮名高校ってことは出身中学はこのあたりだね?	If you go to Kamei High, your middle school must be around here, right?	You	dialogue		1	1/GAME1D.SZ#169		
-13083	それが違うんです。私、中学まで大阪の方にいたから。	Actually, no. I lived in Osaka until middle school.	Mie	dialogue		1	1/GAME1D.SZ#170	それが、ちがうんです。私、中学まで大阪の方にいたから。	
+13083	それが違うんです。私、中学まで大阪の方にいたから。	Actually, no. I lived in Osaka through middle school.	Mie	dialogue		1	1/GAME1D.SZ#170	それが、ちがうんです。私、中学まで大阪の方にいたから。	
 13084	あ、お父さんの仕事の都合かなにかで引っ越して来たんだね?	Oh, did you move because of your dad's job or something?	You	dialogue		1	1/GAME1D.SZ#171		
 13085	そうじゃなくて…。私のお仕事の都合なんです…。	No... It was for my work...	Mie	dialogue		1	1/GAME1D.SZ#172	そうじゃなくて…私のお仕事の都合なんです。	
 13086	お仕事って…高校生でしょ?	Work? ...You're in high school, right?	You	dialogue		1	1/GAME1D.SZ#173		
